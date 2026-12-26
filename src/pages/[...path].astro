@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import InterviewCard from '../components/InterviewCard.astro';
+import TopicCard from '../components/TopicCard.astro';
+import PassageList from '../components/PassageList.astro';
+import {allPages,interviews,topics,tags,sourceNote,url,passages,date,duration,type PageType,type Locale,type Topic} from '../lib/site';
+import {copy,topicCopy,elvita,timeline,references} from '../lib/copy';
+export function getStaticPaths(){return allPages().map(p=>({params:{path:p.path==='/'?undefined:p.path.slice(1,-1)},props:{lang:p.lang,type:p.type,id:p.id}}))}
+interface Props {lang:Locale;type:PageType;id?:string}
+const {lang,type,id}=Astro.props;
+const c=copy[lang],v=interviews.find(x=>x.id===id),d=type==='topic'?topicCopy[id as Topic][lang]:undefined,e=elvita[lang];
+const headings:Record<PageType,string>={home:c.title,library:c.libraryTitle,interview:v?.locales[lang].title??'',topics:c.topicPageTitle,topic:d?.title??'',elvita:c.elvitaTitle,references:c.refTitle,timeline:c.timelineTitle,about:c.aboutTitle,search:c.searchTitle};
+const descs:Record<PageType,string>={home:c.description,library:c.libraryDesc,interview:v?.locales[lang].summary??'',topics:c.topicPageDesc,topic:d?.deck??'',elvita:c.elvitaIntro,references:c.refDesc,timeline:c.timelineDesc,about:c.aboutIntro,search:c.searchIntro};
+const title=type==='home'?c.title:headings[type]+' — Sylvain Durif';
+const nClips=interviews.reduce((n,v)=>n+v.clips.length,0),hours=Math.round(interviews.reduce((n,v)=>n+v.duration,0)/3600);
+const patent='https://patents.google.com/patent/FR2864856B1/fr',intl='https://patents.google.com/patent/WO2005069166A1/fr';
+---
+<Base {lang} {type} {id} {title} description={descs[type]}>
+{type==='home'&&<>
+  <section class="hero">
+    <picture><source media="(max-width: 650px)" srcset="/assets/bugarach-640.webp"/><img src="/assets/bugarach-1000.webp" width="1000" height="667" alt={c.photoAlt} fetchpriority="high"/></picture>
+    <div class="shell hero-inner"><div class="hero-content"><span class="eyebrow">{c.brand}</span><h1>Sylvain Durif<span>.</span></h1><h2>{c.heroIntro}</h2><p>{c.heroText}</p><div class="actions"><a class="button primary" href={url(lang,'library')}>{c.heroCta} →</a><a class="button light" href={url(lang,'elvita')}>{c.heroSecond}</a></div></div><a class="image-credit" href="https://commons.wikimedia.org/wiki/File:Pech_de_Bugarach_27072014_03.jpg" target="_blank" rel="noopener noreferrer">{c.imageCredit}</a></div>
+  </section>
+  <div class="stats shell"><div><strong>{interviews.length}</strong><span>{c.interviews}</span></div><div><strong>{hours} h</strong><span>{c.hours}</span></div><div><strong>{nClips}</strong><span>{c.indexed}</span></div></div>
+  <section class="shell section"><div class="section-head"><div><h2>{c.latest}</h2><p>{c.latestDesc}</p></div><a class="text-link" href={url(lang,'library')}>{c.allInterviews} →</a></div><div class="interview-grid">{interviews.slice(0,3).map(video=><InterviewCard {video} {lang}/>)}</div></section>
+  <section class="topics-band"><div class="shell section"><div class="section-head"><div><h2>{c.dossiers}</h2><p>{c.dossierIntro}</p></div><a class="text-link" href={url(lang,'topics')}>{c.allTopics} →</a></div><div class="topic-grid">{topics.map(topic=><TopicCard {topic} {lang}/>)}</div></div></section>
+  <section class="shell section"><div class="elvita-feature"><div><span class="eyebrow">Elvita</span><h2>{c.elvitaTitle}</h2><p>{c.elvitaIntro}</p><a class="button primary" href={url(lang,'elvita')}>{c.readElvita} →</a></div><div class="mini-steps">{e.steps.map(([label,detail])=><div><strong>{label}</strong><span>{detail}</span></div>)}</div></div></section>
+  <section class="shell end-nav"><a href={url(lang,'references')}><h2>{c.refTitle}</h2><p>{c.refDesc}</p><span>→</span></a><a href={url(lang,'timeline')}><h2>{c.timelineTitle}</h2><p>{c.timelineDesc}</p><span>→</span></a></section>
+</>}
+{type!=='home'&&<div class="shell page">
+ <div class="page-heading"><a class="backlink" href={url(lang,type==='interview'?'library':type==='topic'?'topics':'home')}>← {type==='interview'?c.nav.library:type==='topic'?c.nav.topics:c.home}</a><h1>{headings[type]}</h1><p>{descs[type]}</p></div>
+ {type==='library'&&<>
+  <div class="filter-row" role="group" aria-label={c.nav.topics}><button class="filter active" data-filter="" aria-pressed="true">{c.all}</button>{Object.entries(tags).map(([key,labels])=><button class="filter" data-filter={key} aria-pressed="false">{labels[lang]}</button>)}</div>
+  <div class="interview-grid">{interviews.map(video=><InterviewCard {video} {lang}/>)}</div><p class="empty" data-empty hidden>{c.noResults}</p>
+  <script>
+    const buttons=document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+    buttons.forEach(b=>b.addEventListener('click',()=>{
+      buttons.forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});
+      let visible=0;document.querySelectorAll<HTMLElement>('[data-interview-card]').forEach(card=>{const match=!b.dataset.filter||card.dataset.tags?.split('|').includes(b.dataset.filter);card.hidden=!match;if(match)visible++});
+      const empty=document.querySelector<HTMLElement>('[data-empty]');if(empty)empty.hidden=visible!==0;
+    }));
+  </script>
+ </>}
+ {type==='interview'&&v&&<>
+  <div class="article-grid"><div class="article-content"><div class="source-player"><a href={v.url} target="_blank" rel="noopener noreferrer"><img src={'https://i.ytimg.com/vi/'+v.videoId+'/hqdefault.jpg'} width="480" height="360" alt="" decoding="async" referrerpolicy="no-referrer"/><span>{c.watch} ↗</span></a></div>
+  <div class="publication"><span class="eyebrow">{c.original}</span><h2>{v.originalTitle}</h2><p>{v.channel} · <time datetime={v.date}>{date(v.date,lang)}</time> · {duration(v.duration)}</p><a href={v.url} target="_blank" rel="noopener noreferrer">{c.watch} ↗</a></div>
+  <section class="article-section"><h2>{c.timecodes}</h2><p class="source-note">{sourceNote[lang]}</p><PassageList items={v.clips.map(clip=>({video:v,clip}))} {lang}/></section></div>
+  <aside class="side-panel"><h2>{c.dossiers}</h2>{topics.filter(t=>v.clips.some(clip=>clip.dossier===t)).map(t=><a href={url(lang,'topic',t)}>{topicCopy[t][lang].title} →</a>)}<hr/><p>{c.originalLang}</p><a href={url(lang,'about')}>{c.method} →</a></aside></div>
+ </>}
+ {type==='topics'&&<div class="topic-grid">{topics.map(topic=><TopicCard {topic} {lang}/>)}</div>}
+ {type==='topic'&&d&&<>
+  <div class="article-grid"><article class="article-content prose">{d.paragraphs.map(p=><p>{p}</p>)}<div class="chips">{d.terms.map(t=><span>{t}</span>)}</div><section class="article-section"><h2>{c.related}</h2><p class="source-note">{sourceNote[lang]}</p><PassageList items={passages(id as Topic)} {lang} showSource/></section></article><aside class="side-panel"><h2>{c.dossiers}</h2>{topics.filter(t=>t!==id).map(t=><a href={url(lang,'topic',t)}>{topicCopy[t][lang].title} →</a>)}<hr/><a href={url(lang,'references')}>{c.refTitle} →</a></aside></div>
+ </>}
+ {type==='elvita'&&<>
+   <div class="article-grid"><article class="article-content prose"><h2>{e.heading}</h2><p class="lead">{e.lead}</p>{e.paragraphs.map(p=><p>{p}</p>)}<div class="process">{e.steps.map(([label,detail])=><div><strong>{label}</strong><span>{detail}</span></div>)}</div><div class="callout"><h3>{c.evidence}</h3><p>{e.limit}</p></div><section class="article-section"><h2>{c.related}</h2><p class="source-note">{sourceNote[lang]}</p><PassageList items={passages('cooperation')} {lang} showSource/></section></article><aside class="side-panel"><h2>{c.readSources}</h2><a href={patent} target="_blank" rel="noopener noreferrer">{c.patent} · FR2864856B1 ↗</a><a href={intl} target="_blank" rel="noopener noreferrer">{c.patentIntl} · WO2005069166A1 ↗</a><hr/><a href={url(lang,'topic','cooperation')}>{topicCopy.cooperation[lang].title} →</a></aside></div>
+ </>}
+ {type==='references'&&<>
+  <p class="source-note">{sourceNote[lang]}</p><div class="reference-grid">{references.map(r=>{const video=interviews.find(v=>v.id===r.video)!;return <article class="reference-card"><span class="eyebrow">{r.kind[lang]}</span><h2>{r.title[lang]}</h2><p>{r.note[lang]}</p><a href={video.url+'&t='+r.seconds+'s'} target="_blank" rel="noopener noreferrer">{c.source} · {Math.floor(r.seconds/60)}:{String(r.seconds%60).padStart(2,'0')} ↗</a><a class="subtle-link" href={url(lang,'interview',video.id)}>{video.locales[lang].title}</a></article>})}</div>
+ </>}
+ {type==='timeline'&&<div class="timeline">{timeline.map(t=><article><span class="year">{t.year}</span><div><h2>{t.title[lang]}</h2><p>{t.text[lang]}</p><a href={t.href??url(lang,'library')} target={t.href?'_blank':undefined} rel={t.href?'noopener noreferrer':undefined}>{c.source} {t.href?'↗':'→'}</a></div></article>)}</div>}
+ {type==='about'&&<article class="prose about-content">
+  <div class="callout"><h2>{c.independent}</h2><p>{c.disclaimer}</p></div>
+  <h2>{c.method}</h2><p>{c.editorial}</p><p>{sourceNote[lang]}</p>
+  <h2>{c.choose}</h2><p>{c.translation}</p>
+  <h2>{c.readSources}</h2><p>{c.rights}</p><a href="https://commons.wikimedia.org/wiki/File:Pech_de_Bugarach_27072014_03.jpg" target="_blank" rel="noopener noreferrer">{c.sourceLink} ↗</a>
+  <h2>{c.credits}</h2><p><a href="https://theophile.systems/" target="_blank" rel="noopener noreferrer">Théophile Systems</a></p><p>{c.tech}</p>
+ </article>}
+ {type==='search'&&<div class="search-area" data-pagefind-ignore>
+ <form data-search data-empty={c.searchEmpty} data-loading={c.searchLoading} data-unavailable={c.searchUnavailable}><label for="query">{c.search}</label><div class="search-row"><input id="query" name="q" type="search" placeholder={c.searchPlaceholder} autocomplete="off" required/><button class="button primary" type="submit">{c.search}</button></div></form>
+ <p data-status role="status"></p><div data-results class="search-results"></div>
+ <script is:inline type="module">
+ const form=document.querySelector('[data-search]'),status=document.querySelector('[data-status]'),results=document.querySelector('[data-results]'),input=form.querySelector('input');let engine;let sequence=0;
+ async function search(q){const current=++sequence;results.replaceChildren();if(!q.trim()){status.textContent='';return}status.textContent=form.dataset.loading;
+ try{engine??=await import('/pagefind/pagefind.js');await engine.init();const response=await engine.search(q);const rows=await Promise.all(response.results.slice(0,24).map(r=>r.data()));if(current!==sequence)return;status.textContent=rows.length?'':form.dataset.empty;
+ for(const row of rows){const link=new URL(row.url,location.origin);if(link.origin!==location.origin)continue;const item=document.createElement('article'),a=document.createElement('a'),h=document.createElement('h2'),p=document.createElement('p');a.href=link.pathname+link.search+link.hash;a.textContent=row.meta.title||row.url;h.append(a);p.textContent=new DOMParser().parseFromString(row.excerpt||'', 'text/html').body.textContent;item.append(h,p);results.append(item);}
+ }catch{if(current===sequence)status.textContent=form.dataset.unavailable;}}
+ form.addEventListener('submit',e=>{e.preventDefault();const q=input.value;history.replaceState(null,'','?q='+encodeURIComponent(q));search(q)});const q=new URLSearchParams(location.search).get('q');if(q){input.value=q;search(q)}
+ </script>
+ </div>}
+</div>}
+</Base>

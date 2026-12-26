@@ -1,0 +1,20 @@
+---
+import {copy} from '../lib/copy';
+import {date,duration,url,tags,type Interview,type Locale} from '../lib/site';
+interface Props {video:Interview;lang:Locale}
+const {video,lang}=Astro.props;
+const c=copy[lang], v=video.locales[lang];
+---
+<article class="interview-card" data-interview-card data-tags={video.tags.join('|')}>
+  <a class="thumbnail" href={url(lang,'interview',video.id)} aria-label={v.title}>
+    <img src={'https://i.ytimg.com/vi/'+video.videoId+'/mqdefault.jpg'} width="320" height="180" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"/>
+    <span class="duration">{duration(video.duration)}</span>
+  </a>
+  <div class="card-body">
+    <p class="card-meta">{video.channel} <span>·</span> <time datetime={video.date}>{date(video.date,lang)}</time></p>
+    <h3><a href={url(lang,'interview',video.id)}>{v.title}</a></h3>
+    <p>{v.summary}</p>
+    <div class="chips">{video.tags.map(t=><span>{tags[t]?.[lang]??t}</span>)}</div>
+    <div class="card-links"><a href={url(lang,'interview',video.id)}>{c.details} <span aria-hidden="true">→</span></a><a href={video.url} rel="noopener noreferrer" target="_blank">{c.watch} ↗</a></div>
+  </div>
+</article>

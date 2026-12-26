@@ -1,0 +1,27 @@
+{
+  "name": "durif-paroles-perspectives",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist && node scripts/check-build.mjs",
+    "preview": "astro preview",
+    "check": "astro check",
+    "verify": "node scripts/check-build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "6.0.0",
+    "@fontsource-variable/playfair-display": "6.0.0",
+    "astro": "7.5.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "^24.19.5",
+    "pagefind": "1.6.0",
+    "typescript": "^5.9.0"
+  }
+}

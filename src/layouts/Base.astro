@@ -1,0 +1,54 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/playfair-display';
+import '../styles/global.css';
+import {locales,localeNames,url,isIndexable,type Locale,type PageType} from '../lib/site';
+import {copy} from '../lib/copy';
+interface Props {lang:Locale; type:PageType; id?:string; title:string; description:string;excludeSearch?:boolean}
+const {lang,type,id,title,description,excludeSearch=false}=Astro.props;
+const c=copy[lang];
+const canonical=Astro.site?new URL(url(lang,type,id),Astro.site):null;
+const links=['library','topics','elvita','references','timeline','about','search'] as const;
+const is404=excludeSearch;
+const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>{title}</title>
+  <meta name="description" content={description}/>
+  <meta name="robots" content={indexable?'index,follow':'noindex,follow'}/>
+  <meta name="theme-color" content="#173e36"/>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  {canonical&&<link rel="canonical" href={canonical.href}/>}
+  {Astro.site&&locales.map(l=><link rel="alternate" hreflang={l} href={new URL(url(l,type,id),Astro.site).href}/>)}
+  {Astro.site&&<link rel="alternate" hreflang="x-default" href={new URL(url('fr',type,id),Astro.site).href}/>}
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content={title}/>
+  <meta property="og:description" content={description}/>
+  {canonical&&<meta property="og:url" content={canonical.href}/>}
+  {Astro.site&&<meta property="og:image" content={new URL('/assets/bugarach-1000.webp',Astro.site).href}/>}
+  <meta name="twitter:card" content="summary_large_image"/>
+</head>
+<body>
+<a class="skip" href="#main">{c.skip}</a>
+<div class="notice"><div class="shell notice-inner"><span><span class="notice-dot"></span>{c.notice}</span><nav aria-label={c.choose} class="languages">{locales.map(l=><a href={url(l,type,id)} lang={l} hreflang={l} aria-label={localeNames[l]} aria-current={lang===l?'page':undefined}>{l.toUpperCase()}</a>)}</nav></div></div>
+<header class="header">
+  <div class="shell header-inner">
+    <a class="masthead" href={url(lang)}><span class="monogram" aria-hidden="true">SD</span><span><strong>Sylvain Durif</strong><small>{c.brand}</small></span></a>
+    <nav aria-label={c.sectionIndex} class="desktop-nav">{links.map(l=><a href={url(lang,l)} aria-current={(type===l||(type==='interview'&&l==='library')||(type==='topic'&&l==='topics'))?'page':undefined}>{c.nav[l]}</a>)}</nav>
+    <details class="mobile-nav"><summary>{c.menu}<span aria-hidden="true">＋</span></summary><nav aria-label={c.sectionIndex}>{links.map(l=><a href={url(lang,l)}>{c.nav[l]}</a>)}</nav></details>
+  </div>
+</header>
+<main id="main" data-pagefind-body={type!=='search'&&!is404?true:undefined} data-pagefind-meta={"title:"+title}><slot/></main>
+<footer class="footer">
+  <div class="shell footer-grid">
+    <div><a class="footer-brand" href={url(lang)}>Sylvain Durif <span>· {c.brand}</span></a><p>{c.notice}</p><p>{c.disclaimer}</p></div>
+    <div class="footer-nav"><a href={url(lang,'library')}>{c.nav.library}</a><a href={url(lang,'references')}>{c.nav.references}</a><a href={url(lang,'about')}>{c.nav.about}</a><a href={url(lang,'search')}>{c.nav.search}</a></div>
+    <div class="footer-credit"><span>{c.credits}</span><a href="https://theophile.systems/" target="_blank" rel="noopener noreferrer"><strong>Théophile</strong> Systems</a><small>{c.independent}</small><small>kOA Digital Ecosystem · {lang==='fr'?'intégration prévue':lang==='en'?'planned integration':'integración prevista'}</small></div>
+  </div>
+</footer>
+</body>
+</html>

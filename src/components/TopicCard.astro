@@ -1,0 +1,13 @@
+---
+import {copy,topicCopy} from '../lib/copy';
+import {url,type Topic,type Locale} from '../lib/site';
+interface Props {topic:Topic;lang:Locale}
+const {topic,lang}=Astro.props;
+const d=topicCopy[topic][lang],c=copy[lang];
+---
+<a class={'topic-card topic-'+topic} href={url(lang,'topic',topic)}>
+  <span class="eyebrow">{d.kicker}</span>
+  <h3>{d.title}</h3>
+  <p>{d.deck}</p>
+  <span class="topic-more">{c.read} <span aria-hidden="true">→</span></span>
+</a>

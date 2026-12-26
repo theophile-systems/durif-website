@@ -1,0 +1,13 @@
+---
+import {copy} from '../lib/copy';
+import {url,timestamp,type Interview,type Clip,type Locale} from '../lib/site';
+interface Props {items:{video:Interview;clip:Clip}[];lang:Locale;showSource?:boolean}
+const {items,lang,showSource=false}=Astro.props;
+const c=copy[lang];
+---
+{items.length===0?<p>{c.noClips}</p>:<div class="passages">{items.map(({video,clip})=>
+  <article class="passage" id={'t-'+(showSource?video.id+'-':'')+clip.seconds}>
+    <a class="timecode" href={timestamp(video,clip)} target="_blank" rel="noopener noreferrer" aria-label={c.watch+' '+clip.start}>{clip.start}<span aria-hidden="true"> ↗</span></a>
+    <div><h3>{clip.locales[lang].title}</h3><p>{clip.locales[lang].description}</p>
+    {showSource&&<a class="subtle-link" href={url(lang,'interview',video.id)+'#t-'+clip.seconds}>{video.locales[lang].title} · {video.channel}</a>}</div>
+  </article>)}</div>}
