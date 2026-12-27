@@ -790,6 +790,12 @@
         "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_fr.html",
         "kind": "read",
         "note": ""
+      },
+      {
+        "label": "Vatican — conférence de présentation du 26 juin 2000 (PDF, italien)",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2000/06/26/0407/01462.pdf",
+        "kind": "pdf",
+        "note": "Document de la salle de presse du Saint-Siège, en italien."
       }
     ]
   },
@@ -923,7 +929,7 @@
         "label": "Bibliothèque Mazarine — exemplaire 8° 53880",
         "url": "https://bibnum.institutdefrance.fr/ark:/61562/mz27769",
         "kind": "notice",
-        "note": ""
+        "note": "Permalien déclaré par la notice Mazarine ; la requête HEAD de contrôle a renvoyé une erreur, mais la notice bibliographique et le PDF restent documentés."
       }
     ]
   },

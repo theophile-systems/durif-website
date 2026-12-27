@@ -11,7 +11,10 @@
     "build": "astro build && pagefind --site dist && node scripts/check-build.mjs",
     "preview": "astro preview",
     "check": "astro check",
-    "verify": "node scripts/check-build.mjs"
+    "verify": "node scripts/check-build.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "watch:durif": "node scripts/watch.mjs",
+    "watch:test": "node scripts/watch.mjs --self-test"
   },
   "dependencies": {
     "@fontsource-variable/inter": "6.0.0",

@@ -1,9 +1,9 @@
 import type { APIRoute } from 'astro';
 import {updatedAt,hasEditorialUpdate} from '../lib/release';
-import {allPages,isIndexable,locales,url} from '../lib/site';
+import {allPages,isIndexable,locales,url,pageEligible} from '../lib/site';
 const xml=(value:string)=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 export const GET:APIRoute=({site})=>{
- const pages=site&&isIndexable?allPages().filter(p=>p.type!=='search'):[];
+ const pages=site&&isIndexable?allPages().filter(p=>pageEligible(p.type,p.id)):[];
  const body=pages.map(p=>{
   const absolute=(path:string)=>xml(new URL(path,site).href);
   const links=[...locales.map(l=>({lang:l,path:url(l,p.type,p.id)})),{lang:'x-default',path:url('fr',p.type,p.id)}];

@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto';
 const dist=resolve('dist'),rows=JSON.parse(readFileSync('src/content/interviews.json','utf8'));
 const languages=['fr','en','es'];
 const expectedClips=rows.reduce((a,v)=>a+v.clips.length,0);
-assert.equal(rows.length,9);assert.ok(expectedClips>=38);
+assert.ok(rows.length>=9);assert.ok(expectedClips>=38);
 const toSeconds=s=>{assert.match(s,/^\d{2}:\d{2}:\d{2}$/);const [h,m,sec]=s.split(':').map(Number);assert.ok(m<60&&sec<60);return h*3600+m*60+sec};
 const ids=new Set();
 for(const row of rows){
@@ -14,6 +14,9 @@ for(const row of rows){
  for(const c of row.clips){assert.equal(c.seconds,toSeconds(c.start));assert.ok(c.seconds>=0&&c.seconds<toSeconds(c.end)&&toSeconds(c.end)<=row.duration);assert.ok(!ids.has(c.recordId),c.recordId);ids.add(c.recordId);for(const l of languages){assert.ok(c.locales[l].title);assert.ok(c.locales[l].description)}}
 }
 const bibliography=JSON.parse(readFileSync('src/content/bibliography.json','utf8'));
+const authors=JSON.parse(readFileSync('src/content/authors.json','utf8'));
+const pending=JSON.parse(readFileSync('src/content/updates.json','utf8'));
+const milestones=JSON.parse(readFileSync('src/content/milestones.json','utf8'));
 const updatedAt=readFileSync('src/lib/release.ts','utf8').match(/updatedAt='(\d{4}-\d{2}-\d{2})'/)?.[1];
 assert.ok(updatedAt);
 assert.ok(bibliography.length>=49);
@@ -29,12 +32,16 @@ for(const e of bibliography){
  for(const m of e.mentions){const v=rows.find(v=>v.id===m.video);assert.ok(v,e.id+' '+m.video);assert.ok(Number.isInteger(m.seconds)&&m.seconds>=0&&m.seconds<v.duration,e.id+' invalid timestamp')}
  for(const l of e.links){assert.ok(l.label);assert.ok(['author','read','notice','pdf','context'].includes(l.kind));assert.ok(l.url.startsWith('https://')||l.url.startsWith('/documents/'),e.id+' invalid URL');if(l.url.startsWith('https://'))new URL(l.url)}
 }
+const authorIds=new Set();
+for(const a of authors){assert.match(a.id,/^[a-z0-9-]+$/);assert.ok(!authorIds.has(a.id));authorIds.add(a.id);assert.ok(a.name&&a.works.length);for(const id of a.works)assert.ok(bibIds.has(id),id);for(const lang of languages)assert.ok(a.profile[lang])}
+const pendingIds=new Set(),videoIds=new Set(rows.map(v=>v.videoId));
+for(const u of pending){assert.match(u.id,/^[a-z0-9-]+$/);assert.ok(!pendingIds.has(u.id));pendingIds.add(u.id);assert.match(u.date,/^\d{4}-\d{2}-\d{2}$/);assert.ok(['reported','primary'].includes(u.verification));assert.ok(u.url.startsWith('https://'));for(const lang of languages)assert.ok(u.title[lang]&&u.note[lang]);if(u.format==='interview'){const id=new URL(u.url).searchParams.get('v');assert.ok(id&&!videoIds.has(id),'New interview already in corpus')}}
 const localPdf=readFileSync('dist/documents/wion-lignum-vitae-1595-pages-307-311.pdf');
 assert.equal(localPdf.subarray(0,5).toString(),'%PDF-');
 assert.equal(createHash('sha256').update(localPdf).digest('hex'),'b4d9a12108a82c1979b125c20125dae2cec18564d15358df95f53ac22bc4e454');
 function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(x=>x.isDirectory()?walk(join(dir,x.name)):[join(dir,x.name)])}
 function exists(path){const target=join(dist,decodeURIComponent(path));return existsSync(target)&&statSync(target).isDirectory()?existsSync(join(target,'index.html')):existsSync(target)}
-const files=walk(dist).filter(p=>p.endsWith('.html'));assert.equal(files.length,67);
+const files=walk(dist).filter(p=>p.endsWith('.html'));const pagesPerLocale=10+rows.length+5+bibliography.length+authors.length;assert.equal(files.length,3*pagesPerLocale+1);
 let checked=0,structured=0,indexable=0;const langCounts={fr:0,en:0,es:0},titles=new Set();
 const site=process.env.PUBLIC_SITE_URL||(process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:undefined);
 const effectiveIndexing=!!site&&process.env.PUBLIC_INDEXING==='true'&&(!process.env.VERCEL_ENV||process.env.VERCEL_ENV==='production');
@@ -49,9 +56,11 @@ for(const file of files){
 assert.ok(!html.includes('>undefined<'),file+' undefined');
  const is404=path==='404.html',isSearch=/(?:^|\/)(recherche|search|buscar)\/index\.html$/.test(path);
  const robot=html.match(/<meta name="robots" content="([^"]+)"/)?.[1];
- const shouldIndex=effectiveIndexing&&!is404&&!isSearch;
+ const isUnresolved=bibliography.some(e=>e.relation==='unresolved'&&new RegExp('/'+e.id+'/index\\.html$').test('/'+path));
+ const shouldIndex=effectiveIndexing&&!is404&&!isSearch&&!isUnresolved;
  assert.ok(shouldIndex?robot?.startsWith('index,'):robot?.startsWith('noindex,'),file+' robots '+robot);
  if(shouldIndex)indexable++;
+ const analytics=html.includes('<vercel-analytics ');assert.equal(analytics,process.env.VERCEL_ENV==='production'&&!is404&&!isSearch,file+' analytics state');
  if(site&&!is404){
   const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
   const desired=new URL('/'+path.replace(/index\.html$/,''),site).href;assert.equal(canonical,desired,file+' canonical');
@@ -61,11 +70,14 @@ assert.ok(!html.includes('>undefined<'),file+' undefined');
  }
  for(const m of html.matchAll(/(?:href|src)="(\/[^"?#]*)(?:[?#][^"]*)?"/g)){assert.ok(exists(m[1]),file+' missing '+m[1]);checked++}
 }
-assert.deepEqual(langCounts,{fr:23,en:22,es:22});
+assert.deepEqual(langCounts,{fr:pagesPerLocale+1,en:pagesPerLocale,es:pagesPerLocale});
 assert.ok(existsSync(join(dist,'pagefind/pagefind.js')));
 const sitemap=readFileSync(join(dist,'sitemap.xml'),'utf8'),robots=readFileSync(join(dist,'robots.txt'),'utf8');
-assert.equal((sitemap.match(/<url>/g)||[]).length,effectiveIndexing?63:0);
-assert.equal((sitemap.match(/<xhtml:link /g)||[]).length,effectiveIndexing?252:0);
-assert.equal((sitemap.match(/<lastmod>/g)||[]).length,effectiveIndexing?57:0);
+const expectedIndex=effectiveIndexing?3*(pagesPerLocale-1-bibliography.filter(e=>e.relation==='unresolved').length):0;
+assert.equal(indexable,expectedIndex);assert.equal((sitemap.match(/<url>/g)||[]).length,expectedIndex);
+assert.equal((sitemap.match(/<xhtml:link /g)||[]).length,expectedIndex*4);
+assert.equal((sitemap.match(/<lastmod>/g)||[]).length,expectedIndex);
 assert.match(robots,/Allow: \//);assert.equal(robots.includes('Sitemap:'),effectiveIndexing);
-console.log('Verified '+files.length+' HTML documents; '+checked+' internal links/assets; '+rows.length+' interviews; '+expectedClips+' passages; 3 languages; Pagefind; '+structured+' JSON-LD pages; '+indexable+' indexable pages; '+bibliography.length+' bibliography entries; '+pdfLinks.length+' PDF links.');
+for(const l of languages){const rss=readFileSync(join(dist,l==='fr'?'rss.xml':l+'/rss.xml'),'utf8');assert.match(rss,/<rss version="2.0"/);assert.equal((rss.match(/<item>/g)||[]).length,rows.length+pending.length+1);assert.ok(rss.includes('<language>'+l+'</language>'));}
+for(const topic of ['arthurien','propheties','cosmologies','cooperation','institutions','elvita','references','authors','updates','timeline'])for(const l of languages)assert.ok(existsSync(join(dist,'assets/social',topic+'-'+l+'.jpg')));
+console.log('Verified '+files.length+' HTML documents; '+checked+' internal links/assets; '+rows.length+' interviews; '+expectedClips+' passages; 3 languages; Pagefind; '+structured+' JSON-LD pages; '+indexable+' indexable pages; '+bibliography.length+' bibliography entries; '+pdfLinks.length+' PDF links; '+authors.length+' author profiles; '+pending.length+' monitored publications; '+(milestones.length+rows.length+pending.length)+' chronological entries; 3 RSS feeds; 30 social cards.');

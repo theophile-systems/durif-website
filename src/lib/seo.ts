@@ -1,4 +1,6 @@
 import {copy} from './copy';
+import {authorLabel,archiveLabels,authors} from './catalogue';
+import {bibliography} from './bibliography';
 import {updatedAt,hasEditorialUpdate} from './release';
 import {url,locales,date,type Locale,type PageType,type Interview} from './site';
 const editorialName={fr:'Paroles & perspectives',en:'Words & perspectives',es:'Palabras y perspectivas'};
@@ -12,10 +14,16 @@ const libTitles={
  en:'Sylvain Durif interviews: videos and timestamped passages',
  es:'Entrevistas de Sylvain Durif: vídeos y pasajes con marcas de tiempo'
 };
+export function shareImage(lang:Locale,type:PageType,id?:string){
+ const group=type==='topic'?id: ['elvita','references','authors','updates','timeline'].includes(type)?type:type==='author'?'authors':type==='reference'?'references':undefined;
+ return group?{path:'/assets/social/'+group+'-'+lang+'.jpg',width:1200,height:630}:{path:'/assets/bugarach.jpg',width:1000,height:663};
+}
 export const ogLocales:Record<Locale,string>={fr:'fr_FR',en:'en_US',es:'es_ES'};
 export function makeTitle(lang:Locale,type:PageType,heading:string,v?:Interview){
  if(type==='home')return homeTitles[lang]+' | '+editorialName[lang];
  if(type==='library')return libTitles[lang];
+ if(type==='author')return heading+' · '+archiveLabels[lang].author+' | '+editorialName[lang];
+ if(type==='reference')return heading+' · '+archiveLabels[lang].ref+' | '+editorialName[lang];
  if(type==='interview'&&v)return heading.includes('Sylvain Durif')?heading+' | '+v.channel+' · '+editorialName[lang]:'Sylvain Durif — '+heading;
  return heading+' — Sylvain Durif';
 }
@@ -32,18 +40,22 @@ export function breadcrumbs(lang:Locale,type:PageType,id:string|undefined,headin
  const c=copy[lang], base=[{name:c.home,path:url(lang)}];
  if(type==='home')return base;
  if(type==='interview')base.push({name:c.nav.library,path:url(lang,'library')});
+ if(['authors','author','reference'].includes(type))base.push({name:c.nav.references,path:url(lang,'references')});
+ if(type==='author')base.push({name:authorLabel(lang),path:url(lang,'authors')});
  if(type==='topic')base.push({name:c.nav.topics,path:url(lang,'topics')});
  return [...base,{name:heading,path:url(lang,type,id)}];
 }
 export function schema(site:URL,lang:Locale,type:PageType,id:string|undefined,heading:string,title:string,description:string){
  const absolute=(path:string)=>new URL(path,site).href;
  const root=absolute('/'),websiteId=root+'#website',publisherId=root+'#publisher',subjectId=root+'#subject',pageUrl=absolute(url(lang,type,id));
- const pageType=type==='home'?'WebPage':['library','topics','references','timeline'].includes(type)?'CollectionPage':type==='about'?'AboutPage':'WebPage';
+ const pageType=type==='home'?'WebPage':['library','topics','references','timeline','authors','updates'].includes(type)?'CollectionPage':type==='about'?'AboutPage':'WebPage';
+ const focus=type==='author'?{'@type':'Person',name:authors.find(a=>a.id===id)?.name}:type==='reference'?{'@type':'Thing',name:bibliography.find(a=>a.id===id)?.title}: {'@id':subjectId};
+ const picture=shareImage(lang,type,id);
  const graph:Record<string,unknown>[]=[
   {'@type':'Organization','@id':publisherId,name:'Théophile Systems',url:'https://theophile.systems/'},
   {'@type':'Person','@id':subjectId,name:'Sylvain Durif'},
   {'@type':'WebSite','@id':websiteId,url:root,name:'Sylvain Durif — Paroles & perspectives',alternateName:'Paroles & perspectives',inLanguage:[...locales],publisher:{'@id':publisherId},about:{'@id':subjectId}},
-  {'@type':pageType,'@id':pageUrl+'#webpage',url:pageUrl,name:title,description,inLanguage:lang,isPartOf:{'@id':websiteId},about:{'@id':subjectId},publisher:{'@id':publisherId},...(hasEditorialUpdate(type)?{dateModified:updatedAt}:{}),primaryImageOfPage:{'@type':'ImageObject',url:absolute('/assets/bugarach.jpg'),width:1000,height:663},...(type==='home'?{}:{breadcrumb:{'@id':pageUrl+'#breadcrumbs'}})}
+  {'@type':pageType,'@id':pageUrl+'#webpage',url:pageUrl,name:title,description,inLanguage:lang,isPartOf:{'@id':websiteId},about:focus,publisher:{'@id':publisherId},...(hasEditorialUpdate(type)?{dateModified:updatedAt}:{}),primaryImageOfPage:{'@type':'ImageObject',url:absolute(picture.path),width:picture.width,height:picture.height},...(type==='home'?{}:{breadcrumb:{'@id':pageUrl+'#breadcrumbs'}})}
  ];
  if(type!=='home')graph.push({'@type':'BreadcrumbList','@id':pageUrl+'#breadcrumbs',itemListElement:breadcrumbs(lang,type,id,heading).map((b,i)=>({'@type':'ListItem',position:i+1,name:b.name,item:absolute(b.path)}))});
  return JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c');

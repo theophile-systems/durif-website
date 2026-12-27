@@ -1,0 +1,46 @@
+[
+  {
+    "id": "legend-2026-12-25",
+    "date": "2026-12-25",
+    "source": "LEGEND",
+    "format": "clip",
+    "url": "https://www.instagram.com/reel/DhXg2t9N4K6/",
+    "catalogue": "https://www.loupepolitique.fr/profil/sylvain-durif",
+    "verification": "reported",
+    "title": {"fr":"Extrait LEGEND : Sylvain Durif et ses « deux reines »","en":"LEGEND clip: Sylvain Durif and his “two queens”","es":"Extracto de LEGEND: Sylvain Durif y sus «dos reinas»"},
+    "note": {"fr":"Une publication du 25 décembre signalée par un index de publications publiques. Le lien original est à confirmer ; aucun contenu n’a été transcrit.","en":"A 25 December post listed by a public-post index. The original link still needs verification; no content has been transcribed.","es":"Publicación del 25 de diciembre señalada por un índice de publicaciones públicas. Falta confirmar el enlace original; no se ha transcrito el contenido."}
+  },
+  {
+    "id": "legend-2026-12-24",
+    "date": "2026-12-24",
+    "source": "LEGEND",
+    "format": "appearance",
+    "url": "https://www.instagram.com/reel/DhU1MCENkfE/",
+    "catalogue": "https://www.loupepolitique.fr/profil/sylvain-durif",
+    "verification": "reported",
+    "title": {"fr":"Participation au Secret Santa de LEGEND","en":"Appearance in LEGEND’s Secret Santa","es":"Participación en el amigo invisible de LEGEND"},
+    "note": {"fr":"Publication du 24 décembre signalée par un index de publications publiques. À distinguer d’un entretien intégral ; lien original à confirmer.","en":"A 24 December post listed by a public-post index. It is distinct from a full interview; the original link still needs verification.","es":"Publicación del 24 de diciembre señalada por un índice de publicaciones públicas. No es una entrevista completa; falta confirmar el enlace original."}
+  },
+  {
+    "id": "sam-zirah-2026-12-22",
+    "date": "2026-12-22",
+    "source": "Sam Zirah",
+    "format": "interview",
+    "url": "https://www.youtube.com/watch?v=keu6L-rjwvk",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {"fr":"Entretien de Sylvain Durif avec Sam Zirah","en":"Sylvain Durif’s interview with Sam Zirah","es":"Entrevista de Sylvain Durif con Sam Zirah"},
+    "note": {"fr":"La publication originale de Sam Zirah du 22 décembre est repérée. Le titre annonce notamment des thèmes personnels et des visions mystiques ; la vidéo n’a pas encore été transcrite ni analysée dans ce corpus.","en":"Sam Zirah’s original publication dated 22 December has been identified. Its title mentions personal matters and mystical visions; the video has not yet been transcribed or analysed in this corpus.","es":"Se ha localizado la publicación original de Sam Zirah del 22 de diciembre. Su título anuncia asuntos personales y visiones místicas; el vídeo aún no se ha transcrito ni analizado en este corpus."}
+  },
+  {
+    "id": "legend-2026-12-07",
+    "date": "2026-12-07",
+    "source": "LEGEND",
+    "format": "clip",
+    "url": "https://www.youtube.com/watch?v=GOxO1PEOtaU",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {"fr":"Extrait LEGEND : le programme politique présenté par Durif","en":"LEGEND clip: Durif’s stated political programme","es":"Extracto de LEGEND: el programa político expuesto por Durif"},
+    "note": {"fr":"Extrait publié le lendemain de l’entretien intégral du 6 décembre déjà recensé. Il ne constitue pas un nouvel entretien ; son contenu n’est pas résumé ici.","en":"A clip published the day after the full interview on 6 December already in the archive. It is not a new interview; its contents are not summarised here.","es":"Extracto publicado al día siguiente de la entrevista completa del 6 de diciembre, ya registrada. No constituye una nueva entrevista; su contenido no se resume aquí."}
+  }
+]

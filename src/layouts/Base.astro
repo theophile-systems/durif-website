@@ -3,9 +3,10 @@ import Analytics from '@vercel/analytics/astro';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/playfair-display';
 import '../styles/global.css';
-import {locales,localeNames,url,date,isIndexable,type Locale,type PageType} from '../lib/site';
+import {locales,localeNames,url,date,isIndexable,pageEligible,type Locale,type PageType} from '../lib/site';
 import {copy} from '../lib/copy';
-import {schema,ogLocales} from '../lib/seo';
+import {schema,ogLocales,shareImage} from '../lib/seo';
+import {authorLabel,updatesLabel,archiveLabels} from '../lib/catalogue';
 import {updatedAt,updateLabel} from '../lib/release';
 interface Props {lang:Locale; type:PageType; id?:string; title:string; description:string;heading?:string;excludeSearch?:boolean}
 const {lang,type,id,title,description,heading=title,excludeSearch=false}=Astro.props;
@@ -14,7 +15,9 @@ const canonical=Astro.site&&!excludeSearch?new URL(url(lang,type,id),Astro.site)
 const links=['library','topics','elvita','references','timeline','about','search'] as const;
 const is404=excludeSearch;
 const analyticsEnabled=process.env.VERCEL_ENV==='production'&&type!=='search'&&!is404;
-const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
+const indexable=isIndexable&&!!canonical&&pageEligible(type,id)&&!is404;
+const rss=lang==='fr'?'/rss.xml':'/'+lang+'/rss.xml';
+const picture=shareImage(lang,type,id),pictureAlt=picture.width===1200?heading:c.photoAlt;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -24,6 +27,7 @@ const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
   <title>{title}</title>
   <meta name="description" content={description}/>
   <meta name="robots" content={indexable?'index,follow,max-image-preview:large':'noindex,follow'}/>
+  <link rel="alternate" type="application/rss+xml" title={updatesLabel(lang)} href={rss}/>
   <meta name="theme-color" content="#173e36"/>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
   {canonical&&<link rel="canonical" href={canonical.href}/>}
@@ -36,13 +40,13 @@ const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
   <meta property="og:title" content={title}/>
   <meta property="og:description" content={description}/>
   {canonical&&<meta property="og:url" content={canonical.href}/>}
-  {Astro.site&&<meta property="og:image" content={new URL('/assets/bugarach.jpg',Astro.site).href}/>}
+  {Astro.site&&<meta property="og:image" content={new URL(picture.path,Astro.site).href}/>}
   {Astro.site&&<>
-    <meta property="og:image:width" content="1000"/>
-    <meta property="og:image:height" content="663"/>
-    <meta property="og:image:alt" content={c.photoAlt}/>
-    <meta name="twitter:image" content={new URL('/assets/bugarach.jpg',Astro.site).href}/>
-    <meta name="twitter:image:alt" content={c.photoAlt}/>
+    <meta property="og:image:width" content={String(picture.width)}/>
+    <meta property="og:image:height" content={String(picture.height)}/>
+    <meta property="og:image:alt" content={pictureAlt}/>
+    <meta name="twitter:image" content={new URL(picture.path,Astro.site).href}/>
+    <meta name="twitter:image:alt" content={pictureAlt}/>
   </>}
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content={title}/>
@@ -71,7 +75,7 @@ const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
 <header class="header">
   <div class="shell header-inner">
     <a class="masthead" href={url(lang)}><span class="monogram" aria-hidden="true">SD</span><span><strong>Sylvain Durif</strong><small>{c.brand}</small></span></a>
-    <nav aria-label={c.sectionIndex} class="desktop-nav">{links.map(l=><a href={url(lang,l)} aria-current={(type===l||(type==='interview'&&l==='library')||(type==='topic'&&l==='topics'))?'page':undefined}>{c.nav[l]}</a>)}</nav>
+    <nav aria-label={c.sectionIndex} class="desktop-nav">{links.map(l=><a href={url(lang,l)} aria-current={(type===l||(type==='interview'&&l==='library')||(type==='topic'&&l==='topics')||(['authors','author','reference'].includes(type)&&l==='references'))?'page':undefined}>{c.nav[l]}</a>)}</nav>
     <details class="mobile-nav"><summary>{c.menu}<span aria-hidden="true">＋</span></summary><nav aria-label={c.sectionIndex}>{links.map(l=><a href={url(lang,l)}>{c.nav[l]}</a>)}</nav></details>
   </div>
 </header>
@@ -79,7 +83,7 @@ const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
 <footer class="footer">
   <div class="shell footer-grid">
     <div><a class="footer-brand" href={url(lang)}>Sylvain Durif <span>· {c.brand}</span></a><p>{c.notice}</p><p>{c.disclaimer}</p></div>
-    <div class="footer-nav"><a href={url(lang,'library')}>{c.nav.library}</a><a href={url(lang,'references')}>{c.nav.references}</a><a href={url(lang,'about')}>{c.nav.about}</a><a href={url(lang,'search')}>{c.nav.search}</a></div>
+    <div class="footer-nav"><a href={url(lang,'library')}>{c.nav.library}</a><a href={url(lang,'references')}>{c.nav.references}</a><a href={url(lang,'about')}>{c.nav.about}</a><a href={url(lang,'search')}>{c.nav.search}</a><a href={url(lang,'authors')}>{authorLabel(lang)}</a><a href={url(lang,'updates')}>{updatesLabel(lang)}</a><a href={rss}>{archiveLabels[lang].rss}</a></div>
     <div class="footer-credit"><span>{c.credits}</span><a href="https://theophile.systems/" target="_blank" rel="noopener noreferrer"><strong>Théophile</strong> Systems</a><small>{c.independent}</small><small>kOA Digital Ecosystem · {lang==='fr'?'intégration prévue':lang==='en'?'planned integration':'integración prevista'}</small></div>
   </div>
 </footer>

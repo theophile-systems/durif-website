@@ -1,0 +1,368 @@
+[
+  {
+    "id": "alexandre-dumas",
+    "name": "Alexandre Dumas",
+    "works": [
+      "dumas"
+    ],
+    "profile": {
+      "fr": "Romancier et dramaturge français du XIXe siècle. Le Comte de Monte-Cristo est un récit littéraire, utile pour identifier les références culturelles sans attribuer aux personnages une valeur historique.",
+      "en": "A nineteenth-century French novelist and playwright. The Count of Monte Cristo is a literary narrative useful for locating cultural references without treating characters as historical evidence.",
+      "es": "Novelista y dramaturgo francés del siglo XIX. El conde de Montecristo es un relato literario útil para identificar referencias culturales sin atribuir valor histórico a sus personajes."
+    }
+  },
+  {
+    "id": "saint-yves-alveydre",
+    "name": "Alexandre Saint-Yves d’Alveydre",
+    "works": [
+      "saint-yves"
+    ],
+    "profile": {
+      "fr": "Écrivain de l’ésotérisme moderne et de la synarchie. Mission de l’Inde en Europe expose une représentation spirituelle d’Agarttha ; sa présence documente un courant de pensée, pas une géographie démontrée.",
+      "en": "A writer associated with modern esotericism and synarchy. Mission de l’Inde en Europe describes a spiritual conception of Agarttha; it documents an intellectual tradition, not established geography.",
+      "es": "Escritor asociado al esoterismo moderno y la sinarquía. Mission de l’Inde en Europe presenta una concepción espiritual de Agarttha; documenta una corriente de pensamiento, no una geografía demostrada."
+    }
+  },
+  {
+    "id": "alice-bailey",
+    "name": "Alice A. Bailey",
+    "works": [
+      "bailey"
+    ],
+    "profile": {
+      "fr": "Auteure de la littérature théosophique et ésotérique du XXe siècle. Les textes disponibles auprès du Lucis Trust renseignent sur la diffusion de conceptions spirituelles modernes du Christ et de la conscience.",
+      "en": "A twentieth-century writer of theosophical and esoteric literature. Texts available through the Lucis Trust illustrate modern spiritual concepts of Christ and consciousness.",
+      "es": "Autora de literatura teosófica y esotérica del siglo XX. Los textos accesibles en Lucis Trust ilustran concepciones espirituales modernas de Cristo y la conciencia."
+    }
+  },
+  {
+    "id": "andre-de-la-franquerie",
+    "name": "André de La Franquerie",
+    "works": [
+      "franquerie"
+    ],
+    "profile": {
+      "fr": "Auteur associé à une littérature catholique providentialiste sur la royauté française et les prophéties. Il est présenté comme lecture de contexte, sans attribuer à Durif une lecture précise.",
+      "en": "An author associated with Catholic providentialist literature on French monarchy and prophecy. He is included as context without attributing a specific reading to Durif.",
+      "es": "Autor relacionado con la literatura católica providencialista sobre la monarquía francesa y las profecías. Se incluye como contexto sin atribuir una lectura concreta a Durif."
+    }
+  },
+  {
+    "id": "arnold-wion",
+    "name": "Arnold Wion",
+    "works": [
+      "malachie"
+    ],
+    "profile": {
+      "fr": "Auteur et compilateur bénédictin du Lignum Vitae (1595). L’intérêt documentaire de son ouvrage tient notamment à la première publication connue de la liste prophétique attribuée à saint Malachie ; attribution et authenticité ne sont pas équivalentes.",
+      "en": "Benedictine author and compiler of Lignum Vitae (1595). Its documentary significance includes the first known publication of the prophetic list attributed to Saint Malachy; attribution and authenticity are different questions.",
+      "es": "Autor y compilador benedictino de Lignum Vitae (1595). Su importancia documental incluye la primera publicación conocida de la lista profética atribuida a san Malaquías; atribución y autenticidad son cuestiones distintas."
+    }
+  },
+  {
+    "id": "denis-saurat",
+    "name": "Denis Saurat",
+    "works": [
+      "saurat"
+    ],
+    "profile": {
+      "fr": "Écrivain et critique littéraire ayant aussi publié des ouvrages spéculatifs sur les civilisations anciennes. La référence proposée est un élément de contexte bibliographique.",
+      "en": "A writer and literary critic who also published speculative works on ancient civilisations. The reference is included for bibliographic context.",
+      "es": "Escritor y crítico literario que también publicó obras especulativas sobre civilizaciones antiguas. La referencia se incluye como contexto bibliográfico."
+    }
+  },
+  {
+    "id": "edward-leedskalnin",
+    "name": "Edward Leedskalnin",
+    "works": [
+      "leedskalnin"
+    ],
+    "profile": {
+      "fr": "Constructeur du site de Coral Castle en Floride. Les informations historiques relatives à ce site permettent de contextualiser les récits sur ses méthodes de construction, sans confirmer des mécanismes extraordinaires.",
+      "en": "Builder of the Coral Castle site in Florida. Historical records provide context for accounts of his building methods without establishing extraordinary mechanisms.",
+      "es": "Constructor del sitio Coral Castle en Florida. Los registros históricos contextualizan los relatos sobre sus métodos sin confirmar mecanismos extraordinarios."
+    }
+  },
+  {
+    "id": "erich-von-daniken",
+    "name": "Erich von Däniken",
+    "works": [
+      "daniken"
+    ],
+    "profile": {
+      "fr": "Auteur populaire associé aux hypothèses des anciens astronautes. La fiche documente un courant de littérature spéculative et ne présente pas ces hypothèses comme des conclusions scientifiques.",
+      "en": "A popular writer associated with ancient astronaut hypotheses. This entry documents a genre of speculative writing and does not present its hypotheses as scientific conclusions.",
+      "es": "Autor popular asociado con las hipótesis de antiguos astronautas. La ficha documenta un género de literatura especulativa y no presenta las hipótesis como conclusiones científicas."
+    }
+  },
+  {
+    "id": "ferdinand-ossendowski",
+    "name": "Ferdinand Ossendowski",
+    "works": [
+      "ossendowski"
+    ],
+    "profile": {
+      "fr": "Écrivain et voyageur, auteur de Beasts, Men and Gods. Son récit est une source importante de la circulation moderne des motifs liés à un royaume souterrain et au Roi du monde.",
+      "en": "A writer and traveller, author of Beasts, Men and Gods. His account contributed to the modern circulation of motifs surrounding a subterranean kingdom and the King of the World.",
+      "es": "Escritor y viajero, autor de Beasts, Men and Gods. Su relato contribuyó a difundir motivos modernos sobre un reino subterráneo y el Rey del Mundo."
+    }
+  },
+  {
+    "id": "geoffroy-de-monmouth",
+    "name": "Geoffroy de Monmouth",
+    "works": [
+      "merlin-propheties",
+      "merlin-monmouth"
+    ],
+    "profile": {
+      "fr": "Clerc et écrivain du XIIe siècle, Geoffroy joue un rôle important dans la transmission littéraire des légendes de Bretagne. Ses prophéties de Merlin et sa Vie de Merlin sont deux témoins distincts de cette tradition.",
+      "en": "A twelfth-century cleric and writer, Geoffrey helped shape the literary transmission of British legends. His Prophecies of Merlin and Life of Merlin are distinct witnesses to that tradition.",
+      "es": "Clérigo y escritor del siglo XII, Geoffroy desempeña un papel importante en la transmisión literaria de las leyendas de Bretaña. Sus Profecías de Merlín y Vida de Merlín son testimonios distintos de esa tradición."
+    }
+  },
+  {
+    "id": "guy-debord",
+    "name": "Guy Debord",
+    "works": [
+      "debord"
+    ],
+    "profile": {
+      "fr": "Écrivain et théoricien associé à l’Internationale situationniste. La Société du spectacle analyse les rapports sociaux médiatisés par les représentations ; sa présence dans un débat ne signifie pas que l’ensemble de sa pensée y soit repris.",
+      "en": "A writer and theorist associated with the Situationist International. The Society of the Spectacle analyses social relations mediated by representations; its appearance in debate does not imply endorsement of his entire thought.",
+      "es": "Escritor y teórico vinculado a la Internacional Situacionista. La sociedad del espectáculo analiza las relaciones sociales mediadas por representaciones; su mención no implica asumir todo su pensamiento."
+    }
+  },
+  {
+    "id": "hannah-arendt",
+    "name": "Hannah Arendt",
+    "works": [
+      "arendt"
+    ],
+    "profile": {
+      "fr": "Théoricienne politique connue pour ses travaux sur le totalitarisme, l’action et la vie publique. La notice de la Stanford Encyclopedia of Philosophy fournit un accès de contexte à son œuvre.",
+      "en": "A political theorist known for work on totalitarianism, action and public life. The Stanford Encyclopedia of Philosophy provides contextual access to her work.",
+      "es": "Teórica política conocida por sus trabajos sobre totalitarismo, acción y vida pública. La Stanford Encyclopedia of Philosophy ofrece acceso contextual a su obra."
+    }
+  },
+  {
+    "id": "jm-barrie",
+    "name": "J. M. Barrie",
+    "works": [
+      "peter-pan"
+    ],
+    "profile": {
+      "fr": "Écrivain et dramaturge associé au personnage de Peter Pan. Le roman Peter and Wendy sert ici de source littéraire, dans une édition historique accessible.",
+      "en": "A writer and playwright associated with Peter Pan. The novel Peter and Wendy is used here as a literary source in an accessible historical edition.",
+      "es": "Escritor y dramaturgo asociado a Peter Pan. La novela Peter and Wendy se incluye como fuente literaria en edición histórica accesible."
+    }
+  },
+  {
+    "id": "jrr-tolkien",
+    "name": "J. R. R. Tolkien",
+    "works": [
+      "tolkien"
+    ],
+    "profile": {
+      "fr": "Philologue et écrivain de fiction, notamment connu pour les récits de la Terre du Milieu. La référence à son univers relève de la culture littéraire et mythopoétique.",
+      "en": "A philologist and fiction writer best known for the Middle-earth narratives. References to his world belong to literary and mythopoetic culture.",
+      "es": "Filólogo y escritor de ficción conocido por los relatos de la Tierra Media. Las referencias a su universo pertenecen a la cultura literaria y mitopoética."
+    }
+  },
+  {
+    "id": "jean-calvin",
+    "name": "Jean Calvin",
+    "works": [
+      "calvin"
+    ],
+    "profile": {
+      "fr": "Théologien de la Réforme protestante. La notice du Musée protestant situe sa trajectoire et sa pensée ; le rapprochement précis avec les propos de l’entretien doit être vérifié à l’écoute.",
+      "en": "A theologian of the Protestant Reformation. The Protestant Museum contextualises his life and thought; the exact connection to the interview should be checked against the audio.",
+      "es": "Teólogo de la Reforma protestante. La ficha del Museo Protestante sitúa su trayectoria y pensamiento; conviene verificar la relación exacta con la entrevista escuchando el audio."
+    }
+  },
+  {
+    "id": "jean-pollion",
+    "name": "Jean Pollion",
+    "works": [
+      "jean-pollion"
+    ],
+    "profile": {
+      "fr": "Auteur d’un ouvrage consacré au corpus des lettres Ummo. La notice bibliographique permet d’identifier le livre, indépendamment de la question de la provenance de ces lettres.",
+      "en": "The author of a book on the collection of Ummo letters. Its catalogue record identifies the work independently of questions about the letters’ origin.",
+      "es": "Autor de un libro sobre el corpus de cartas Ummo. La ficha identifica la obra independientemente de la cuestión del origen de esas cartas."
+    }
+  },
+  {
+    "id": "jean-pierre-petit",
+    "name": "Jean-Pierre Petit",
+    "works": [
+      "jean-pierre-petit"
+    ],
+    "profile": {
+      "fr": "Physicien et auteur français. Ses publications personnelles sur Ummo constituent une source sur ses propres positions ; elles ne démontrent pas la réalité d’une origine extraterrestre.",
+      "en": "A French physicist and writer. His personal writings on Ummo document his own positions; they do not establish an extraterrestrial origin.",
+      "es": "Físico y autor francés. Sus publicaciones personales sobre Ummo documentan sus posiciones, pero no demuestran un origen extraterrestre."
+    }
+  },
+  {
+    "id": "marie-julie-jahenny",
+    "name": "Marie-Julie Jahenny",
+    "works": [
+      "jahenny"
+    ],
+    "profile": {
+      "fr": "Figure française de la mystique catholique dont les propos et récits ont été recueillis et diffusés par différents auteurs. Les éditions postérieures sont à comparer avec soin ; les déclarations de phénomènes surnaturels restent des affirmations rapportées.",
+      "en": "A French figure of Catholic mysticism whose accounts were collected and disseminated by various authors. Later editions require careful comparison; statements about supernatural phenomena remain reported claims.",
+      "es": "Figura francesa de la mística católica cuyos relatos fueron recopilados y difundidos por distintos autores. Conviene comparar las ediciones posteriores; los fenómenos sobrenaturales siguen siendo afirmaciones relatadas."
+    }
+  },
+  {
+    "id": "nostradamus",
+    "name": "Michel de Nostredame (Nostradamus)",
+    "works": [
+      "nostradamus"
+    ],
+    "profile": {
+      "fr": "Auteur français de la Renaissance, principalement connu pour ses recueils de quatrains prophétiques. Les Prophéties paraissent au XVIe siècle ; les éditions et interprétations ultérieures doivent être distinguées du texte historique.",
+      "en": "A French Renaissance writer best known for collections of prophetic quatrains. The Prophecies appeared in the sixteenth century; later editions and interpretations should be distinguished from the historical text.",
+      "es": "Autor francés del Renacimiento conocido por sus cuartetas proféticas. Las Profecías aparecen en el siglo XVI; deben distinguirse las ediciones e interpretaciones posteriores del texto histórico."
+    }
+  },
+  {
+    "id": "nikola-tesla",
+    "name": "Nikola Tesla",
+    "works": [
+      "tesla"
+    ],
+    "profile": {
+      "fr": "Inventeur et ingénieur dont les travaux électriques font l’objet d’archives scientifiques et historiques. Les évocations de Tesla dans les entretiens ne doivent pas être confondues avec ses travaux documentés.",
+      "en": "An inventor and engineer whose electrical work is documented through scientific and historical archives. Mentions of Tesla in interviews should be distinguished from his documented work.",
+      "es": "Inventor e ingeniero cuyos trabajos eléctricos se documentan en archivos científicos e históricos. Las menciones de Tesla en entrevistas deben distinguirse de sus trabajos documentados."
+    }
+  },
+  {
+    "id": "philippe-de-lyon",
+    "name": "Nizier Anthelme Philippe",
+    "works": [
+      "philippe-lyon"
+    ],
+    "profile": {
+      "fr": "Figure française associée aux milieux mystiques et à des récits de guérison. La notice de la BnF permet d’identifier le personnage sans authentifier les pouvoirs qui lui ont été attribués.",
+      "en": "A French figure associated with mystical circles and accounts of healing. The BnF record identifies him without authenticating attributed powers.",
+      "es": "Figura francesa asociada con círculos místicos y relatos de curación. La ficha de la BnF lo identifica sin autenticar los poderes que se le atribuyen."
+    }
+  },
+  {
+    "id": "paul-twitchell",
+    "name": "Paul Twitchell",
+    "works": [
+      "twitchell-flute",
+      "twitchell-tiger",
+      "eckankar",
+      "shariyat"
+    ],
+    "profile": {
+      "fr": "Écrivain spirituel associé à la fondation du mouvement Eckankar au XXe siècle. Ses ouvrages et les textes institutionnels du mouvement permettent de situer les références à la spiritualité et aux voyages de l’âme.",
+      "en": "A spiritual writer associated with the founding of the twentieth-century Eckankar movement. His writings and the movement’s institutional texts help contextualise references to spirituality and soul travel.",
+      "es": "Escritor espiritual asociado a la fundación del movimiento Eckankar en el siglo XX. Sus libros y los textos institucionales ayudan a contextualizar las referencias a la espiritualidad y los viajes del alma."
+    }
+  },
+  {
+    "id": "pierre-jovanovic",
+    "name": "Pierre Jovanovic",
+    "works": [
+      "jovanovic"
+    ],
+    "profile": {
+      "fr": "Auteur français dont l’identité bibliographique est documentée par la BnF. Le corpus mentionne son nom ; l’identification d’un ouvrage précis nécessite une référence plus explicite.",
+      "en": "A French author whose bibliographic identity is recorded by the BnF. The corpus mentions his name; identifying a particular work requires a more explicit reference.",
+      "es": "Autor francés cuya identidad bibliográfica registra la BnF. El corpus menciona su nombre; identificar una obra concreta requiere una referencia más explícita."
+    }
+  },
+  {
+    "id": "teilhard-de-chardin",
+    "name": "Pierre Teilhard de Chardin",
+    "works": [
+      "teilhard"
+    ],
+    "profile": {
+      "fr": "Jésuite et penseur qui a développé des réflexions sur l’évolution, la conscience et la dimension cosmique du Christ. Ces rapprochements conceptuels doivent être distingués des déclarations personnelles recueillies dans le corpus.",
+      "en": "A Jesuit thinker who wrote about evolution, consciousness and the cosmic dimension of Christ. Conceptual parallels should be distinguished from personal claims recorded in the corpus.",
+      "es": "Jesuita y pensador que escribió sobre la evolución, la conciencia y la dimensión cósmica de Cristo. Las semejanzas conceptuales deben distinguirse de las declaraciones personales del corpus."
+    }
+  },
+  {
+    "id": "rene-guenon",
+    "name": "René Guénon",
+    "works": [
+      "guenon-roi"
+    ],
+    "profile": {
+      "fr": "Auteur du courant traditionaliste et métaphysique. Le Roi du monde propose une lecture symbolique du centre spirituel ; le dossier le présente comme un rapprochement documentaire, pas comme une lecture dont Durif aurait fait état.",
+      "en": "A traditionalist and metaphysical writer. The King of the World offers a symbolic reading of the spiritual centre; it appears here as context, not as an established reading by Durif.",
+      "es": "Autor tradicionalista y metafísico. El Rey del Mundo propone una lectura simbólica del centro espiritual; se incluye como contexto, no como lectura confirmada de Durif."
+    }
+  },
+  {
+    "id": "robert-charroux",
+    "name": "Robert Charroux",
+    "works": [
+      "charroux-histoire",
+      "charroux-andes"
+    ],
+    "profile": {
+      "fr": "Auteur de livres portant sur des hypothèses historiques et archéologiques spéculatives. Ses ouvrages figurent parmi les lectures de contexte, à ne pas confondre avec les résultats établis de la recherche historique.",
+      "en": "An author of books advancing speculative historical and archaeological hypotheses. His works are contextual readings, not established results of historical research.",
+      "es": "Autor de libros con hipótesis históricas y arqueológicas especulativas. Sus obras son lecturas de contexto, no resultados establecidos de la investigación histórica."
+    }
+  },
+  {
+    "id": "robert-de-boron",
+    "name": "Robert de Boron",
+    "works": [
+      "merlin-boron"
+    ],
+    "profile": {
+      "fr": "Poète de la tradition du Graal et de la littérature arthurienne médiévale. Ses textes participent au rapprochement entre la matière bretonne et les motifs chrétiens ; ce sont des sources littéraires, non des biographies historiques de Merlin.",
+      "en": "A poet of the Grail tradition and medieval Arthurian literature. His works connect British legendary material and Christian motifs; they are literary sources, not historical biographies of Merlin.",
+      "es": "Poeta de la tradición del Grial y de la literatura artúrica medieval. Sus textos relacionan la materia de Bretaña con motivos cristianos; son fuentes literarias, no biografías históricas de Merlín."
+    }
+  },
+  {
+    "id": "sigmund-freud",
+    "name": "Sigmund Freud",
+    "works": [
+      "freud-jung"
+    ],
+    "profile": {
+      "fr": "Médecin et fondateur de la psychanalyse. Ses théories offrent un contexte historique aux références psychologiques dans les entretiens ; elles ne permettent pas de poser un diagnostic à distance.",
+      "en": "A physician and founder of psychoanalysis. His theories provide historical context for psychological references in the interviews; they do not support diagnosis at a distance.",
+      "es": "Médico y fundador del psicoanálisis. Sus teorías ofrecen contexto histórico a las referencias psicológicas de las entrevistas; no permiten diagnosticar a distancia."
+    }
+  },
+  {
+    "id": "victor-hugo",
+    "name": "Victor Hugo",
+    "works": [
+      "victor-hugo"
+    ],
+    "profile": {
+      "fr": "Écrivain français du XIXe siècle, poète, romancier et homme de théâtre. La fiche propose une source bibliographique et ne prétend pas identifier un titre particulier si le corpus ne le permet pas.",
+      "en": "A nineteenth-century French poet, novelist and playwright. The record offers bibliographic context without assigning a particular title when the corpus does not identify one.",
+      "es": "Escritor francés del siglo XIX, poeta, novelista y dramaturgo. La ficha ofrece contexto bibliográfico sin atribuir un título concreto cuando el corpus no lo identifica."
+    }
+  },
+  {
+    "id": "elisabeth-van-buren",
+    "name": "Élisabeth Van Buren",
+    "works": [
+      "van-buren-grand-monarque",
+      "van-buren-refuge"
+    ],
+    "profile": {
+      "fr": "Auteure de livres ésotériques consacrés à des traditions symboliques et prophétiques. La bibliothèque distingue l’édition française du Grand Monarque identifiée par la BnF et les lectures de contexte associées à d’autres ouvrages.",
+      "en": "An author of esoteric books on symbolic and prophetic traditions. The archive distinguishes the French edition of The Grand Monarch identified by the BnF from contextual readings of other works.",
+      "es": "Autora de libros esotéricos sobre tradiciones simbólicas y proféticas. La biblioteca distingue la edición francesa de El Gran Monarca identificada por la BnF de las lecturas contextuales de otras obras."
+    }
+  }
+]
