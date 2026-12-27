@@ -16,10 +16,13 @@ try{old=JSON.parse(await readFile(queuePath,'utf8'));if(!Array.isArray(old))thro
 const queue=new Map(old.filter(v=>!known.has(v.videoId)).map(v=>[v.videoId,v]));
 const args=process.argv.slice(2),fixture=args.includes('--self-test');
 const localWindows='C:/mycode/Tools/toolz/Media-STT/.venv/Scripts/yt-dlp.exe';
-const executable=process.env.DURIF_YTDLP||(process.platform==='win32'?(existsSync(localWindows)?localWindows:'yt-dlp.exe'):'yt-dlp');
+const localPython='C:/mycode/Tools/toolz/Media-STT/.venv/Scripts/python.exe';
+const usePython=!process.env.DURIF_YTDLP && process.platform==='win32' && existsSync(localPython);
+const prefix=usePython?['-m','yt_dlp']:[];
+const executable=process.env.DURIF_YTDLP||(usePython?localPython:null)||(process.platform==='win32'?(existsSync(localWindows)?localWindows:'yt-dlp.exe'):'yt-dlp');
 const searches=[
- {query:'ytsearchdate30:Sylvain Durif',own:false},
- {query:'ytsearchdate20:Sylvain Dürif',own:false},
+ {query:'ytsearch30:Sylvain Durif',own:false},
+ {query:'ytsearch20:Sylvain Dürif',own:false},
  {query:'https://www.youtube.com/@thegreatmonarch/videos',own:true}
 ];
 const failures=[];const checkedAt=new Date().toISOString();let newCount=0,successful=0;
@@ -43,8 +46,8 @@ if(fixture){
  console.log('Watch self-test passed: filtering, known-ID exclusion, deduplication and dates. No live requests.');process.exit(0);
 }
 for(const s of searches){
- const r=spawnSync(executable,['--ignore-config','--flat-playlist','--skip-download','--dump-single-json','--playlist-end','30','--socket-timeout','15',s.query],{encoding:'utf8',timeout:90000,maxBuffer:10*1024*1024,windowsHide:true});
- if(r.error||r.status!==0){failures.push({source:s.query,error:String(r.error??r.stderr??'yt-dlp failed').slice(0,700)});console.error('Source unavailable:',s.query);continue}
+ const r=spawnSync(executable,[...prefix,'--ignore-config','--flat-playlist','--skip-download','--dump-single-json','--playlist-end','30','--socket-timeout','15',s.query],{encoding:'utf8',timeout:90000,maxBuffer:10*1024*1024,windowsHide:true});
+ if(r.error||r.status!==0){failures.push({source:s.query,error:JSON.stringify({error:r.error?.message,status:r.status,signal:r.signal,stderr:r.stderr,stdout:r.stdout}).slice(0,2000)});console.error('Source unavailable:',s.query);continue}
  try{processResult(JSON.parse(r.stdout),s,queue);successful++}
  catch(e){failures.push({source:s.query,error:String(e)});}
 }
