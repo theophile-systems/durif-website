@@ -5,6 +5,7 @@ import '@fontsource-variable/playfair-display';
 import '../styles/global.css';
 import {locales,localeNames,url,date,isIndexable,pageEligible,type Locale,type PageType} from '../lib/site';
 import {copy} from '../lib/copy';
+import {indexCopy} from '../lib/encyclopedia';
 import {schema,ogLocales,shareImage} from '../lib/seo';
 import {authorLabel,updatesLabel,archiveLabels} from '../lib/catalogue';
 import {updatedAt,updateLabel} from '../lib/release';
@@ -12,7 +13,7 @@ interface Props {lang:Locale; type:PageType; id?:string; title:string; descripti
 const {lang,type,id,title,description,heading=title,excludeSearch=false}=Astro.props;
 const c=copy[lang];
 const canonical=Astro.site&&!excludeSearch?new URL(url(lang,type,id),Astro.site):null;
-const links=['library','topics','elvita','references','timeline','about','search'] as const;
+const links=['library','topics','elvita','references','index','timeline','about','search'] as const;
 const is404=excludeSearch;
 const analyticsEnabled=process.env.VERCEL_ENV==='production'&&type!=='search'&&!is404;
 const indexable=isIndexable&&!!canonical&&pageEligible(type,id)&&!is404;
@@ -75,15 +76,15 @@ const picture=shareImage(lang,type,id),pictureAlt=picture.width===1200?heading:c
 <header class="header">
   <div class="shell header-inner">
     <a class="masthead" href={url(lang)}><span class="monogram" aria-hidden="true">SD</span><span><strong>Sylvain Durif</strong><small>{c.brand}</small></span></a>
-    <nav aria-label={c.sectionIndex} class="desktop-nav">{links.map(l=><a href={url(lang,l)} aria-current={(type===l||(type==='interview'&&l==='library')||(type==='topic'&&l==='topics')||(['authors','author','reference'].includes(type)&&l==='references'))?'page':undefined}>{c.nav[l]}</a>)}</nav>
-    <details class="mobile-nav"><summary>{c.menu}<span aria-hidden="true">＋</span></summary><nav aria-label={c.sectionIndex}>{links.map(l=><a href={url(lang,l)}>{c.nav[l]}</a>)}</nav></details>
+    <nav aria-label={c.sectionIndex} class="desktop-nav">{links.map(l=><a href={url(lang,l)} aria-current={(type===l||(type==='interview'&&l==='library')||(type==='topic'&&l==='topics')||(type==='entity'&&l==='index')||(['authors','author','reference'].includes(type)&&l==='references'))?'page':undefined}>{l==='index'?indexCopy[lang].nav:c.nav[l]}</a>)}</nav>
+    <details class="mobile-nav"><summary>{c.menu}<span aria-hidden="true">＋</span></summary><nav aria-label={c.sectionIndex}>{links.map(l=><a href={url(lang,l)}>{l==='index'?indexCopy[lang].nav:c.nav[l]}</a>)}</nav></details>
   </div>
 </header>
 <main id="main" data-pagefind-body={type!=='search'&&!is404?true:undefined} data-pagefind-meta={"title:"+heading} data-pagefind-filter={"type:"+type}><slot/></main>
 <footer class="footer">
   <div class="shell footer-grid">
     <div><a class="footer-brand" href={url(lang)}>Sylvain Durif <span>· {c.brand}</span></a><p>{c.notice}</p><p>{c.disclaimer}</p></div>
-    <div class="footer-nav"><a href={url(lang,'library')}>{c.nav.library}</a><a href={url(lang,'references')}>{c.nav.references}</a><a href={url(lang,'about')}>{c.nav.about}</a><a href={url(lang,'search')}>{c.nav.search}</a><a href={url(lang,'authors')}>{authorLabel(lang)}</a><a href={url(lang,'updates')}>{updatesLabel(lang)}</a><a href={rss}>{archiveLabels[lang].rss}</a></div>
+    <div class="footer-nav"><a href={url(lang,'library')}>{c.nav.library}</a><a href={url(lang,'references')}>{c.nav.references}</a><a href={url(lang,'about')}>{c.nav.about}</a><a href={url(lang,'search')}>{c.nav.search}</a><a href={url(lang,'authors')}>{authorLabel(lang)}</a><a href={url(lang,'index')}>{indexCopy[lang].title}</a><a href={url(lang,'updates')}>{updatesLabel(lang)}</a><a href={rss}>{archiveLabels[lang].rss}</a></div>
     <div class="footer-credit"><span>{c.credits}</span><a href="https://theophile.systems/" target="_blank" rel="noopener noreferrer"><strong>Théophile</strong> Systems</a><small>{c.independent}</small><small>kOA Digital Ecosystem · {lang==='fr'?'intégration prévue':lang==='en'?'planned integration':'integración prevista'}</small></div>
   </div>
 </footer>

@@ -26,7 +26,249 @@
         "summary": "Repaso de sus apariciones mediáticas y su actividad pública."
       }
     },
-    "clips": []
+    "clips": [],
+    "kind": "interview"
+  },
+  {
+    "id": "010",
+    "videoId": "5FoAz8MnxJQ",
+    "originalTitle": "« J'ai révélé le vrai visage de Macron, on a menacé de m'enterrer vivant » | Sylvain Durif",
+    "channel": "Bobby San",
+    "date": "2026-12-23",
+    "duration": 6272,
+    "url": "https://www.youtube.com/watch?v=5FoAz8MnxJQ",
+    "tags": [
+      "Spiritualité",
+      "Références",
+      "Elvita",
+      "Institutions"
+    ],
+    "kind": "interview",
+    "sourceLanguage": "fr",
+    "recordId": "durif-interview-010",
+    "locales": {
+      "fr": {
+        "title": "Entretien avec Bobby San",
+        "summary": "Récit de son parcours et de ses interprétations spirituelles, description détaillée de son projet Elvita et déclarations sur sa vie publique. Les affirmations extraordinaires et les accusations évoquées ne sont pas établies par cet entretien."
+      },
+      "en": {
+        "title": "Interview with Bobby San",
+        "summary": "An account of his life and spiritual interpretations, a detailed description of Elvita and statements about public life. Extraordinary claims and allegations raised in the interview are not established by it."
+      },
+      "es": {
+        "title": "Entrevista con Bobby San",
+        "summary": "Relato de su trayectoria e interpretaciones espirituales, descripción detallada de Elvita y declaraciones sobre su vida pública. La entrevista no demuestra afirmaciones extraordinarias ni acusaciones."
+      }
+    },
+    "clips": [
+      {
+        "start": "00:15:18",
+        "end": "00:15:52",
+        "seconds": 918,
+        "dossier": "propheties",
+        "locales": {
+          "fr": {
+            "title": "Christ cosmique et Jean-Baptiste",
+            "description": "Il précise ne pas se présenter comme Jésus et associe plutôt une même énergie à Jean-Baptiste, à Merlin, à l’Homme vert et au Grand Monarque. Cette assimilation est personnelle."
+          },
+          "en": {
+            "title": "Cosmic Christ and John the Baptist",
+            "description": "He says he is not Jesus and associates one energy with John the Baptist, Merlin, the Green Man and the Grand Monarch. This is his personal interpretation."
+          },
+          "es": {
+            "title": "Cristo cósmico y Juan el Bautista",
+            "description": "Aclara que no se presenta como Jesús y asocia una misma energía con Juan el Bautista, Merlín, el Hombre Verde y el Gran Monarca. Es una interpretación personal."
+          }
+        },
+        "recordId": "durif-interview-010-t918",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:16:13",
+        "end": "00:18:58",
+        "seconds": 973,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "La sourate de la Caverne et al-Khidr",
+            "description": "Il raconte l’épisode de Moïse de la sourate 18 selon sa propre lecture et assimile le personnage traditionnellement appelé al-Khidr à l’Homme vert. Le texte coranique ne formule pas cette identification à Durif."
+          },
+          "en": {
+            "title": "The Cave surah and al-Khidr",
+            "description": "He retells Moses’ encounter in surah 18 according to his own reading and equates the figure traditionally called al-Khidr with the Green Man. The Qur’anic text makes no identification with Durif."
+          },
+          "es": {
+            "title": "La sura de la Caverna y al-Jidr",
+            "description": "Relata el episodio de Moisés en la sura 18 según su propia lectura y equipara a la figura conocida tradicionalmente como al-Jidr con el Hombre Verde. El texto coránico no identifica a Durif."
+          }
+        },
+        "recordId": "durif-interview-010-t973",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:19:00",
+        "end": "00:19:26",
+        "seconds": 1140,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "Lectures des textes religieux",
+            "description": "Il dit ne pas avoir lu la Torah et consulter ponctuellement la Bible et des traductions françaises du Coran. Cette précision évite de lui attribuer une lecture intégrale de ces textes."
+          },
+          "en": {
+            "title": "Reading religious texts",
+            "description": "He says he has not read the Torah, and reads occasional passages of the Bible and French translations of the Qur’an. This does not amount to having read them in full."
+          },
+          "es": {
+            "title": "Lectura de textos religiosos",
+            "description": "Dice no haber leído la Torá y consultar pasajes de la Biblia y traducciones francesas del Corán. No equivale a una lectura completa."
+          }
+        },
+        "recordId": "durif-interview-010-t1140",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:19:59",
+        "end": "00:20:18",
+        "seconds": 1199,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "Synchronicité et Fulcanelli",
+            "description": "Il cite Le Mystère des cathédrales de Fulcanelli parmi ses lectures ésotériques et relie sa recherche à la synchronicité. Le lien relève de son récit personnel."
+          },
+          "en": {
+            "title": "Synchronicity and Fulcanelli",
+            "description": "He cites Fulcanelli’s The Mystery of the Cathedrals among his esoteric readings and connects his search with synchronicity. This is his personal account."
+          },
+          "es": {
+            "title": "Sincronicidad y Fulcanelli",
+            "description": "Cita El misterio de las catedrales de Fulcanelli entre sus lecturas esotéricas y vincula su búsqueda con la sincronicidad. Es su relato personal."
+          }
+        },
+        "recordId": "durif-interview-010-t1199",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:22:56",
+        "end": "00:23:32",
+        "seconds": 1376,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "Ben-Hur, le Graal et la régénération",
+            "description": "Il évoque les chevaux du film Ben-Hur et des correspondances astronomiques qu’il interprète comme une clé de régénération. Aucun pouvoir de régénération ou d’immortalité n’est démontré."
+          },
+          "en": {
+            "title": "Ben-Hur, the Grail and regeneration",
+            "description": "He refers to the horses in Ben-Hur and astronomical associations which he interprets as a key to regeneration. No ability to regenerate or become immortal is demonstrated."
+          },
+          "es": {
+            "title": "Ben-Hur, el Grial y la regeneración",
+            "description": "Evoca los caballos de Ben-Hur y correspondencias astronómicas que interpreta como clave de regeneración. No se demuestra regeneración ni inmortalidad."
+          }
+        },
+        "recordId": "durif-interview-010-t1376",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:31:39",
+        "end": "00:32:06",
+        "seconds": 1899,
+        "dossier": "propheties",
+        "locales": {
+          "fr": {
+            "title": "Retour sur Bugarach et 2012",
+            "description": "Il présente décembre 2012 comme un changement de cycle et une révélation identitaire plutôt que comme la fin du monde. C’est sa lecture rétrospective."
+          },
+          "en": {
+            "title": "Looking back at Bugarach and 2012",
+            "description": "He presents December 2012 as a change of cycle and a revelation of identity rather than the end of the world. This is his retrospective interpretation."
+          },
+          "es": {
+            "title": "Mirada retrospectiva a Bugarach y 2012",
+            "description": "Presenta diciembre de 2012 como un cambio de ciclo y una revelación de identidad en vez del fin del mundo. Es su interpretación retrospectiva."
+          }
+        },
+        "recordId": "durif-interview-010-t1899",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:49:21",
+        "end": "00:50:20",
+        "seconds": 2961,
+        "dossier": "cooperation",
+        "locales": {
+          "fr": {
+            "title": "Parcours informatique revendiqué",
+            "description": "Il décrit un parcours de programmeur et de professionnel des services en ligne, qu’il présente comme l’origine d’Elvita. Les employeurs et fonctions cités demandent des pièces indépendantes pour être confirmés."
+          },
+          "en": {
+            "title": "Reported computing career",
+            "description": "He describes a career in programming and online services as the origin of Elvita. The employers and roles mentioned require independent documentation."
+          },
+          "es": {
+            "title": "Trayectoria informática declarada",
+            "description": "Describe una carrera en programación y servicios en línea como origen de Elvita. Los empleadores y cargos mencionados requieren documentación independiente."
+          }
+        },
+        "recordId": "durif-interview-010-t2961",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:51:39",
+        "end": "00:52:26",
+        "seconds": 3099,
+        "dossier": "cooperation",
+        "locales": {
+          "fr": {
+            "title": "Elvita : dialogue et rapprochement offre-demande",
+            "description": "Il illustre un moteur qui affine une demande par des questions et relie rapidement des personnes selon leurs critères, avec une ambition universelle et multilingue. Il décrit un usage envisagé ; la performance effective n’est pas mesurée ici."
+          },
+          "en": {
+            "title": "Elvita: dialogue and supply-demand matching",
+            "description": "He illustrates an engine that refines requests through questions and quickly matches people by criteria, with multilingual and universal ambitions. This is a proposed use, not a performance test."
+          },
+          "es": {
+            "title": "Elvita: diálogo y cruce de oferta y demanda",
+            "description": "Ilustra un motor que afina la solicitud mediante preguntas y conecta personas según criterios, con ambición universal y multilingüe. Es un uso propuesto, no una prueba de rendimiento."
+          }
+        },
+        "recordId": "durif-interview-010-t3099",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:53:22",
+        "end": "00:53:31",
+        "seconds": 3202,
+        "dossier": "cooperation",
+        "locales": {
+          "fr": {
+            "title": "Brevet et valeur revendiquée",
+            "description": "Il évoque le dépôt de 2004, une estimation financière et le maintien du brevet. Les documents de brevet ne démontrent ni cette valorisation ni un produit opérationnel."
+          },
+          "en": {
+            "title": "Patent and claimed valuation",
+            "description": "He discusses the 2004 filing, a financial valuation and patent maintenance. Patent documents do not establish that valuation or a working product."
+          },
+          "es": {
+            "title": "Patente y valoración declarada",
+            "description": "Menciona la solicitud de 2004, una valoración y el mantenimiento de la patente. Los documentos de patente no demuestran esa valoración ni un producto funcional."
+          }
+        },
+        "recordId": "durif-interview-010-t3202",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      }
+    ]
   },
   {
     "id": "004",
@@ -242,7 +484,8 @@
           }
         }
       }
-    ]
+    ],
+    "kind": "interview"
   },
   {
     "id": "007",
@@ -320,7 +563,8 @@
           }
         }
       }
-    ]
+    ],
+    "kind": "interview"
   },
   {
     "id": "003",
@@ -420,7 +664,8 @@
           }
         }
       }
-    ]
+    ],
+    "kind": "interview"
   },
   {
     "id": "002",
@@ -545,7 +790,8 @@
           }
         }
       }
-    ]
+    ],
+    "kind": "interview"
   },
   {
     "id": "006",
@@ -622,7 +868,8 @@
           }
         }
       }
-    ]
+    ],
+    "kind": "interview"
   },
   {
     "id": "001",
@@ -931,7 +1178,8 @@
           }
         }
       }
-    ]
+    ],
+    "kind": "interview"
   },
   {
     "id": "008",
@@ -1054,7 +1302,8 @@
           }
         }
       }
-    ]
+    ],
+    "kind": "interview"
   },
   {
     "id": "009",
@@ -1154,6 +1403,754 @@
             "description": "Vincula su identidad con la energía de Juan el Bautista y expone la relación que establece con Jesús. Es su interpretación espiritual."
           }
         }
+      }
+    ],
+    "kind": "interview"
+  },
+  {
+    "id": "012",
+    "videoId": "Xp5zFMC0yBc",
+    "originalTitle": "24H AVEC SYLVAIN DURIF !",
+    "channel": "Guive",
+    "date": "2026-11-01",
+    "duration": 2450,
+    "url": "https://www.youtube.com/watch?v=Xp5zFMC0yBc",
+    "tags": [
+      "Spiritualité",
+      "Références",
+      "Elvita",
+      "Institutions"
+    ],
+    "kind": "appearance",
+    "sourceLanguage": "fr",
+    "recordId": "durif-interview-012",
+    "locales": {
+      "fr": {
+        "title": "24 h avec Sylvain Durif — Guive",
+        "summary": "Vidéo d’immersion mêlant conversations, divertissement et mises en scène. Les passages retenus portent sur l’imaginaire arthurien, le brevet et le cercle Elvita."
+      },
+      "en": {
+        "title": "24 hours with Sylvain Durif — Guive",
+        "summary": "An immersive video mixing conversations, entertainment and staged scenes. The selected passages concern Arthurian imagery, the patent and the Elvita circle."
+      },
+      "es": {
+        "title": "24 horas con Sylvain Durif — Guive",
+        "summary": "Vídeo de inmersión que combina conversaciones, entretenimiento y escenas preparadas. Los pasajes seleccionados abordan el imaginario artúrico, la patente y el círculo Elvita."
+      }
+    },
+    "clips": [
+      {
+        "start": "00:00:35",
+        "end": "00:01:11",
+        "seconds": 35,
+        "dossier": "arthurien",
+        "locales": {
+          "fr": {
+            "title": "Bâton attribué à Merlin et Brocéliande",
+            "description": "Il montre un bâton qu’il associe à Merlin et raconte les circonstances de sa réception. La provenance légendaire n’est pas établie par la vidéo."
+          },
+          "en": {
+            "title": "Staff attributed to Merlin and Brocéliande",
+            "description": "He shows a staff he associates with Merlin and describes receiving it. Its legendary provenance is not established by the video."
+          },
+          "es": {
+            "title": "Bastón atribuido a Merlín y Brocéliande",
+            "description": "Muestra un bastón que asocia con Merlín y cuenta cómo lo recibió. El vídeo no establece una procedencia legendaria."
+          }
+        },
+        "recordId": "durif-interview-012-t35",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:06:26",
+        "end": "00:07:13",
+        "seconds": 386,
+        "dossier": "arthurien",
+        "locales": {
+          "fr": {
+            "title": "Sylvanus, Viviane et l’Homme vert",
+            "description": "Une question sur Merlin conduit à son récit d’une visite et d’une affiche qui, selon lui, associait Sylvanus, l’Homme vert et le Grand Monarque. Il en tire une interprétation identitaire."
+          },
+          "en": {
+            "title": "Sylvanus, Viviane and the Green Man",
+            "description": "Asked about Merlin, he recounts a visit and a poster which he says connected Sylvanus, the Green Man and the Grand Monarch. He draws a personal interpretation of identity from it."
+          },
+          "es": {
+            "title": "Sylvanus, Viviana y el Hombre Verde",
+            "description": "Una pregunta sobre Merlín conduce al relato de una visita y un cartel que, según él, asociaba a Sylvanus, el Hombre Verde y el Gran Monarca. Extrae una interpretación de identidad."
+          }
+        },
+        "recordId": "durif-interview-012-t386",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:17:23",
+        "end": "00:17:32",
+        "seconds": 1043,
+        "dossier": "cooperation",
+        "locales": {
+          "fr": {
+            "title": "Exploitation du projet non réalisée à cette époque",
+            "description": "Il dit ne pas avoir eu les moyens de financer l’exploitation de son projet en 2004-2005. Cette déclaration ne confirme pas son état technique à une autre date."
+          },
+          "en": {
+            "title": "Project not implemented at that time",
+            "description": "He says he lacked the means to finance exploitation of the project in 2004–2005. This does not establish its technical state at another date."
+          },
+          "es": {
+            "title": "Proyecto no explotado en aquella época",
+            "description": "Dice no haber tenido medios para financiar la explotación del proyecto en 2004-2005. No establece su estado técnico en otra fecha."
+          }
+        },
+        "recordId": "durif-interview-012-t1043",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:26:06",
+        "end": "00:26:32",
+        "seconds": 1566,
+        "dossier": "institutions",
+        "locales": {
+          "fr": {
+            "title": "Équipe Elvita évoquée",
+            "description": "Dans le cadre de la vidéo, il évoque un groupe Elvita et une équipe dédiée à son activité publique. Cela documente ses déclarations, sans confirmer la composition ou le statut juridique de cette organisation."
+          },
+          "en": {
+            "title": "Elvita team mentioned",
+            "description": "During the video he mentions an Elvita group and a team supporting his public activity. This documents his statements without confirming the organization’s membership or legal status."
+          },
+          "es": {
+            "title": "Equipo Elvita mencionado",
+            "description": "Durante el vídeo menciona un grupo Elvita y un equipo dedicado a su actividad pública. Documenta sus declaraciones sin confirmar la composición o la situación jurídica de la organización."
+          }
+        },
+        "recordId": "durif-interview-012-t1566",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      }
+    ]
+  },
+  {
+    "id": "011",
+    "videoId": "gtdoJ47eYsw",
+    "originalTitle": "SYLVAIN DURIF : LE GRAND ENTRETIEN (La Vérité sur 2027)",
+    "channel": "Face à Alex",
+    "date": "2026-10-30",
+    "duration": 5018,
+    "url": "https://www.youtube.com/watch?v=gtdoJ47eYsw",
+    "tags": [
+      "Spiritualité",
+      "Références",
+      "Elvita",
+      "Institutions"
+    ],
+    "kind": "interview",
+    "sourceLanguage": "fr",
+    "recordId": "durif-interview-011",
+    "locales": {
+      "fr": {
+        "title": "Le grand entretien — Face à Alex",
+        "summary": "Interprétations prophétiques et généalogiques, vision politique et présentation de l’algorithme Elvita. Les titres et fonctions qu’il revendique ne constituent pas un statut officiel."
+      },
+      "en": {
+        "title": "The long interview — Face à Alex",
+        "summary": "Prophetic and genealogical interpretations, political ideas and an explanation of the Elvita algorithm. Claimed titles and roles are not official status."
+      },
+      "es": {
+        "title": "La gran entrevista — Face à Alex",
+        "summary": "Interpretaciones proféticas y genealógicas, visión política y exposición del algoritmo Elvita. Los títulos y funciones reivindicados no constituyen reconocimiento oficial."
+      }
+    },
+    "clips": [
+      {
+        "start": "00:15:08",
+        "end": "00:15:50",
+        "seconds": 908,
+        "dossier": "propheties",
+        "locales": {
+          "fr": {
+            "title": "Prophéties du roi caché et du dernier pape",
+            "description": "Il invoque Nostradamus, Marie-Julie Jahenny et la prophétie attribuée à Malachie, ainsi qu’un nom possiblement identifiable à l’abbé Souffrant. Son rapprochement de Sylvain-Pierre avec Petrus Romanus est une interprétation, et non une preuve."
+          },
+          "en": {
+            "title": "Prophecies of the hidden king and last pope",
+            "description": "He invokes Nostradamus, Marie-Julie Jahenny and the prophecy attributed to Malachy, as well as a name possibly referring to Abbé Souffrant. His association of Sylvain-Pierre with Petrus Romanus is an interpretation, not proof."
+          },
+          "es": {
+            "title": "Profecías del rey oculto y del último papa",
+            "description": "Invoca a Nostradamus, Marie-Julie Jahenny y la profecía atribuida a Malaquías, además de un nombre posiblemente referido al abate Souffrant. Su asociación de Sylvain-Pierre con Petrus Romanus es una interpretación, no una prueba."
+          }
+        },
+        "recordId": "durif-interview-011-t908",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:31:55",
+        "end": "00:32:34",
+        "seconds": 1915,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "Agartha, Telos et Shambhala",
+            "description": "Il associe la gouvernance Elvita à des récits de civilisations extraterrestres et souterraines, et cite Agartha, Telos et Shambhala. L’entretien n’établit pas leur existence matérielle."
+          },
+          "en": {
+            "title": "Agartha, Telos and Shambhala",
+            "description": "He connects Elvita with accounts of extraterrestrial and underground civilizations and names Agartha, Telos and Shambhala. The interview does not establish their physical existence."
+          },
+          "es": {
+            "title": "Agartha, Telos y Shambhala",
+            "description": "Relaciona Elvita con relatos de civilizaciones extraterrestres y subterráneas y cita Agartha, Telos y Shambhala. La entrevista no establece su existencia material."
+          }
+        },
+        "recordId": "durif-interview-011-t1915",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:35:17",
+        "end": "00:35:47",
+        "seconds": 2117,
+        "dossier": "cooperation",
+        "locales": {
+          "fr": {
+            "title": "L’idéal de bonheur associé à Elvita",
+            "description": "Interrogé sur le slogan d’Elvita, il décrit son objectif comme une société de bonheur pour tous. Cette déclaration d’intention ne constitue pas une évaluation des résultats."
+          },
+          "en": {
+            "title": "The ideal of happiness associated with Elvita",
+            "description": "Asked about Elvita’s slogan, he describes its goal as a society of happiness for all. This is a statement of intent, not an outcomes evaluation."
+          },
+          "es": {
+            "title": "El ideal de felicidad asociado a Elvita",
+            "description": "Preguntado por el lema de Elvita, describe como objetivo una sociedad de felicidad para todos. Es una declaración de intención, no una evaluación de resultados."
+          }
+        },
+        "recordId": "durif-interview-011-t2117",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:38:05",
+        "end": "00:38:43",
+        "seconds": 2285,
+        "dossier": "institutions",
+        "locales": {
+          "fr": {
+            "title": "Cercle des incorruptibles et monarchie",
+            "description": "Il propose de rassembler des responsables qu’il considère intègres, puis décrit la transition désirée vers une monarchie absolue de droit divin. Le passage ne décrit pas une gouvernance démocratique déjà instituée."
+          },
+          "en": {
+            "title": "Circle of the incorruptibles and monarchy",
+            "description": "He proposes gathering individuals he considers upright, then describes a desired transition to absolute monarchy by divine right. It does not describe an established democratic governance system."
+          },
+          "es": {
+            "title": "Círculo de los incorruptibles y monarquía",
+            "description": "Propone reunir responsables que considera íntegros y describe una transición deseada a la monarquía absoluta de derecho divino. No describe una gobernanza democrática ya establecida."
+          }
+        },
+        "recordId": "durif-interview-011-t2285",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:39:50",
+        "end": "00:40:05",
+        "seconds": 2390,
+        "dossier": "institutions",
+        "locales": {
+          "fr": {
+            "title": "Programmes et manifeste évoqués",
+            "description": "Il mentionne des programmes de 2017 et 2027 ainsi qu’un manifeste des Cités de lumière qu’il date de 2013. L’entretien atteste leur évocation ; les documents et leurs versions restent à obtenir."
+          },
+          "en": {
+            "title": "Programmes and manifesto mentioned",
+            "description": "He mentions 2017 and 2027 programmes and a Cities of Light manifesto he dates to 2013. The interview establishes that he mentions them; the documents and versions remain to be obtained."
+          },
+          "es": {
+            "title": "Programas y manifiesto mencionados",
+            "description": "Menciona programas de 2017 y 2027 y un manifiesto de las Ciudades de Luz que fecha en 2013. La entrevista acredita la mención; faltan los documentos y sus versiones."
+          }
+        },
+        "recordId": "durif-interview-011-t2390",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:43:53",
+        "end": "00:44:51",
+        "seconds": 2633,
+        "dossier": "cooperation",
+        "locales": {
+          "fr": {
+            "title": "Intermédiation de masse en temps réel",
+            "description": "Il expose le principe d’un dialogue en langage naturel, d’interprétation de demandes courtes et de mise en relation multilingue. Ce passage peut être comparé aux documents du brevet de 2004, sans inférer une capacité opérationnelle actuelle."
+          },
+          "en": {
+            "title": "Real-time mass intermediation",
+            "description": "He explains natural-language dialogue, interpretation of short requests and multilingual matching. This can be compared with the 2004 patent documents without inferring current operational capability."
+          },
+          "es": {
+            "title": "Intermediación masiva en tiempo real",
+            "description": "Expone diálogo en lenguaje natural, interpretación de solicitudes breves y conexión multilingüe. Puede compararse con los documentos de patente de 2004 sin inferir capacidad operativa actual."
+          }
+        },
+        "recordId": "durif-interview-011-t2633",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:46:08",
+        "end": "00:46:45",
+        "seconds": 2768,
+        "dossier": "cooperation",
+        "locales": {
+          "fr": {
+            "title": "Information et projets individuels",
+            "description": "Il dit vouloir rendre accessible une infrastructure d’information permettant à chacun de trouver des ressources pour ses projets. Il l’associe à une ambition de bien-être individuel et collectif."
+          },
+          "en": {
+            "title": "Information and individual projects",
+            "description": "He says he wants an information infrastructure accessible to everyone for finding resources for their projects, linking it to individual and collective well-being."
+          },
+          "es": {
+            "title": "Información y proyectos individuales",
+            "description": "Dice querer una infraestructura de información accesible para encontrar recursos para proyectos personales, vinculándola al bienestar individual y colectivo."
+          }
+        },
+        "recordId": "durif-interview-011-t2768",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "01:15:48",
+        "end": "01:16:06",
+        "seconds": 4548,
+        "dossier": "propheties",
+        "locales": {
+          "fr": {
+            "title": "Apocalypse comprise comme révélation",
+            "description": "Il revient sur Bugarach et donne au mot apocalypse le sens de révélation de sa propre identité. La définition du terme ne suffit pas à établir son interprétation messianique."
+          },
+          "en": {
+            "title": "Apocalypse understood as revelation",
+            "description": "He looks back at Bugarach and interprets apocalypse as the revelation of his own identity. The meaning of the term does not establish his messianic interpretation."
+          },
+          "es": {
+            "title": "Apocalipsis entendido como revelación",
+            "description": "Vuelve a Bugarach e interpreta el apocalipsis como revelación de su identidad. El significado del término no demuestra su interpretación mesiánica."
+          }
+        },
+        "recordId": "durif-interview-011-t4548",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      }
+    ]
+  },
+  {
+    "id": "015",
+    "videoId": "-XC4ZX9WR1Y",
+    "originalTitle": "Avertissement pré-électoral du 18 juin 2024. Appel à l'abstention.",
+    "channel": "Sylvain Pierre Durif",
+    "date": "2024-06-28",
+    "duration": 587,
+    "url": "https://www.youtube.com/watch?v=-XC4ZX9WR1Y",
+    "tags": [
+      "Institutions",
+      "Spiritualité"
+    ],
+    "kind": "clip",
+    "sourceLanguage": "fr",
+    "recordId": "durif-interview-015",
+    "locales": {
+      "fr": {
+        "title": "Déclaration préélectorale de juin 2024",
+        "summary": "Publication du 28 juin 2024 dont le titre renvoie au 18 juin. Elle contient un appel à l’abstention dans le contexte des législatives de 2024, accompagné d’allégations conspirationnistes non établies."
+      },
+      "en": {
+        "title": "Pre-election statement of June 2024",
+        "summary": "Published 28 June 2024; its title refers to 18 June. It includes a call to abstain in the 2024 legislative elections and unsubstantiated conspiracy allegations."
+      },
+      "es": {
+        "title": "Declaración preelectoral de junio de 2024",
+        "summary": "Publicación del 28 de junio de 2024 cuyo título se refiere al 18 de junio. Contiene un llamamiento a la abstención en las legislativas de 2024 y alegaciones conspirativas sin demostrar."
+      }
+    },
+    "clips": [
+      {
+        "start": "00:02:21",
+        "end": "00:02:41",
+        "seconds": 141,
+        "dossier": "institutions",
+        "locales": {
+          "fr": {
+            "title": "Codex Alimentarius : affirmation et document",
+            "description": "Il attribue au Codex Alimentarius un projet de dépopulation sans preuve. Les documents de la FAO et de l’OMS décrivent au contraire un recueil de normes alimentaires et d’hygiène destiné à protéger la santé des consommateurs."
+          },
+          "en": {
+            "title": "Codex Alimentarius: claim and documentation",
+            "description": "He attributes a depopulation project to the Codex Alimentarius without evidence. FAO and WHO documentation instead describes food and hygiene standards intended to protect consumer health."
+          },
+          "es": {
+            "title": "Codex Alimentarius: afirmación y documentación",
+            "description": "Atribuye al Codex Alimentarius un proyecto de despoblación sin pruebas. La FAO y la OMS lo describen como normas alimentarias y de higiene para proteger la salud de los consumidores."
+          }
+        },
+        "recordId": "durif-interview-015-t141",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:09:12",
+        "end": "00:09:38",
+        "seconds": 552,
+        "dossier": "institutions",
+        "locales": {
+          "fr": {
+            "title": "Appel à l’abstention en 2024",
+            "description": "En conclusion de cette vidéo de juin 2024, il dit avoir invité le public à s’abstenir. C’est une déclaration historique située, non une consigne de ce portail."
+          },
+          "en": {
+            "title": "Call to abstain in 2024",
+            "description": "At the end of the June 2024 video he says he had called on the public to abstain. This is a historical statement, not an instruction from the portal."
+          },
+          "es": {
+            "title": "Llamamiento a la abstención en 2024",
+            "description": "Al final del vídeo de junio de 2024 dice haber llamado a la abstención. Es una declaración histórica, no una instrucción del portal."
+          }
+        },
+        "recordId": "durif-interview-015-t552",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      }
+    ]
+  },
+  {
+    "id": "016",
+    "videoId": "ixlZwg8hJXs",
+    "originalTitle": "De la stratégie des illuminati",
+    "channel": "Sylvain Pierre Durif",
+    "date": "2024-05-21",
+    "duration": 135,
+    "url": "https://www.youtube.com/watch?v=ixlZwg8hJXs",
+    "tags": [
+      "Institutions"
+    ],
+    "kind": "clip",
+    "sourceLanguage": "fr",
+    "recordId": "durif-interview-016",
+    "locales": {
+      "fr": {
+        "title": "Déclaration sur la stratégie des Illuminati — mai 2024",
+        "summary": "Publication du 21 mai 2024, dans laquelle Durif expose sa lecture conspirationniste de la géopolitique. Ses allégations ne sont pas présentées comme des faits."
+      },
+      "en": {
+        "title": "Statement about the Illuminati — May 2024",
+        "summary": "Published 21 May 2024, the statement presents Durif’s conspiratorial interpretation of geopolitics. His allegations are not presented as facts."
+      },
+      "es": {
+        "title": "Declaración sobre los Illuminati — mayo de 2024",
+        "summary": "Publicación del 21 de mayo de 2024 en la que Durif expone su lectura conspirativa de la geopolítica. Sus alegaciones no se presentan como hechos."
+      }
+    },
+    "clips": [
+      {
+        "start": "00:00:00",
+        "end": "00:00:13",
+        "seconds": 0,
+        "dossier": "institutions",
+        "locales": {
+          "fr": {
+            "title": "Titres revendiqués et nom Elvita",
+            "description": "Il se présente à l’aide de titres politiques et spirituels et se réclame d’Elvita. Il s’agit d’une auto-présentation, non de fonctions reconnues."
+          },
+          "en": {
+            "title": "Claimed titles and Elvita name",
+            "description": "He introduces himself using political and spiritual titles and refers to Elvita. This is self-description, not recognized offices."
+          },
+          "es": {
+            "title": "Títulos reivindicados y nombre Elvita",
+            "description": "Se presenta con títulos políticos y espirituales y alude a Elvita. Es una autopresentación, no cargos reconocidos."
+          }
+        },
+        "recordId": "durif-interview-016-t0",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:01:10",
+        "end": "00:01:42",
+        "seconds": 70,
+        "dossier": "institutions",
+        "locales": {
+          "fr": {
+            "title": "Lecture conspirationniste de la géopolitique",
+            "description": "Il attribue des conflits à un réseau secret nommé Illuminati et exprime son soutien à la Russie. Le passage ne démontre ni les accusations ni les causes historiques qu’il avance."
+          },
+          "en": {
+            "title": "Conspiratorial reading of geopolitics",
+            "description": "He attributes conflicts to a secret network he calls the Illuminati and expresses support for Russia. This does not establish his allegations or proposed historical causes."
+          },
+          "es": {
+            "title": "Lectura conspirativa de la geopolítica",
+            "description": "Atribuye conflictos a una red secreta llamada Illuminati y expresa apoyo a Rusia. El pasaje no demuestra sus acusaciones ni las causas históricas propuestas."
+          }
+        },
+        "recordId": "durif-interview-016-t70",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      }
+    ]
+  },
+  {
+    "id": "013",
+    "videoId": "zCUG5eicBC4",
+    "originalTitle": "Sylvain Durif, Le Grand Monarque, le Christ cosmique",
+    "channel": "Sylvain Pierre Durif",
+    "date": "2012-12-30",
+    "duration": 213,
+    "url": "https://www.youtube.com/watch?v=zCUG5eicBC4",
+    "tags": [
+      "Spiritualité",
+      "Références"
+    ],
+    "kind": "clip",
+    "sourceLanguage": "fr",
+    "recordId": "durif-interview-013",
+    "locales": {
+      "fr": {
+        "title": "Archive de Bugarach — entretien de décembre 2012",
+        "summary": "Archive publiée le 30 décembre 2012 : les thèmes de l’Homme vert, des visions, du Christ cosmique et du changement de dimension apparaissent déjà dans son discours."
+      },
+      "en": {
+        "title": "Bugarach archive — December 2012 interview",
+        "summary": "Archive published 30 December 2012: the Green Man, visions, the Cosmic Christ and dimensional change are already present in his discourse."
+      },
+      "es": {
+        "title": "Archivo de Bugarach — entrevista de diciembre de 2012",
+        "summary": "Archivo publicado el 30 de diciembre de 2012: el Hombre Verde, las visiones, el Cristo cósmico y el cambio de dimensión ya aparecen en su discurso."
+      }
+    },
+    "clips": [
+      {
+        "start": "00:00:00",
+        "end": "00:00:14",
+        "seconds": 0,
+        "dossier": "arthurien",
+        "locales": {
+          "fr": {
+            "title": "Oriana et l’Homme vert",
+            "description": "Il donne son nom et le nom spirituel Oriana dans la transcription, puis s’associe à l’Homme vert et au Grand Monarque. La graphie du nom spirituel reste à confirmer à l’écoute."
+          },
+          "en": {
+            "title": "Oriana and the Green Man",
+            "description": "He gives his name and the spiritual name Oriana in the transcript, then associates himself with the Green Man and Grand Monarch. The spelling of the spiritual name should be checked against the audio."
+          },
+          "es": {
+            "title": "Oriana y el Hombre Verde",
+            "description": "Da su nombre y el nombre espiritual Oriana en la transcripción, y se asocia con el Hombre Verde y el Gran Monarca. La grafía del nombre espiritual requiere comprobación."
+          }
+        },
+        "recordId": "durif-interview-013-t0",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:00:14",
+        "end": "00:00:36",
+        "seconds": 14,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "Vierge Marie et expériences rapportées",
+            "description": "Il raconte des expériences qu’il situe dans son enfance et qu’il attribue à des vaisseaux associés à la Vierge Marie. Ces affirmations extraordinaires ne sont pas corroborées."
+          },
+          "en": {
+            "title": "Mary and reported experiences",
+            "description": "He describes experiences he dates to childhood and attributes to vessels associated with the Virgin Mary. These extraordinary claims are not corroborated."
+          },
+          "es": {
+            "title": "María y experiencias relatadas",
+            "description": "Relata experiencias de infancia que atribuye a naves asociadas a la Virgen María. No están corroboradas estas afirmaciones extraordinarias."
+          }
+        },
+        "recordId": "durif-interview-013-t14",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:00:42",
+        "end": "00:01:28",
+        "seconds": 42,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "Montréal, Quetzalcóatl et Aldébaran",
+            "description": "Il raconte une rencontre à Montréal et cite Quetzalcóatl, l’Atlantide et Aldébaran. Il décrit Aldébaran comme une planète dans son récit ; en astronomie, Aldébaran est une étoile."
+          },
+          "en": {
+            "title": "Montreal, Quetzalcoatl and Aldebaran",
+            "description": "He recounts an encounter in Montreal and mentions Quetzalcoatl, Atlantis and Aldebaran. In his account Aldebaran is a planet; astronomically it is a star."
+          },
+          "es": {
+            "title": "Montreal, Quetzalcóatl y Aldebarán",
+            "description": "Relata un encuentro en Montreal y cita Quetzalcóatl, la Atlántida y Aldebarán. En su relato Aldebarán es un planeta; en astronomía es una estrella."
+          }
+        },
+        "recordId": "durif-interview-013-t42",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:01:28",
+        "end": "00:01:53",
+        "seconds": 88,
+        "dossier": "propheties",
+        "locales": {
+          "fr": {
+            "title": "Christ cosmique, Jésus et maîtres spirituels",
+            "description": "Il distingue Jésus du Christ cosmique et évoque une communauté de maîtres spirituels. Le nom rendu phonétiquement par la transcription pourrait être Melchisédek ; sa graphie doit être vérifiée à l’écoute."
+          },
+          "en": {
+            "title": "Cosmic Christ, Jesus and spiritual masters",
+            "description": "He distinguishes Jesus from the Cosmic Christ and mentions a community of spiritual masters. A name rendered phonetically by the transcript may be Melchizedek; the audio should be checked."
+          },
+          "es": {
+            "title": "Cristo cósmico, Jesús y maestros espirituales",
+            "description": "Distingue a Jesús del Cristo cósmico y menciona una comunidad de maestros espirituales. Un nombre transcrito fonéticamente podría ser Melquisedec; debe comprobarse el audio."
+          }
+        },
+        "recordId": "durif-interview-013-t88",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:01:55",
+        "end": "00:02:24",
+        "seconds": 115,
+        "dossier": "cosmologies",
+        "locales": {
+          "fr": {
+            "title": "Bugarach et voyage hors du corps",
+            "description": "Il raconte avoir observé une cité souterraine et des vaisseaux associés à la Vierge Marie lors d’expériences hors du corps. Le nom de la cité est incertain ; aucun des éléments matériels allégués n’est vérifié."
+          },
+          "en": {
+            "title": "Bugarach and out-of-body travel",
+            "description": "He recounts seeing an underground city and vessels associated with Mary during out-of-body experiences. The city’s name is uncertain; the alleged physical elements are unverified."
+          },
+          "es": {
+            "title": "Bugarach y viaje extracorporal",
+            "description": "Relata haber visto una ciudad subterránea y naves asociadas a María en experiencias extracorporales. El nombre de la ciudad es incierto y los elementos materiales alegados no están verificados."
+          }
+        },
+        "recordId": "durif-interview-013-t115",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:02:28",
+        "end": "00:03:00",
+        "seconds": 148,
+        "dossier": "propheties",
+        "locales": {
+          "fr": {
+            "title": "2012 comme ascension intérieure",
+            "description": "À une question sur le 21 décembre, il répond en termes de transformation intérieure, de paix et d’harmonie avec le vivant. Il ne présente pas ici une destruction du monde."
+          },
+          "en": {
+            "title": "2012 as inner ascension",
+            "description": "Asked about 21 December, he answers in terms of inner transformation, peace and harmony with living beings. He does not describe the destruction of the world here."
+          },
+          "es": {
+            "title": "2012 como ascensión interior",
+            "description": "Preguntado por el 21 de diciembre, responde en términos de transformación interior, paz y armonía con los seres vivos. No describe aquí la destrucción del mundo."
+          }
+        },
+        "recordId": "durif-interview-013-t148",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      }
+    ]
+  },
+  {
+    "id": "014",
+    "videoId": "ywDYM4imJbo",
+    "originalTitle": "Sylvain Durif, Le Grand Monarque,  le Christ cosmique",
+    "channel": "Sylvain Pierre Durif",
+    "date": "2012-12-30",
+    "duration": 82,
+    "url": "https://www.youtube.com/watch?v=ywDYM4imJbo",
+    "tags": [
+      "Spiritualité",
+      "Références"
+    ],
+    "kind": "clip",
+    "sourceLanguage": "fr",
+    "recordId": "durif-interview-014",
+    "locales": {
+      "fr": {
+        "title": "Archive de décembre 2012 — déclaration courte",
+        "summary": "Autre publication du 30 décembre 2012, distincte de l’entretien précédent par sa durée et son texte. Elle expose l’association de figures symboliques et son interprétation du calendrier maya."
+      },
+      "en": {
+        "title": "December 2012 archive — short statement",
+        "summary": "A separate 30 December 2012 publication, with a different duration and text. It presents his association of symbolic figures and his interpretation of the Maya calendar."
+      },
+      "es": {
+        "title": "Archivo de diciembre de 2012 — declaración breve",
+        "summary": "Otra publicación del 30 de diciembre de 2012, distinta por su duración y texto. Presenta su asociación de figuras simbólicas y su interpretación del calendario maya."
+      }
+    },
+    "clips": [
+      {
+        "start": "00:00:00",
+        "end": "00:00:20",
+        "seconds": 0,
+        "dossier": "arthurien",
+        "locales": {
+          "fr": {
+            "title": "Merlin et figures symboliques",
+            "description": "Il associe à nouveau Oriana, Sylvanus, l’Homme vert, le Grand Monarque et Merlin, et invoque Nostradamus. Ce sont des associations personnelles."
+          },
+          "en": {
+            "title": "Merlin and symbolic figures",
+            "description": "He again connects Oriana, Sylvanus, the Green Man, the Grand Monarch and Merlin, invoking Nostradamus. These are personal associations."
+          },
+          "es": {
+            "title": "Merlín y figuras simbólicas",
+            "description": "Asocia de nuevo a Oriana, Sylvanus, el Hombre Verde, el Gran Monarca y Merlín e invoca a Nostradamus. Son asociaciones personales."
+          }
+        },
+        "recordId": "durif-interview-014-t0",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
+      },
+      {
+        "start": "00:00:20",
+        "end": "00:00:36",
+        "seconds": 20,
+        "dossier": "propheties",
+        "locales": {
+          "fr": {
+            "title": "Fin de cycle maya et paix",
+            "description": "Il présente la fin du cycle du calendrier maya comme un chemin vers la paix et l’harmonie, puis évoque des civilisations non terrestres. Le récit ne constitue pas une preuve de leur présence."
+          },
+          "en": {
+            "title": "End of the Maya cycle and peace",
+            "description": "He presents the end of the Maya calendar cycle as a path toward peace and harmony, then mentions non-terrestrial civilizations. This does not establish their presence."
+          },
+          "es": {
+            "title": "Fin del ciclo maya y paz",
+            "description": "Presenta el fin del ciclo del calendario maya como camino hacia la paz y la armonía, y luego evoca civilizaciones no terrestres. No demuestra su presencia."
+          }
+        },
+        "recordId": "durif-interview-014-t20",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio"
       }
     ]
   }

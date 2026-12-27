@@ -23,6 +23,7 @@ topics={
  'authors':('Auteurs et personnalités','Authors and figures','Autores y figuras'),
  'updates':('Nouvelles parutions','New publications','Nuevas publicaciones'),
  'timeline':('Chronologie','Timeline','Cronología'),
+ 'encyclopedia':('Index encyclopédique','Encyclopedic index','Índice enciclopédico'),
 }
 bg='#173e36'; ink='#fffaf0'; gold='#d5b77c'; pale='#a8c3b2'; tone='#285c50'
 def wrap(draw,txt,f,maxwidth):

@@ -20,6 +20,22 @@
       {
         "video": "001",
         "seconds": 2413
+      },
+      {
+        "video": "010",
+        "seconds": 918
+      },
+      {
+        "video": "012",
+        "seconds": 35
+      },
+      {
+        "video": "012",
+        "seconds": 386
+      },
+      {
+        "video": "014",
+        "seconds": 0
       }
     ],
     "links": [
@@ -418,6 +434,10 @@
       {
         "video": "008",
         "seconds": 3147
+      },
+      {
+        "video": "011",
+        "seconds": 1915
       }
     ],
     "links": [
@@ -726,6 +746,10 @@
       {
         "video": "002",
         "seconds": 230
+      },
+      {
+        "video": "011",
+        "seconds": 908
       }
     ],
     "links": [
@@ -848,6 +872,10 @@
       {
         "video": "004",
         "seconds": 5305
+      },
+      {
+        "video": "011",
+        "seconds": 908
       }
     ],
     "links": [
@@ -904,6 +932,14 @@
       {
         "video": "004",
         "seconds": 5305
+      },
+      {
+        "video": "011",
+        "seconds": 908
+      },
+      {
+        "video": "014",
+        "seconds": 0
       }
     ],
     "links": [
@@ -954,6 +990,10 @@
       {
         "video": "009",
         "seconds": 5938
+      },
+      {
+        "video": "010",
+        "seconds": 1140
       }
     ],
     "links": [
@@ -998,9 +1038,9 @@
     "year": "",
     "isbn": "",
     "notes": {
-      "fr": "La Torah est explicitement évoquée par les interlocuteurs ; le passage permet de vérifier le contexte de la discussion sur le Messie. La bibliothèque Sefaria donne accès aux cinq livres dans différentes versions.",
-      "en": "The speakers explicitly discuss the Torah; the passage gives context for discussion of the Messiah. Sefaria provides access to the five books in different versions.",
-      "es": "Los interlocutores mencionan explícitamente la Torá; el pasaje contextualiza el debate sobre el Mesías. Sefaria ofrece acceso a los cinco libros en diversas versiones."
+      "fr": "La Torah est explicitement évoquée par les interlocuteurs ; le passage permet de vérifier le contexte de la discussion sur le Messie. La bibliothèque Sefaria donne accès aux cinq livres dans différentes versions. Dans Bobby San (19:00), il précise ne pas avoir lu la Torah.",
+      "en": "The speakers explicitly discuss the Torah; the passage gives context for discussion of the Messiah. Sefaria provides access to the five books in different versions. In Bobby San (19:00), he says he has not read the Torah.",
+      "es": "Los interlocutores mencionan explícitamente la Torá; el pasaje contextualiza el debate sobre el Mesías. Sefaria ofrece acceso a los cinco libros en diversas versiones. En Bobby San (19:00), dice no haber leído la Torá."
     },
     "mentions": [
       {
@@ -1010,6 +1050,10 @@
       {
         "video": "004",
         "seconds": 5057
+      },
+      {
+        "video": "010",
+        "seconds": 1140
       }
     ],
     "links": [
@@ -1573,5 +1617,155 @@
       }
     ],
     "links": []
+  },
+  {
+    "id": "fulcanelli-cathedrales",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Fulcanelli",
+    "title": "Le Mystère des cathédrales",
+    "year": "1926",
+    "isbn": "",
+    "notes": {
+      "fr": "L’ouvrage alchimique est explicitement cité dans l’entretien Bobby San ; la BnF décrit une reproduction de l’édition de 1926. Son contenu ésotérique et les applications personnelles de Durif ne constituent pas une démonstration expérimentale.",
+      "en": "The alchemical work is explicitly named in the Bobby San interview; the BnF describes a facsimile of the 1926 edition. Its esoteric content and Durif’s personal applications are not experimental evidence.",
+      "es": "La obra alquímica se cita explícitamente en Bobby San; la BnF describe un facsímil de la edición de 1926. Su contenido esotérico y la aplicación personal de Durif no constituyen pruebas experimentales."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 1211
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF — notice du fac-similé de 1926",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb444675679",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "coran-caverne",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Coran",
+    "title": "Al-Kahf — sourate 18, versets 60–82",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Les versets racontent la rencontre de Moïse avec un serviteur de Dieu, nommé al-Khidr dans la tradition. Ce nom n’apparaît pas explicitement dans ces versets ; l’assimilation à Merlin et à Durif est une interprétation de ce dernier.",
+      "en": "The verses relate Moses’ encounter with a servant of God known in tradition as al-Khidr, whose name is not explicit in the verses. His association with Merlin and Durif is Durif’s interpretation.",
+      "es": "Los versículos narran el encuentro de Moisés con un siervo de Dios conocido en la tradición como al-Jidr, cuyo nombre no aparece explícitamente. Su asociación con Merlín y Durif es una interpretación de Durif."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 973
+      },
+      {
+        "video": "010",
+        "seconds": 1115
+      }
+    ],
+    "links": [
+      {
+        "label": "Coran, 18:60–82 — traduction et texte",
+        "url": "https://quran.com/fr/la-caverne/60-82",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "ben-hur",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "William Wyler / Lew Wallace",
+    "title": "Ben-Hur (film ; version exacte à confirmer)",
+    "year": "1959",
+    "isbn": "",
+    "notes": {
+      "fr": "Durif évoque le film et ses chevaux, qu’il relie à des symboles astronomiques. La fiche AFI documente l’adaptation de 1959 par William Wyler, proposée comme repère ; il ne précise pas l’édition cinématographique dans ce passage.",
+      "en": "Durif refers to the film and its horses, associating them with astronomical symbols. The AFI record documents William Wyler’s 1959 adaptation as a reference; Durif does not specify the film version in this passage.",
+      "es": "Durif alude a la película y sus caballos, asociándolos con símbolos astronómicos. La ficha AFI documenta la adaptación de William Wyler de 1959 como referencia; no precisa la versión en el pasaje."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 1376
+      }
+    ],
+    "links": [
+      {
+        "label": "American Film Institute — Ben-Hur (1959)",
+        "url": "https://www.afi.com/robert-detail/52827-BEN-HUR/",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "abbe-souffrant",
+    "group": "propheties",
+    "relation": "unresolved",
+    "author": "Abbé Souffrant (identification à confirmer)",
+    "title": "Prophéties attribuées à l’abbé Souffrant",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le nom transcrit phonétiquement dans Face à Alex semble correspondre à l’abbé Souffrant (aussi écrit Souffrand). L’édition ou le texte précis ne sont pas identifiés ; la page d’éditeur et une revue historique locale servent de pistes, sans valider les prophéties.",
+      "en": "The name rendered phonetically in Face à Alex may refer to Abbé Souffrant (also spelled Souffrand). The precise text is unidentified. A publisher’s record and local historical journal serve as leads, not verification of prophecies.",
+      "es": "El nombre transcrito fonéticamente en Face à Alex podría referirse al abate Souffrant (también Souffrand). No se identifica el texto preciso. Una ficha editorial y una revista histórica local sirven de pistas, no de prueba de profecías."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 931
+      }
+    ],
+    "links": [
+      {
+        "label": "Éditions du Parvis — Vie et prophéties de l’abbé Souffrant",
+        "url": "https://www.parvis.ch/fr/livres-et-brochures/vie-et-propheties-de-labbe-souffrant",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Revue historique locale, 1989",
+        "url": "https://www.arra-ancenis.fr/wp-content/uploads/2019/08/Revue1989-4-JJusteau-p.39-45.pdf",
+        "kind": "pdf",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "codex-alimentarius",
+    "group": "institutions",
+    "relation": "mentioned",
+    "author": "FAO / OMS",
+    "title": "Codex Alimentarius",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Normes et textes internationaux de sécurité et de qualité des aliments. Durif avance une accusation de dépopulation sans preuve ; elle ne correspond pas à la mission documentée de la Commission du Codex.",
+      "en": "International food safety and quality standards. Durif advances an unsubstantiated depopulation allegation, which does not correspond to the documented mission of the Codex Commission.",
+      "es": "Normas internacionales de seguridad y calidad alimentaria. Durif formula una acusación de despoblación sin pruebas, que no corresponde a la misión documentada de la Comisión del Codex."
+    },
+    "mentions": [
+      {
+        "video": "015",
+        "seconds": 141
+      }
+    ],
+    "links": [
+      {
+        "label": "FAO / OMS — About Codex",
+        "url": "https://codex.fao.org/about-codex/about-us",
+        "kind": "context",
+        "note": ""
+      }
+    ]
   }
 ]

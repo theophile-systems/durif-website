@@ -364,5 +364,17 @@
       "en": "An author of esoteric books on symbolic and prophetic traditions. The archive distinguishes the French edition of The Grand Monarch identified by the BnF from contextual readings of other works.",
       "es": "Autora de libros esotéricos sobre tradiciones simbólicas y proféticas. La biblioteca distingue la edición francesa de El Gran Monarca identificada por la BnF de las lecturas contextuales de otras obras."
     }
+  },
+  {
+    "id": "fulcanelli",
+    "name": "Fulcanelli",
+    "works": [
+      "fulcanelli-cathedrales"
+    ],
+    "profile": {
+      "fr": "Nom d’auteur de textes alchimiques, dont Le Mystère des cathédrales (1926). Durif mentionne cet ouvrage lors de l’entretien Bobby San. L’identité civile demeure discutée.",
+      "en": "Author name associated with alchemical texts, including The Mystery of the Cathedrals (1926). Durif names this work in his Bobby San interview. The civil identity remains disputed.",
+      "es": "Nombre de autor de textos alquímicos, entre ellos El misterio de las catedrales (1926). Durif lo menciona en Bobby San. La identidad civil sigue siendo discutida."
+    }
   }
 ]

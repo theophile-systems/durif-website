@@ -18,6 +18,6 @@ export const archiveLabels={
 } as const;
 export const timelineItems=[
  ...milestones.map(m=>({...m,internalId:'',sourceType:'external' as const})),
- ...interviews.map(v=>({id:'interview-'+v.id,date:v.date,kind:'interview',title:{fr:v.locales.fr.title,en:v.locales.en.title,es:v.locales.es.title},text:{fr:v.locales.fr.summary,en:v.locales.en.summary,es:v.locales.es.summary},source:v.channel,url:v.url,internalId:v.id,sourceType:'interview' as const})),
+ ...interviews.map(v=>({id:'interview-'+v.id,date:v.date,kind:v.kind,title:{fr:v.locales.fr.title,en:v.locales.en.title,es:v.locales.es.title},text:{fr:v.locales.fr.summary,en:v.locales.en.summary,es:v.locales.es.summary},source:v.channel,url:v.url,internalId:v.id,sourceType:'interview' as const})),
  ...recentPublications.map(v=>({id:v.id,date:v.date,kind:v.format,title:v.title,text:v.note,source:v.source,url:v.url,internalId:v.id,sourceType:'update' as const}))
 ].sort((a,b)=>b.date.localeCompare(a.date));

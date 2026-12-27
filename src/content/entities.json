@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "christ-cosmique",
+    "kind": "concept",
+    "topic": "propheties",
+    "label": {
+      "fr": "Christ cosmique",
+      "en": "Cosmic Christ",
+      "es": "Cristo cósmico"
+    },
+    "description": {
+      "fr": "Titre spirituel que Durif s’attribue et distingue de Jésus. Il associe plusieurs figures religieuses ou mythiques à une même énergie, sans que cette identité soit établie.",
+      "en": "A spiritual title Durif claims and distinguishes from Jesus. He associates several religious or mythical figures with one energy; the identity is not established.",
+      "es": "Título espiritual que Durif se atribuye y distingue de Jesús. Asocia figuras religiosas o míticas con una misma energía, sin que esa identidad esté demostrada."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 918
+      },
+      {
+        "video": "013",
+        "seconds": 88
+      },
+      {
+        "video": "014",
+        "seconds": 0
+      },
+      {
+        "video": "004",
+        "seconds": 276
+      },
+      {
+        "video": "009",
+        "seconds": 6530
+      }
+    ],
+    "references": [
+      "bible"
+    ],
+    "links": [],
+    "related": [
+      "jean-baptiste",
+      "homme-vert",
+      "grand-monarque"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "grand-monarque",
+    "kind": "figure",
+    "topic": "propheties",
+    "label": {
+      "fr": "Grand Monarque",
+      "en": "Grand Monarch",
+      "es": "Gran Monarca"
+    },
+    "description": {
+      "fr": "Figure de traditions prophétiques monarchistes, à distinguer d’une fonction constitutionnelle ou d’une identité historiquement démontrée. Durif se l’approprie dans son récit.",
+      "en": "A figure of monarchist prophetic traditions, distinct from a constitutional office or historically established identity. Durif adopts it in his narrative.",
+      "es": "Figura de tradiciones proféticas monárquicas, distinta de un cargo constitucional o una identidad histórica demostrada. Durif la adopta en su relato."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 908
+      },
+      {
+        "video": "013",
+        "seconds": 0
+      },
+      {
+        "video": "014",
+        "seconds": 0
+      },
+      {
+        "video": "001",
+        "seconds": 2598
+      },
+      {
+        "video": "002",
+        "seconds": 230
+      },
+      {
+        "video": "008",
+        "seconds": 2658
+      }
+    ],
+    "references": [
+      "nostradamus",
+      "jahenny",
+      "van-buren-grand-monarque",
+      "franquerie"
+    ],
+    "links": [],
+    "related": [
+      "christ-cosmique",
+      "petrus-romanus",
+      "nostradamus",
+      "marie-julie-jahenny",
+      "monarchie"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "merlin",
+    "kind": "figure",
+    "topic": "arthurien",
+    "label": {
+      "fr": "Merlin",
+      "en": "Merlin",
+      "es": "Merlín"
+    },
+    "description": {
+      "fr": "Personnage des traditions arthuriennes. Les textes médiévaux de la bibliothèque permettent de distinguer les récits littéraires de l’identification revendiquée par Durif.",
+      "en": "A character in Arthurian traditions. Medieval works in the library distinguish literary stories from Durif’s claimed identification.",
+      "es": "Personaje de tradiciones artúricas. Los textos medievales de la biblioteca permiten distinguir los relatos de la identificación reivindicada por Durif."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 918
+      },
+      {
+        "video": "012",
+        "seconds": 35
+      },
+      {
+        "video": "012",
+        "seconds": 386
+      },
+      {
+        "video": "014",
+        "seconds": 0
+      },
+      {
+        "video": "001",
+        "seconds": 278
+      }
+    ],
+    "references": [
+      "merlin",
+      "merlin-monmouth",
+      "merlin-boron",
+      "merlin-propheties"
+    ],
+    "links": [],
+    "related": [
+      "homme-vert",
+      "broceliande",
+      "viviane"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "homme-vert",
+    "kind": "figure",
+    "topic": "arthurien",
+    "label": {
+      "fr": "Homme vert / Sylvanus",
+      "en": "Green Man / Sylvanus",
+      "es": "Hombre Verde / Sylvanus"
+    },
+    "description": {
+      "fr": "Motif symbolique que Durif associe à Merlin, au Grand Monarque et à al-Khidr. Ces traditions sont distinctes ; les correspondances relèvent de sa lecture.",
+      "en": "A symbolic figure Durif associates with Merlin, the Grand Monarch and al-Khidr. These traditions are distinct; his associations are interpretive.",
+      "es": "Motivo simbólico que Durif asocia con Merlín, el Gran Monarca y al-Jidr. Son tradiciones distintas; las asociaciones son interpretativas."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 918
+      },
+      {
+        "video": "010",
+        "seconds": 973
+      },
+      {
+        "video": "012",
+        "seconds": 386
+      },
+      {
+        "video": "013",
+        "seconds": 0
+      },
+      {
+        "video": "014",
+        "seconds": 0
+      },
+      {
+        "video": "001",
+        "seconds": 278
+      }
+    ],
+    "references": [
+      "merlin",
+      "coran-caverne",
+      "van-buren-grand-monarque"
+    ],
+    "links": [],
+    "related": [
+      "merlin",
+      "al-khidr",
+      "grand-monarque",
+      "oriana"
+    ],
+    "aliases": [
+      "Silvanus",
+      "Sylvanus"
+    ]
+  },
+  {
+    "id": "al-khidr",
+    "kind": "figure",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Al-Khidr / Al-Khadir",
+      "en": "Al-Khidr / Al-Khadir",
+      "es": "Al-Jidr / Al-Khidr"
+    },
+    "description": {
+      "fr": "Figure traditionnellement identifiée au serviteur de Dieu rencontré par Moïse dans la sourate 18. Le texte ne le nomme pas dans cet épisode. Durif le rapproche de l’Homme vert ; il s’agit d’une interprétation personnelle.",
+      "en": "A figure traditionally identified with the servant of God whom Moses encounters in surah 18. The episode does not name him. Durif connects him with the Green Man; this is a personal interpretation.",
+      "es": "Figura tradicionalmente identificada con el siervo de Dios que encuentra Moisés en la sura 18. El episodio no lo nombra. Durif lo vincula al Hombre Verde; es una interpretación personal."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 973
+      }
+    ],
+    "references": [
+      "coran-caverne"
+    ],
+    "links": [],
+    "related": [
+      "homme-vert",
+      "coran"
+    ],
+    "aliases": [
+      "al-Khadir",
+      "al-Khiḍr",
+      "Le Verdoyant"
+    ]
+  },
+  {
+    "id": "coran",
+    "kind": "text",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Coran, sourate 18",
+      "en": "Qur’an, surah 18",
+      "es": "Corán, sura 18"
+    },
+    "description": {
+      "fr": "Le récit de Moïse dans les versets 60–82 est cité et interprété lors de Bobby San. La traduction et le texte permettent de vérifier le récit indépendamment.",
+      "en": "The story of Moses in verses 60–82 is cited and interpreted in Bobby San. The text and translation allow independent checking.",
+      "es": "El relato de Moisés en los versículos 60–82 se cita e interpreta en Bobby San. El texto y la traducción permiten comprobarlo independientemente."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 973
+      },
+      {
+        "video": "010",
+        "seconds": 1140
+      }
+    ],
+    "references": [
+      "coran-caverne"
+    ],
+    "links": [],
+    "related": [
+      "al-khidr",
+      "homme-vert",
+      "jean-baptiste"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "nostradamus",
+    "kind": "person",
+    "topic": "propheties",
+    "label": {
+      "fr": "Nostradamus",
+      "en": "Nostradamus",
+      "es": "Nostradamus"
+    },
+    "description": {
+      "fr": "Auteur de textes prophétiques du XVIe siècle. Les références de Durif sont à comparer aux éditions identifiées ; elles ne valident pas sa généalogie ou son titre.",
+      "en": "Author of sixteenth-century prophetic texts. Durif’s references should be compared with identified editions; they do not establish his genealogy or title.",
+      "es": "Autor de textos proféticos del siglo XVI. Las referencias de Durif deben compararse con ediciones identificadas; no demuestran su genealogía ni título."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 908
+      },
+      {
+        "video": "014",
+        "seconds": 0
+      },
+      {
+        "video": "004",
+        "seconds": 5305
+      }
+    ],
+    "references": [
+      "nostradamus"
+    ],
+    "links": [],
+    "related": [
+      "grand-monarque",
+      "marie-julie-jahenny",
+      "petrus-romanus"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "marie-julie-jahenny",
+    "kind": "person",
+    "topic": "propheties",
+    "label": {
+      "fr": "Marie-Julie Jahenny",
+      "en": "Marie-Julie Jahenny",
+      "es": "Marie-Julie Jahenny"
+    },
+    "description": {
+      "fr": "Personnalité de la littérature dévotionnelle prophétique. Le passage Face à Alex la cite avec Nostradamus ; l’examen des textes et de leur transmission reste distinct de la revendication identitaire.",
+      "en": "A figure in devotional prophetic literature. Face à Alex names her alongside Nostradamus; examining texts and transmission is separate from identity claims.",
+      "es": "Figura de literatura devocional profética. Face à Alex la cita junto a Nostradamus; examinar los textos y su transmisión es distinto de las afirmaciones de identidad."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 908
+      }
+    ],
+    "references": [
+      "jahenny"
+    ],
+    "links": [],
+    "related": [
+      "nostradamus",
+      "grand-monarque"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "petrus-romanus",
+    "kind": "figure",
+    "topic": "propheties",
+    "label": {
+      "fr": "Petrus Romanus / dernier pape",
+      "en": "Petrus Romanus / last pope",
+      "es": "Petrus Romanus / último papa"
+    },
+    "description": {
+      "fr": "Formule liée à la prophétie des papes attribuée à Malachie. Durif rapproche son prénom Pierre de cette figure. Cette association ne confère pas de titre religieux reconnu.",
+      "en": "A formula associated with the prophecy of the popes attributed to Malachy. Durif connects his name Pierre with the figure. This does not confer recognized religious office.",
+      "es": "Fórmula vinculada a la profecía de los papas atribuida a Malaquías. Durif vincula su nombre Pierre a la figura. Esto no otorga un cargo religioso reconocido."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 908
+      },
+      {
+        "video": "001",
+        "seconds": 835
+      },
+      {
+        "video": "002",
+        "seconds": 230
+      }
+    ],
+    "references": [
+      "malachie"
+    ],
+    "links": [],
+    "related": [
+      "grand-monarque",
+      "christ-cosmique"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "jean-baptiste",
+    "kind": "figure",
+    "topic": "propheties",
+    "label": {
+      "fr": "Jean-Baptiste",
+      "en": "John the Baptist",
+      "es": "Juan el Bautista"
+    },
+    "description": {
+      "fr": "Figure des textes chrétiens. Durif l’évoque comme enseignant de Jésus dans sa propre construction du Christ cosmique ; cette lecture ne représente pas une identité historique validée.",
+      "en": "A figure in Christian scripture. Durif invokes him as a teacher of Jesus in his own conception of the Cosmic Christ; this is not a verified historical identity.",
+      "es": "Figura de los textos cristianos. Durif lo evoca como maestro de Jesús en su construcción del Cristo cósmico; no constituye una identidad histórica validada."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 918
+      },
+      {
+        "video": "009",
+        "seconds": 6530
+      },
+      {
+        "video": "004",
+        "seconds": 276
+      }
+    ],
+    "references": [
+      "bible"
+    ],
+    "links": [],
+    "related": [
+      "christ-cosmique",
+      "petrus-romanus"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "vierge-marie",
+    "kind": "figure",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Vierge Marie",
+      "en": "Virgin Mary",
+      "es": "Virgen María"
+    },
+    "description": {
+      "fr": "Figure religieuse centrale du christianisme. Depuis les archives de 2012, Durif associe des expériences personnelles à des vaisseaux et à Marie ; ces récits ne constituent pas une corroboration de phénomènes extraordinaires.",
+      "en": "A central religious figure in Christianity. In the 2012 archives Durif links personal experiences to vessels and Mary; these stories do not corroborate extraordinary phenomena.",
+      "es": "Figura religiosa central del cristianismo. Desde los archivos de 2012 Durif relaciona experiencias personales con naves y María; estos relatos no corroboran fenómenos extraordinarios."
+    },
+    "mentions": [
+      {
+        "video": "013",
+        "seconds": 14
+      },
+      {
+        "video": "013",
+        "seconds": 115
+      },
+      {
+        "video": "001",
+        "seconds": 2195
+      }
+    ],
+    "references": [
+      "lourdes-fatima",
+      "bible"
+    ],
+    "links": [],
+    "related": [
+      "bugarach",
+      "christ-cosmique"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "oriana",
+    "kind": "concept",
+    "topic": "arthurien",
+    "label": {
+      "fr": "Oriana (graphie à confirmer)",
+      "en": "Oriana (spelling to confirm)",
+      "es": "Oriana (grafía por confirmar)"
+    },
+    "description": {
+      "fr": "Nom spirituel rendu « Oriana » dans les deux archives de 2012. Il est ici conservé comme graphie de transcription, sans prétendre établir la prononciation ni une identité surnaturelle.",
+      "en": "A spiritual name rendered “Oriana” in both 2012 transcripts. It is kept as a transcription spelling, not as proof of pronunciation or supernatural identity.",
+      "es": "Nombre espiritual transcrito «Oriana» en ambos archivos de 2012. Se conserva como grafía de transcripción, no como prueba de pronunciación ni identidad sobrenatural."
+    },
+    "mentions": [
+      {
+        "video": "013",
+        "seconds": 0
+      },
+      {
+        "video": "014",
+        "seconds": 0
+      }
+    ],
+    "references": [],
+    "links": [],
+    "related": [
+      "homme-vert",
+      "christ-cosmique"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "bugarach",
+    "kind": "place",
+    "topic": "propheties",
+    "label": {
+      "fr": "Bugarach",
+      "en": "Bugarach",
+      "es": "Bugarach"
+    },
+    "description": {
+      "fr": "Commune de l’Aude associée à la médiatisation de Durif en 2012. Les archives de cette époque permettent de comparer son discours de transformation intérieure avec ses récits rétrospectifs.",
+      "en": "A village in Aude associated with Durif’s 2012 media appearances. Contemporary archives allow comparison between his inner-transformation discourse and later retrospective accounts.",
+      "es": "Municipio de Aude asociado a la cobertura mediática de Durif en 2012. Los archivos permiten comparar su discurso de transformación interior y los relatos retrospectivos."
+    },
+    "mentions": [
+      {
+        "video": "013",
+        "seconds": 115
+      },
+      {
+        "video": "013",
+        "seconds": 148
+      },
+      {
+        "video": "010",
+        "seconds": 1899
+      },
+      {
+        "video": "011",
+        "seconds": 4548
+      },
+      {
+        "video": "001",
+        "seconds": 360
+      },
+      {
+        "video": "004",
+        "seconds": 726
+      }
+    ],
+    "references": [],
+    "links": [],
+    "related": [
+      "apocalypse-2012",
+      "vierge-marie",
+      "cites-lumiere"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "apocalypse-2012",
+    "kind": "concept",
+    "topic": "propheties",
+    "label": {
+      "fr": "Apocalypse et décembre 2012",
+      "en": "Apocalypse and December 2012",
+      "es": "Apocalipsis y diciembre de 2012"
+    },
+    "description": {
+      "fr": "Dans les archives de 2012, Durif parle d’une transformation intérieure. En 2026, il la présente aussi comme révélation de son identité. Il s’agit d’un changement d’accent dans son discours, pas d’une validation prophétique.",
+      "en": "In the 2012 archives Durif speaks of inner transformation. In 2026 he also describes it as revelation of his identity. This is a shift in emphasis, not prophetic validation.",
+      "es": "En los archivos de 2012 habla de transformación interior. En 2026 la describe también como revelación de su identidad. Es un cambio de énfasis, no validación profética."
+    },
+    "mentions": [
+      {
+        "video": "013",
+        "seconds": 148
+      },
+      {
+        "video": "014",
+        "seconds": 20
+      },
+      {
+        "video": "010",
+        "seconds": 1899
+      },
+      {
+        "video": "011",
+        "seconds": 4548
+      },
+      {
+        "video": "009",
+        "seconds": 5938
+      }
+    ],
+    "references": [
+      "bible"
+    ],
+    "links": [],
+    "related": [
+      "bugarach",
+      "grand-monarque",
+      "christ-cosmique"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "broceliande",
+    "kind": "place",
+    "topic": "arthurien",
+    "label": {
+      "fr": "Brocéliande",
+      "en": "Brocéliande",
+      "es": "Brocéliande"
+    },
+    "description": {
+      "fr": "Lieu associé à l’imaginaire arthurien. Dans Guive, Durif rattache à Brocéliande l’histoire d’un bâton qu’il montre à l’écran ; la provenance légendaire reste une affirmation.",
+      "en": "A place associated with Arthurian imagery. In Guive, Durif links the story of a staff shown on screen to Brocéliande; its legendary provenance remains a claim.",
+      "es": "Lugar asociado al imaginario artúrico. En Guive, Durif vincula la historia de un bastón mostrado con Brocéliande; su procedencia legendaria es una afirmación."
+    },
+    "mentions": [
+      {
+        "video": "012",
+        "seconds": 35
+      },
+      {
+        "video": "012",
+        "seconds": 386
+      }
+    ],
+    "references": [
+      "merlin"
+    ],
+    "links": [],
+    "related": [
+      "merlin",
+      "viviane"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "viviane",
+    "kind": "figure",
+    "topic": "arthurien",
+    "label": {
+      "fr": "Fée Viviane",
+      "en": "Lady of the Lake / Viviane",
+      "es": "Hada Viviana"
+    },
+    "description": {
+      "fr": "Personnage de la littérature arthurienne, associé à Merlin. Durif rapporte des rencontres qu’il interprète à travers cette figure ; la fiche distingue le récit littéraire du récit personnel.",
+      "en": "An Arthurian literary figure associated with Merlin. Durif recounts encounters interpreted through this figure; the entry distinguishes literature from personal narrative.",
+      "es": "Figura de literatura artúrica asociada a Merlín. Durif relata encuentros interpretados mediante esta figura; se distingue literatura y relato personal."
+    },
+    "mentions": [
+      {
+        "video": "012",
+        "seconds": 386
+      },
+      {
+        "video": "001",
+        "seconds": 2413
+      }
+    ],
+    "references": [
+      "merlin",
+      "merlin-boron"
+    ],
+    "links": [],
+    "related": [
+      "merlin",
+      "broceliande",
+      "homme-vert"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "fulcanelli",
+    "kind": "person",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Fulcanelli",
+      "en": "Fulcanelli",
+      "es": "Fulcanelli"
+    },
+    "description": {
+      "fr": "Nom d’auteur sous lequel paraît Le Mystère des cathédrales en 1926. Cette référence est explicitement nommée par Durif, qui la relie à sa recherche de synchronicités.",
+      "en": "Author name under which The Mystery of the Cathedrals appeared in 1926. Durif explicitly names the work and links it to his search for synchronicities.",
+      "es": "Nombre de autor con el que apareció El misterio de las catedrales en 1926. Durif cita expresamente la obra y la vincula con su búsqueda de sincronicidades."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 1199
+      }
+    ],
+    "references": [
+      "fulcanelli-cathedrales"
+    ],
+    "links": [],
+    "related": [
+      "synchronicite",
+      "graal"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "synchronicite",
+    "kind": "concept",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Synchronicité",
+      "en": "Synchronicity",
+      "es": "Sincronicidad"
+    },
+    "description": {
+      "fr": "Terme utilisé pour désigner des coïncidences perçues comme significatives, associé à Jung. Durif le relie à ses lectures alchimiques ; une interprétation signifiante ne démontre pas une cause surnaturelle.",
+      "en": "A term for coincidences perceived as meaningful, associated with Jung. Durif connects it with alchemical readings; meaningful interpretation does not establish a supernatural cause.",
+      "es": "Término para coincidencias percibidas como significativas, asociado a Jung. Durif lo relaciona con lecturas alquímicas; una interpretación significativa no demuestra una causa sobrenatural."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 1199
+      }
+    ],
+    "references": [
+      "freud-jung",
+      "fulcanelli-cathedrales"
+    ],
+    "links": [],
+    "related": [
+      "fulcanelli",
+      "graal"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "graal",
+    "kind": "concept",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Graal et régénération",
+      "en": "Grail and regeneration",
+      "es": "Grial y regeneración"
+    },
+    "description": {
+      "fr": "Le Graal appartient notamment aux traditions littéraires médiévales. Durif propose une lecture de régénération liée à des symboles astronomiques et au film Ben-Hur ; aucun effet biologique n’est établi.",
+      "en": "The Grail is part of medieval literary traditions, among others. Durif proposes a regeneration reading linked to astronomical symbols and Ben-Hur; no biological effect is established.",
+      "es": "El Grial pertenece, entre otras, a tradiciones literarias medievales. Durif propone una lectura de regeneración ligada a símbolos astronómicos y Ben-Hur; no se demuestra efecto biológico."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 1376
+      }
+    ],
+    "references": [
+      "ben-hur",
+      "fulcanelli-cathedrales"
+    ],
+    "links": [],
+    "related": [
+      "fulcanelli",
+      "synchronicite",
+      "aldebaran"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "quetzalcoatl",
+    "kind": "figure",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Quetzalcóatl",
+      "en": "Quetzalcoatl",
+      "es": "Quetzalcóatl"
+    },
+    "description": {
+      "fr": "Divinité mésoaméricaine du serpent à plumes, documentée notamment par les Musées du Vatican. Durif la cite dans son récit d’une rencontre à Montréal. Les rapprochements personnels ne constituent pas une conclusion historique.",
+      "en": "A Mesoamerican feathered-serpent deity documented by the Vatican Museums. Durif mentions it in a narrative about Montreal; his personal associations are not historical findings.",
+      "es": "Divinidad mesoamericana de la serpiente emplumada, documentada por los Museos Vaticanos. Durif la cita en un relato sobre Montreal; las asociaciones personales no son conclusiones históricas."
+    },
+    "mentions": [
+      {
+        "video": "013",
+        "seconds": 42
+      }
+    ],
+    "references": [],
+    "links": [
+      {
+        "label": "Musei Vaticani — Quetzalcóatl",
+        "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-etnologico/collezione/quetzalcoatl.html"
+      }
+    ],
+    "related": [
+      "aldebaran",
+      "oriana"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "aldebaran",
+    "kind": "place",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Aldébaran",
+      "en": "Aldebaran",
+      "es": "Aldebarán"
+    },
+    "description": {
+      "fr": "Étoile géante de la constellation du Taureau, et non une planète comme elle est décrite dans le récit de 2012. Le passage documente une affirmation, non un voyage démontré.",
+      "en": "A giant star in Taurus, not a planet as described in the 2012 account. The passage documents a claim rather than a demonstrated voyage.",
+      "es": "Estrella gigante de Tauro, no un planeta como se describe en el relato de 2012. El pasaje documenta una afirmación, no un viaje demostrado."
+    },
+    "mentions": [
+      {
+        "video": "013",
+        "seconds": 42
+      },
+      {
+        "video": "010",
+        "seconds": 1376
+      }
+    ],
+    "references": [],
+    "links": [
+      {
+        "label": "BBC Sky at Night — Aldebaran",
+        "url": "https://www.skyatnightmagazine.com/advice/aldebaran"
+      }
+    ],
+    "related": [
+      "quetzalcoatl",
+      "graal",
+      "cites-lumiere"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "agartha",
+    "kind": "concept",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Agartha, Telos et Shambhala",
+      "en": "Agartha, Telos and Shambhala",
+      "es": "Agartha, Telos y Shambhala"
+    },
+    "description": {
+      "fr": "Noms issus de traditions spirituelles et d’écrits ésotériques, que Durif associe à des civilisations souterraines. Les ouvrages documentent ces traditions, non l’existence géographique de ces lieux.",
+      "en": "Names from spiritual traditions and esoteric writings which Durif links with underground civilizations. The works document traditions, not the geographical existence of these places.",
+      "es": "Nombres de tradiciones espirituales y escritos esotéricos que Durif relaciona con civilizaciones subterráneas. Las obras documentan tradiciones, no la existencia geográfica de esos lugares."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 1915
+      },
+      {
+        "video": "008",
+        "seconds": 3147
+      }
+    ],
+    "references": [
+      "shambhala-agartha",
+      "saint-yves",
+      "ossendowski",
+      "guenon-roi"
+    ],
+    "links": [],
+    "related": [
+      "cites-lumiere",
+      "bugarach"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "cites-lumiere",
+    "kind": "concept",
+    "topic": "cosmologies",
+    "label": {
+      "fr": "Cités de lumière",
+      "en": "Cities of Light",
+      "es": "Ciudades de Luz"
+    },
+    "description": {
+      "fr": "Terme de son imaginaire spirituel qu’il relie à Elvita. Il évoque aussi un manifeste daté selon lui de 2013 ; le texte intégral et sa provenance restent à vérifier.",
+      "en": "A term in his spiritual imagination linked to Elvita. He also mentions a manifesto dated by him to 2013; its full text and provenance remain to be checked.",
+      "es": "Término de su imaginario espiritual vinculado a Elvita. También menciona un manifiesto que fecha en 2013; faltan el texto completo y su procedencia."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 1915
+      },
+      {
+        "video": "011",
+        "seconds": 2390
+      },
+      {
+        "video": "011",
+        "seconds": 2768
+      },
+      {
+        "video": "013",
+        "seconds": 115
+      }
+    ],
+    "references": [],
+    "links": [],
+    "related": [
+      "agartha",
+      "elvita",
+      "intermediation",
+      "bugarach"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "elvita",
+    "kind": "project",
+    "topic": "cooperation",
+    "label": {
+      "fr": "Elvita",
+      "en": "Elvita",
+      "es": "Elvita"
+    },
+    "description": {
+      "fr": "Nom associé à des documents de brevet et à une vision sociale revendiquée. Les documents techniques, les propositions de mise en relation et les titres politiques ou spirituels ne sont pas équivalents.",
+      "en": "Name associated with patent documents and a claimed social vision. Technical records, matching proposals and political or spiritual titles are not equivalent.",
+      "es": "Nombre asociado a documentos de patente y una visión social reivindicada. Los registros técnicos, las propuestas de conexión y los títulos políticos o espirituales no son equivalentes."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 2961
+      },
+      {
+        "video": "010",
+        "seconds": 3099
+      },
+      {
+        "video": "010",
+        "seconds": 3202
+      },
+      {
+        "video": "011",
+        "seconds": 2117
+      },
+      {
+        "video": "011",
+        "seconds": 2633
+      },
+      {
+        "video": "011",
+        "seconds": 2768
+      },
+      {
+        "video": "012",
+        "seconds": 1043
+      },
+      {
+        "video": "016",
+        "seconds": 0
+      },
+      {
+        "video": "001",
+        "seconds": 514
+      },
+      {
+        "video": "009",
+        "seconds": 2302
+      }
+    ],
+    "references": [
+      "elvita-brevet"
+    ],
+    "links": [],
+    "related": [
+      "intermediation",
+      "cites-lumiere",
+      "cercle-incorruptibles",
+      "monarchie"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "intermediation",
+    "kind": "concept",
+    "topic": "cooperation",
+    "label": {
+      "fr": "Intermédiation offre-demande",
+      "en": "Supply-demand intermediation",
+      "es": "Intermediación oferta-demanda"
+    },
+    "description": {
+      "fr": "Principe décrit dans les entretiens : affiner une demande en langage naturel et rapprocher des besoins de ressources disponibles. La démonstration d’une infrastructure opérationnelle, de sa gouvernance et de ses performances reste distincte de cette description.",
+      "en": "A principle described in interviews: refine a natural-language request and match needs with available resources. Demonstrating an operational infrastructure, governance and performance is separate from describing it.",
+      "es": "Principio descrito en entrevistas: afinar una solicitud en lenguaje natural y cruzar necesidades con recursos disponibles. Demostrar infraestructura, gobernanza y rendimiento es distinto de describirlo."
+    },
+    "mentions": [
+      {
+        "video": "010",
+        "seconds": 3099
+      },
+      {
+        "video": "011",
+        "seconds": 2633
+      },
+      {
+        "video": "011",
+        "seconds": 2768
+      },
+      {
+        "video": "003",
+        "seconds": 538
+      },
+      {
+        "video": "002",
+        "seconds": 3819
+      }
+    ],
+    "references": [
+      "elvita-brevet"
+    ],
+    "links": [],
+    "related": [
+      "elvita",
+      "cites-lumiere",
+      "souverainete-informationnelle"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "souverainete-informationnelle",
+    "kind": "concept",
+    "topic": "cooperation",
+    "label": {
+      "fr": "Accès à l’information et souveraineté informationnelle",
+      "en": "Access to information and informational sovereignty",
+      "es": "Acceso a la información y soberanía informacional"
+    },
+    "description": {
+      "fr": "Dans plusieurs entretiens, Durif décrit l’accès aux informations comme condition d’autonomie et rattache Elvita à des projets individuels et collectifs. Cette ambition n’établit pas les mécanismes de décision ni les résultats.",
+      "en": "In multiple interviews Durif describes access to information as a condition of autonomy and links Elvita with individual and collective projects. This ambition does not establish decision-making mechanisms or results.",
+      "es": "En varias entrevistas describe el acceso a la información como condición de la autonomía y vincula Elvita con proyectos individuales y colectivos. No demuestra mecanismos de decisión ni resultados."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 2768
+      },
+      {
+        "video": "003",
+        "seconds": 5405
+      },
+      {
+        "video": "006",
+        "seconds": 1479
+      },
+      {
+        "video": "006",
+        "seconds": 1575
+      }
+    ],
+    "references": [
+      "elvita-brevet"
+    ],
+    "links": [],
+    "related": [
+      "intermediation",
+      "elvita"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "cercle-incorruptibles",
+    "kind": "project",
+    "topic": "institutions",
+    "label": {
+      "fr": "Cercle des incorruptibles",
+      "en": "Circle of the incorruptibles",
+      "es": "Círculo de los incorruptibles"
+    },
+    "description": {
+      "fr": "Expression employée pour désigner l’équipe de personnes qu’il souhaite réunir. Les déclarations d’octobre et novembre 2026 attestent son intention et ses propos sur le groupe, non son statut ou ses membres.",
+      "en": "Expression used for the team of people he wishes to gather. His October and November 2026 statements document his intentions and remarks about the group, not its legal status or members.",
+      "es": "Expresión usada para el equipo de personas que quiere reunir. Las declaraciones de octubre y noviembre de 2026 documentan sus intenciones y palabras sobre el grupo, no su estatuto ni miembros."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 2285
+      },
+      {
+        "video": "012",
+        "seconds": 1566
+      }
+    ],
+    "references": [],
+    "links": [],
+    "related": [
+      "elvita",
+      "monarchie"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "monarchie",
+    "kind": "concept",
+    "topic": "institutions",
+    "label": {
+      "fr": "Monarchie de droit divin",
+      "en": "Monarchy by divine right",
+      "es": "Monarquía de derecho divino"
+    },
+    "description": {
+      "fr": "Projet institutionnel que Durif qualifie d’absolu et de droit divin dans Face à Alex ; cette conception est à distinguer d’une gouvernance par participation et d’un statut officiel.",
+      "en": "Institutional project described by Durif as absolute and by divine right in Face à Alex; this conception differs from participatory governance and from official status.",
+      "es": "Proyecto institucional calificado por Durif de absoluto y de derecho divino en Face à Alex; se distingue de la gobernanza participativa y del reconocimiento oficial."
+    },
+    "mentions": [
+      {
+        "video": "011",
+        "seconds": 2285
+      },
+      {
+        "video": "004",
+        "seconds": 526
+      },
+      {
+        "video": "001",
+        "seconds": 5873
+      }
+    ],
+    "references": [
+      "franquerie"
+    ],
+    "links": [],
+    "related": [
+      "grand-monarque",
+      "cercle-incorruptibles",
+      "elvita"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "codex-alimentarius",
+    "kind": "text",
+    "topic": "institutions",
+    "label": {
+      "fr": "Codex Alimentarius",
+      "en": "Codex Alimentarius",
+      "es": "Codex Alimentarius"
+    },
+    "description": {
+      "fr": "Normes alimentaires internationales élaborées sous l’égide de la FAO et de l’OMS. L’affirmation conspirationniste de Durif à leur sujet est dépourvue de preuve dans le corpus ; les documents officiels permettent de vérifier leur objet.",
+      "en": "International food standards developed under FAO and WHO. Durif’s conspiracy claim about them is unsupported in the corpus; official documents establish their purpose.",
+      "es": "Normas alimentarias internacionales elaboradas bajo la FAO y la OMS. La afirmación conspirativa de Durif carece de pruebas en el corpus; los documentos oficiales permiten verificar su objeto."
+    },
+    "mentions": [
+      {
+        "video": "015",
+        "seconds": 141
+      }
+    ],
+    "references": [
+      "codex-alimentarius"
+    ],
+    "links": [],
+    "related": [
+      "illuminati"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "illuminati",
+    "kind": "concept",
+    "topic": "institutions",
+    "label": {
+      "fr": "Illuminati (discours conspirationniste)",
+      "en": "Illuminati (conspiratorial discourse)",
+      "es": "Illuminati (discurso conspirativo)"
+    },
+    "description": {
+      "fr": "Nom auquel Durif attribue, sans preuve, une action secrète contemporaine sur les conflits. Cette fiche documente le thème de ses déclarations, pas l’existence du réseau qu’il allègue.",
+      "en": "Name Durif uses to attribute contemporary conflicts to secret activity without evidence. This records the theme of his statements, not the network he alleges.",
+      "es": "Nombre con el que Durif atribuye conflictos contemporáneos a actividades secretas sin pruebas. La ficha documenta el tema de sus declaraciones, no la red alegada."
+    },
+    "mentions": [
+      {
+        "video": "016",
+        "seconds": 70
+      },
+      {
+        "video": "015",
+        "seconds": 141
+      }
+    ],
+    "references": [],
+    "links": [],
+    "related": [
+      "codex-alimentarius"
+    ],
+    "aliases": []
+  }
+]

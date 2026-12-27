@@ -106,3 +106,12 @@ Supprimer la planification si nécessaire avec `Unregister-ScheduledTask -TaskNa
 5. Après validation seulement, pousser via le BAT Théophile Systems. L'indexation reste activée en production et les sitemaps/RSS sont générés avec les changements.
 
 Analytics conserve sa configuration : uniquement production, pas de mesure des pages de recherche ni des pages d'erreur, paramètres et fragments retirés des URL de mesure.
+
+## Édition documentaire 1.3 — 27 décembre 2026
+
+- 16 publications analysées (7 inédites dans le corpus, 33 passages supplémentaires), dates de publication issues des métadonnées récupérées lors de la collecte locale. Les anciennes routes 001–009 sont inchangées. Les articles distinguent entretiens, immersion et déclarations courtes.
+- `src/content/entities.json` : 30 notices de l’index, 94 liens vers les résumés horodatés. Chaque notice contient une catégorie, une description trilingue, une liste de passages existants, des références et des liens vers les notions connexes. `src/lib/encyclopedia.ts` construit seulement des relations valides. Routes : `/index-encyclopedique/`, `/en/encyclopedia/`, `/es/enciclopedia/`.
+- 5 références bibliographiques supplémentaires (dont une identification maintenue non indexée), 1 profil auteur supplémentaire. Les références en lecture n’impliquent pas que Durif en ait lu l’intégralité. Les affirmations paranormales, médicales, institutionnelles et conspirationnistes sont distinguées des faits documentés.
+- Deux vidéos non transcrites restent dans les nouvelles parutions ou les signalements en attente (HTTP 403 ; absence de parole détectée). Les deux captations de Montauban et l’article du Parisien sont des liens externes de contexte ; les captations font l’objet de restrictions de réutilisation.
+- Les transcriptions intégrales et fichiers de correction restent hors du dépôt public. Aucun audio ou verbatim complet n’est incorporé au site. Les minutages et locuteurs sont issus des transcriptions automatiques et attendent une réécoute.
+- Veille : le correctif local du 27 décembre remplace `ytsearchdate` par `ytsearch` et utilise le module Python lorsque disponible. Ce patch éditorial ne remplace pas `scripts/watch.mjs`.

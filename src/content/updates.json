@@ -7,8 +7,16 @@
     "url": "https://www.instagram.com/reel/DhXg2t9N4K6/",
     "catalogue": "https://www.loupepolitique.fr/profil/sylvain-durif",
     "verification": "reported",
-    "title": {"fr":"Extrait LEGEND : Sylvain Durif et ses « deux reines »","en":"LEGEND clip: Sylvain Durif and his “two queens”","es":"Extracto de LEGEND: Sylvain Durif y sus «dos reinas»"},
-    "note": {"fr":"Une publication du 25 décembre signalée par un index de publications publiques. Le lien original est à confirmer ; aucun contenu n’a été transcrit.","en":"A 25 December post listed by a public-post index. The original link still needs verification; no content has been transcribed.","es":"Publicación del 25 de diciembre señalada por un índice de publicaciones públicas. Falta confirmar el enlace original; no se ha transcrito el contenido."}
+    "title": {
+      "fr": "Extrait LEGEND : Sylvain Durif et ses « deux reines »",
+      "en": "LEGEND clip: Sylvain Durif and his “two queens”",
+      "es": "Extracto de LEGEND: Sylvain Durif y sus «dos reinas»"
+    },
+    "note": {
+      "fr": "Une publication du 25 décembre signalée par un index de publications publiques. Le lien original est à confirmer ; aucun contenu n’a été transcrit.",
+      "en": "A 25 December post listed by a public-post index. The original link still needs verification; no content has been transcribed.",
+      "es": "Publicación del 25 de diciembre señalada por un índice de publicaciones públicas. Falta confirmar el enlace original; no se ha transcrito el contenido."
+    }
   },
   {
     "id": "legend-2026-12-24",
@@ -18,8 +26,35 @@
     "url": "https://www.instagram.com/reel/DhU1MCENkfE/",
     "catalogue": "https://www.loupepolitique.fr/profil/sylvain-durif",
     "verification": "reported",
-    "title": {"fr":"Participation au Secret Santa de LEGEND","en":"Appearance in LEGEND’s Secret Santa","es":"Participación en el amigo invisible de LEGEND"},
-    "note": {"fr":"Publication du 24 décembre signalée par un index de publications publiques. À distinguer d’un entretien intégral ; lien original à confirmer.","en":"A 24 December post listed by a public-post index. It is distinct from a full interview; the original link still needs verification.","es":"Publicación del 24 de diciembre señalada por un índice de publicaciones públicas. No es una entrevista completa; falta confirmar el enlace original."}
+    "title": {
+      "fr": "Participation au Secret Santa de LEGEND",
+      "en": "Appearance in LEGEND’s Secret Santa",
+      "es": "Participación en el amigo invisible de LEGEND"
+    },
+    "note": {
+      "fr": "Publication du 24 décembre signalée par un index de publications publiques. À distinguer d’un entretien intégral ; lien original à confirmer.",
+      "en": "A 24 December post listed by a public-post index. It is distinct from a full interview; the original link still needs verification.",
+      "es": "Publicación del 24 de diciembre señalada por un índice de publicaciones públicas. No es una entrevista completa; falta confirmar el enlace original."
+    }
+  },
+  {
+    "id": "le-parisien-2026-12-23",
+    "date": "2026-12-23",
+    "source": "Le Parisien",
+    "format": "press",
+    "url": "https://www.leparisien.fr/societe/lhomosexualite-est-un-complot-des-nazis-de-lotan-les-derives-de-sylvain-durif-le-christ-cosmique-23-12-2026-MEDNBBKWHNCRRH2734R2B2QG7U.php",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Analyse critique dans Le Parisien",
+      "en": "Critical reporting in Le Parisien",
+      "es": "Análisis crítico en Le Parisien"
+    },
+    "note": {
+      "fr": "Article de presse du 23 décembre ; source de contexte critique distincte des déclarations de Durif. L’article est à consulter chez son éditeur.",
+      "en": "Press article dated 23 December, a critical contextual source distinct from Durif’s own statements. Read the article on its publisher’s site.",
+      "es": "Artículo del 23 de diciembre, fuente de contexto crítico distinta de las declaraciones de Durif. Consúltese en el sitio del editor."
+    }
   },
   {
     "id": "sam-zirah-2026-12-22",
@@ -29,8 +64,16 @@
     "url": "https://www.youtube.com/watch?v=keu6L-rjwvk",
     "catalogue": "",
     "verification": "primary",
-    "title": {"fr":"Entretien de Sylvain Durif avec Sam Zirah","en":"Sylvain Durif’s interview with Sam Zirah","es":"Entrevista de Sylvain Durif con Sam Zirah"},
-    "note": {"fr":"La publication originale de Sam Zirah du 22 décembre est repérée. Le titre annonce notamment des thèmes personnels et des visions mystiques ; la vidéo n’a pas encore été transcrite ni analysée dans ce corpus.","en":"Sam Zirah’s original publication dated 22 December has been identified. Its title mentions personal matters and mystical visions; the video has not yet been transcribed or analysed in this corpus.","es":"Se ha localizado la publicación original de Sam Zirah del 22 de diciembre. Su título anuncia asuntos personales y visiones místicas; el vídeo aún no se ha transcrito ni analizado en este corpus."}
+    "title": {
+      "fr": "Entretien de Sylvain Durif avec Sam Zirah",
+      "en": "Sylvain Durif’s interview with Sam Zirah",
+      "es": "Entrevista de Sylvain Durif con Sam Zirah"
+    },
+    "note": {
+      "fr": "Publication originale repérée le 22 décembre. Deux tentatives locales d’accès à l’audio ont reçu une réponse HTTP 403 ; le contenu reste à analyser.",
+      "en": "Original publication identified on 22 December. Two local attempts to access the audio received HTTP 403; the content remains to be analysed.",
+      "es": "Publicación original localizada el 22 de diciembre. Dos intentos locales de acceso al audio recibieron HTTP 403; queda pendiente el análisis."
+    }
   },
   {
     "id": "legend-2026-12-07",
@@ -40,7 +83,72 @@
     "url": "https://www.youtube.com/watch?v=GOxO1PEOtaU",
     "catalogue": "",
     "verification": "primary",
-    "title": {"fr":"Extrait LEGEND : le programme politique présenté par Durif","en":"LEGEND clip: Durif’s stated political programme","es":"Extracto de LEGEND: el programa político expuesto por Durif"},
-    "note": {"fr":"Extrait publié le lendemain de l’entretien intégral du 6 décembre déjà recensé. Il ne constitue pas un nouvel entretien ; son contenu n’est pas résumé ici.","en":"A clip published the day after the full interview on 6 December already in the archive. It is not a new interview; its contents are not summarised here.","es":"Extracto publicado al día siguiente de la entrevista completa del 6 de diciembre, ya registrada. No constituye una nueva entrevista; su contenido no se resume aquí."}
+    "title": {
+      "fr": "Extrait LEGEND : le programme politique présenté par Durif",
+      "en": "LEGEND clip: Durif’s stated political programme",
+      "es": "Extracto de LEGEND: el programa político expuesto por Durif"
+    },
+    "note": {
+      "fr": "Extrait publié le lendemain de l’entretien intégral du 6 décembre déjà recensé. Il ne constitue pas un nouvel entretien ; son contenu n’est pas résumé ici.",
+      "en": "A clip published the day after the full interview on 6 December already in the archive. It is not a new interview; its contents are not summarised here.",
+      "es": "Extracto publicado al día siguiente de la entrevista completa del 6 de diciembre, ya registrada. No constituye una nueva entrevista; su contenido no se resume aquí."
+    }
+  },
+  {
+    "id": "montauban-2026-11-23",
+    "date": "2026-11-23",
+    "source": "LDC News Agency",
+    "format": "appearance",
+    "url": "https://www.youtube.com/watch?v=YLUNSSmemFE",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Conférence de presse à Montauban",
+      "en": "Montauban press conference",
+      "es": "Rueda de prensa en Montauban"
+    },
+    "note": {
+      "fr": "Captation publiée le 23 novembre ; à consulter chez l’éditeur, qui indique des restrictions de réutilisation.",
+      "en": "Recording published 23 November; consult it with the publisher, which states reuse restrictions.",
+      "es": "Grabación publicada el 23 de noviembre; consúltese con el editor, que indica restricciones de reutilización."
+    }
+  },
+  {
+    "id": "montauban-2026-11-20",
+    "date": "2026-11-20",
+    "source": "LDC News Agency",
+    "format": "appearance",
+    "url": "https://www.youtube.com/watch?v=iIyrMxpXXp4",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Conférence de Montauban : Lalanne, Dieudonné et Durif",
+      "en": "Montauban conference: Lalanne, Dieudonné and Durif",
+      "es": "Conferencia de Montauban: Lalanne, Dieudonné y Durif"
+    },
+    "note": {
+      "fr": "Captation publiée le 20 novembre ; l’agence indique des restrictions de réutilisation. Référence externe, non transcrite.",
+      "en": "Recording published 20 November; the agency states reuse restrictions. External reference, not transcribed.",
+      "es": "Grabación publicada el 20 de noviembre; la agencia indica restricciones de reutilización. Referencia externa, no transcrita."
+    }
+  },
+  {
+    "id": "durif-2026-03-03",
+    "date": "2026-03-03",
+    "source": "Sylvain Pierre Durif",
+    "format": "clip",
+    "url": "https://www.youtube.com/watch?v=bVfH1UufWjQ",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Auto-présentation : publication courte de mars 2026",
+      "en": "Self-presentation: short March 2026 publication",
+      "es": "Autopresentación: publicación breve de marzo de 2026"
+    },
+    "note": {
+      "fr": "Vidéo de 27 secondes, identifiée par ses métadonnées. Deux tentatives de transcription n’ont détecté aucun segment de parole ; aucun propos ne lui est attribué à partir de cette vidéo.",
+      "en": "27-second video identified from its metadata. Two transcription attempts detected no speech segments; no statement is attributed to Durif from this recording.",
+      "es": "Vídeo de 27 segundos identificado por sus metadatos. Dos intentos de transcripción no detectaron segmentos de habla; no se atribuyen declaraciones a partir de esta grabación."
+    }
   }
 ]
