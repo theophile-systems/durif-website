@@ -1,4 +1,5 @@
 ---
+import Analytics from '@vercel/analytics/astro';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/playfair-display';
 import '../styles/global.css';
@@ -12,6 +13,7 @@ const c=copy[lang];
 const canonical=Astro.site&&!excludeSearch?new URL(url(lang,type,id),Astro.site):null;
 const links=['library','topics','elvita','references','timeline','about','search'] as const;
 const is404=excludeSearch;
+const analyticsEnabled=process.env.VERCEL_ENV==='production'&&type!=='search'&&!is404;
 const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
 ---
 <!doctype html>
@@ -47,6 +49,21 @@ const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
   <meta name="twitter:description" content={description}/>
   {['home','library','interview'].includes(type)&&<link rel="preconnect" href="https://i.ytimg.com" crossorigin="anonymous"/>}
   {canonical&&Astro.site&&type!=='search'&&<script type="application/ld+json" is:inline set:html={schema(Astro.site,lang,type,id,heading,title,description)}></script>}
+  {analyticsEnabled&&<>
+    <script is:inline>
+      window.webAnalyticsBeforeSend = function (event) {
+        try {
+          const page = new URL(event.url, location.origin);
+          page.search = '';
+          page.hash = '';
+          return { ...event, url: page.href };
+        } catch {
+          return null;
+        }
+      };
+    </script>
+    <Analytics />
+  </>}
 </head>
 <body>
 <a class="skip" href="#main">{c.skip}</a>

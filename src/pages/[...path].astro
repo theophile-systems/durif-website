@@ -82,6 +82,8 @@ const patent='https://patents.google.com/patent/FR2864856B1/fr',intl='https://pa
   <h2>{c.method}</h2><p>{c.editorial}</p><p>{sourceNote[lang]}</p>
   <h2>{c.choose}</h2><p>{c.translation}</p>
   <h2>{c.readSources}</h2><p>{c.rights}</p><a href="https://commons.wikimedia.org/wiki/File:Pech_de_Bugarach_27072014_03.jpg" target="_blank" rel="noopener noreferrer">{c.sourceLink} ↗</a>
+  <h2>{lang==='fr'?'Mesure de fréquentation et confidentialité':lang==='en'?'Audience measurement and privacy':'Medición de audiencia y privacidad'}</h2>
+  <p>{lang==='fr'?'Ce site utilise Vercel Web Analytics pour mesurer les visites de manière agrégée, sans cookies publicitaires. Les pages de recherche ne sont pas mesurées et leurs paramètres ne sont pas transmis comme URL de suivi.':lang==='en'?'This site uses Vercel Web Analytics for aggregated audience measurement without advertising cookies. Search pages are excluded, and query parameters are removed from tracking URLs.':'Este sitio utiliza Vercel Web Analytics para medir las visitas de forma agregada, sin cookies publicitarias. Las páginas de búsqueda se excluyen y se eliminan los parámetros de las URL de seguimiento.'} <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener noreferrer">{lang==='fr'?'Informations sur la confidentialité de Vercel':lang==='en'?'Vercel privacy information':'Información sobre privacidad de Vercel'} ↗</a></p>
   <h2>{c.credits}</h2><p><a href="https://theophile.systems/" target="_blank" rel="noopener noreferrer">Théophile Systems</a></p><p>{c.tech}</p>
  </article>}
  {type==='search'&&<div class="search-area" data-pagefind-ignore>
