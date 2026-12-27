@@ -1,20 +1,71 @@
 import {readdirSync,readFileSync,existsSync,statSync} from 'node:fs';
-import {join,resolve} from 'node:path';
+import {join,resolve,relative} from 'node:path';
 import assert from 'node:assert/strict';
-const dist=resolve('dist'), rows=JSON.parse(readFileSync('src/content/interviews.json','utf8'));
-assert.equal(rows.length,9);assert.equal(rows.reduce((a,v)=>a+v.clips.length,0),23);
-for(const row of rows){assert.match(row.videoId,/^[\w-]{11}$/);assert.match(row.date,/^\d{4}-\d{2}-\d{2}$/);for(const l of ['fr','en','es'])assert.ok(row.locales[l].title);for(const c of row.clips){assert.ok(c.seconds>=0&&c.seconds<=row.duration);for(const l of ['fr','en','es'])assert.ok(c.locales[l].description)}}
-function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(x=>x.isDirectory()?walk(join(dir,x.name)):[join(dir,x.name)])}
-const files=walk(dist).filter(p=>p.endsWith('.html'));assert.equal(files.length,67);
-let checked=0;const langCounts={fr:0,en:0,es:0};
-for(const file of files){
- const html=readFileSync(file,'utf8'),lang=html.match(/<html lang="(fr|en|es)"/)?.[1];assert.ok(lang,file);langCounts[lang]++;
- assert.ok(/<h1(?:\s|>)/.test(html),file+' no h1');assert.ok(/<title>[^<]+<\/title>/.test(html),file+' no title');
- assert.ok(html.includes('Théophile'),file+' no credit');assert.ok(!html.includes('>undefined<'),file+' undefined value');
- for(const m of html.matchAll(/(?:href|src)="(\/[^"?#]*)(?:[?#][^"]*)?"/g)){
-  const target=join(dist,decodeURIComponent(m[1]));const path=existsSync(target)&&statSync(target).isDirectory()?join(target,'index.html'):target;
-  assert.ok(existsSync(path),file+' missing '+m[1]);checked++;
- }
+import {createHash} from 'node:crypto';
+const dist=resolve('dist'),rows=JSON.parse(readFileSync('src/content/interviews.json','utf8'));
+const languages=['fr','en','es'];
+const expectedClips=rows.reduce((a,v)=>a+v.clips.length,0);
+assert.equal(rows.length,9);assert.ok(expectedClips>=38);
+const toSeconds=s=>{assert.match(s,/^\d{2}:\d{2}:\d{2}$/);const [h,m,sec]=s.split(':').map(Number);assert.ok(m<60&&sec<60);return h*3600+m*60+sec};
+const ids=new Set();
+for(const row of rows){
+ assert.match(row.videoId,/^[\w-]{11}$/);assert.equal(row.url,'https://www.youtube.com/watch?v='+row.videoId);assert.match(row.date,/^\d{4}-\d{2}-\d{2}$/);
+ for(const l of languages){assert.ok(row.locales[l].title);assert.ok(row.locales[l].summary)}
+ for(const c of row.clips){assert.equal(c.seconds,toSeconds(c.start));assert.ok(c.seconds>=0&&c.seconds<toSeconds(c.end)&&toSeconds(c.end)<=row.duration);assert.ok(!ids.has(c.recordId),c.recordId);ids.add(c.recordId);for(const l of languages){assert.ok(c.locales[l].title);assert.ok(c.locales[l].description)}}
 }
-assert.deepEqual(langCounts,{fr:23,en:22,es:22});assert.ok(existsSync(join(dist,'pagefind/pagefind.js')));assert.ok(existsSync(join(dist,'sitemap.xml')));assert.ok(existsSync(join(dist,'robots.txt')));
-console.log('Verified '+files.length+' HTML documents (66 pages + 404), '+checked+' internal link/assets references, 9 interviews, 23 passages, 3 languages and Pagefind.');
+const bibliography=JSON.parse(readFileSync('src/content/bibliography.json','utf8'));
+const updatedAt=readFileSync('src/lib/release.ts','utf8').match(/updatedAt='(\d{4}-\d{2}-\d{2})'/)?.[1];
+assert.ok(updatedAt);
+assert.ok(bibliography.length>=49);
+const bibIds=new Set(),pdfLinks=bibliography.flatMap(e=>e.links).filter(l=>l.kind==='pdf');
+assert.ok(pdfLinks.length>=8);
+for(const e of bibliography){
+ assert.match(e.id,/^[a-z0-9-]+$/);assert.ok(!bibIds.has(e.id));bibIds.add(e.id);
+ assert.ok(e.title&&e.author);
+ assert.ok(['mentioned','context','unresolved'].includes(e.relation));assert.ok(['propheties','arthurien','cosmologies','culture','cooperation','institutions'].includes(e.group));
+ for(const lang of languages)assert.ok(e.notes[lang],e.id+' '+lang);
+ if(e.relation==='mentioned')assert.ok(e.mentions.length>0,e.id);
+ if(e.relation==='context')assert.equal(e.mentions.length,0,e.id);
+ for(const m of e.mentions){const v=rows.find(v=>v.id===m.video);assert.ok(v,e.id+' '+m.video);assert.ok(Number.isInteger(m.seconds)&&m.seconds>=0&&m.seconds<v.duration,e.id+' invalid timestamp')}
+ for(const l of e.links){assert.ok(l.label);assert.ok(['author','read','notice','pdf','context'].includes(l.kind));assert.ok(l.url.startsWith('https://')||l.url.startsWith('/documents/'),e.id+' invalid URL');if(l.url.startsWith('https://'))new URL(l.url)}
+}
+const localPdf=readFileSync('dist/documents/wion-lignum-vitae-1595-pages-307-311.pdf');
+assert.equal(localPdf.subarray(0,5).toString(),'%PDF-');
+assert.equal(createHash('sha256').update(localPdf).digest('hex'),'b4d9a12108a82c1979b125c20125dae2cec18564d15358df95f53ac22bc4e454');
+function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(x=>x.isDirectory()?walk(join(dir,x.name)):[join(dir,x.name)])}
+function exists(path){const target=join(dist,decodeURIComponent(path));return existsSync(target)&&statSync(target).isDirectory()?existsSync(join(target,'index.html')):existsSync(target)}
+const files=walk(dist).filter(p=>p.endsWith('.html'));assert.equal(files.length,67);
+let checked=0,structured=0,indexable=0;const langCounts={fr:0,en:0,es:0},titles=new Set();
+const site=process.env.PUBLIC_SITE_URL||(process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:undefined);
+const effectiveIndexing=!!site&&process.env.PUBLIC_INDEXING==='true'&&(!process.env.VERCEL_ENV||process.env.VERCEL_ENV==='production');
+for(const file of files){
+ const html=readFileSync(file,'utf8'),path=relative(dist,file).replace(/\\/g,'/'),lang=html.match(/<html lang="(fr|en|es)"/)?.[1],title=html.match(/<title>([^<]+)<\/title>/)?.[1];
+ assert.ok(lang,file);langCounts[lang]++;assert.ok(title,file+' no title');assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1,file+' h1 count');
+ assert.ok(!titles.has(title),file+' duplicate title '+title);titles.add(title);
+ assert.ok(/<meta name="description" content="[^"]+"/.test(html),file+' no description');
+ assert.ok(html.includes('Théophile'),file+' no credit');
+ assert.ok(html.includes('datetime="'+updatedAt+'"'),file+' missing update date');
+ if(/(?:^|\/)(bibliotheque|library|biblioteca)\/index\.html$/.test(path)){for(const e of bibliography)assert.ok(html.includes('id="'+e.id+'"'),file+' missing '+e.id);assert.equal((html.match(/data-biblio-item(?:[ =>])/g)||[]).length,bibliography.length,file+' missing bibliography cards')}
+assert.ok(!html.includes('>undefined<'),file+' undefined');
+ const is404=path==='404.html',isSearch=/(?:^|\/)(recherche|search|buscar)\/index\.html$/.test(path);
+ const robot=html.match(/<meta name="robots" content="([^"]+)"/)?.[1];
+ const shouldIndex=effectiveIndexing&&!is404&&!isSearch;
+ assert.ok(shouldIndex?robot?.startsWith('index,'):robot?.startsWith('noindex,'),file+' robots '+robot);
+ if(shouldIndex)indexable++;
+ if(site&&!is404){
+  const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+  const desired=new URL('/'+path.replace(/index\.html$/,''),site).href;assert.equal(canonical,desired,file+' canonical');
+  const alternates=[...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)];assert.equal(alternates.length,4,file+' hreflang');
+  assert.deepEqual(alternates.map(x=>x[1]).sort(),['en','es','fr','x-default']);for(const alt of alternates)assert.ok(exists(new URL(alt[2]).pathname),alt[2]);
+  if(!isSearch){const data=html.match(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)?.[1];assert.ok(data,file+' no structured data');const graph=JSON.parse(data)['@graph'];assert.ok(graph.some(x=>x['@type']==='WebSite'));assert.ok(graph.some(x=>x['@type']==='Organization'&&x.name==='Théophile Systems'));structured++}
+ }
+ for(const m of html.matchAll(/(?:href|src)="(\/[^"?#]*)(?:[?#][^"]*)?"/g)){assert.ok(exists(m[1]),file+' missing '+m[1]);checked++}
+}
+assert.deepEqual(langCounts,{fr:23,en:22,es:22});
+assert.ok(existsSync(join(dist,'pagefind/pagefind.js')));
+const sitemap=readFileSync(join(dist,'sitemap.xml'),'utf8'),robots=readFileSync(join(dist,'robots.txt'),'utf8');
+assert.equal((sitemap.match(/<url>/g)||[]).length,effectiveIndexing?63:0);
+assert.equal((sitemap.match(/<xhtml:link /g)||[]).length,effectiveIndexing?252:0);
+assert.equal((sitemap.match(/<lastmod>/g)||[]).length,effectiveIndexing?57:0);
+assert.match(robots,/Allow: \//);assert.equal(robots.includes('Sitemap:'),effectiveIndexing);
+console.log('Verified '+files.length+' HTML documents; '+checked+' internal links/assets; '+rows.length+' interviews; '+expectedClips+' passages; 3 languages; Pagefind; '+structured+' JSON-LD pages; '+indexable+' indexable pages; '+bibliography.length+' bibliography entries; '+pdfLinks.length+' PDF links.');

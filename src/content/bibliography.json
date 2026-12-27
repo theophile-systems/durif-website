@@ -1,0 +1,1571 @@
+[
+  {
+    "id": "merlin",
+    "group": "arthurien",
+    "relation": "mentioned",
+    "author": "Tradition arthurienne",
+    "title": "Merlin, l’Homme vert et la fée Viviane",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Merlin, l’Homme vert et Viviane sont des figures directement évoquées. Les textes médiévaux proposés en lecture sont des sources de contexte littéraire, pas la preuve de lectures personnelles ou d’une identité mythique.",
+      "en": "Merlin, the Green Man and Viviane are directly mentioned figures. The medieval texts offered here provide literary context, not proof of personal reading or a mythical identity.",
+      "es": "Merlín, el Hombre Verde y Viviana son figuras mencionadas directamente. Los textos medievales propuestos aportan contexto literario, no pruebas de lecturas personales ni de una identidad mítica."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 278
+      },
+      {
+        "video": "001",
+        "seconds": 2413
+      }
+    ],
+    "links": [
+      {
+        "label": "Robert de Boron — auteur et œuvres (ARLIMA)",
+        "url": "https://arlima.net/qt/robert_de_boron.html",
+        "kind": "author",
+        "note": ""
+      },
+      {
+        "label": "Le roman de Merlin — ARLIMA",
+        "url": "https://arlima.net/qt/robert_de_boron/le_roman_de_merlin.html",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Prophéties de Merlin — ARLIMA",
+        "url": "https://arlima.net/eh/geoffrey_of_monmouth/prophetia_merlini/fr_les_prophecies_de_merlin.html",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "shariyat",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Eckankar",
+    "title": "Shariyat-Ki-Sugmad",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le Shariyat-Ki-Sugmad est nommé pendant l’entretien avec Le Philosef. L’éditeur Eckankar propose une édition réunissant les deux livres ; l’édition lue par Durif n’est pas précisée.",
+      "en": "The Shariyat-Ki-Sugmad is named during the Le Philosef interview. Eckankar’s publisher offers a two-book edition; the edition Durif read is not specified.",
+      "es": "El Shariyat-Ki-Sugmad se menciona en la entrevista con Le Philosef. La editorial Eckankar ofrece una edición de los dos libros; Durif no precisa cuál leyó."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 1550
+      }
+    ],
+    "links": [
+      {
+        "label": "Eckankar — Books One & Two",
+        "url": "https://www.eckbooks.org/items/The_Shariyat_Ki_Sugmad_Books_One_Two-2413-122.html",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Eckankar",
+        "url": "https://www.eckankar.org/",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "leedskalnin",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Edward Leedskalnin",
+    "title": "Le château de corail (Coral Castle)",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Un constructeur du château de corail est évoqué dans l’entretien LEGEND, dans un récit de phénomènes extraordinaires. Les archives du site historique documentent sa vie sans prouver ces interprétations.",
+      "en": "The builder of Coral Castle is mentioned in LEGEND in a discussion of extraordinary phenomena. The site’s historical archive documents his life without proving those interpretations.",
+      "es": "Se menciona al constructor de Coral Castle en LEGEND en una conversación sobre fenómenos extraordinarios. El archivo histórico documenta su vida sin probar esas interpretaciones."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 2311
+      }
+    ],
+    "links": [
+      {
+        "label": "Coral Castle — archive historique",
+        "url": "https://coralcastle.com/collection-item/edward-leedskalnin-buys-land-from-moser/",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "jean-pollion",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Jean Pollion",
+    "title": "Ummo, de vrais extraterrestres !",
+    "year": "2002",
+    "isbn": "",
+    "notes": {
+      "fr": "L’entretien évoque Jean Pollion et le langage ummite. Une notice bibliographique identifie Ummo, de vrais extraterrestres ! (2002), signé Jean Pollion avec préface de Jean-Pierre Petit. L’identité des deux auteurs n’est pas établie par cette notice.",
+      "en": "The interview mentions Jean Pollion and the Ummo language. A bibliographic record identifies Ummo, de vrais extraterrestres! (2002), signed by Jean Pollion with a preface by Jean-Pierre Petit. It does not establish that the two are the same person.",
+      "es": "La entrevista menciona a Jean Pollion y el lenguaje ummita. Una ficha identifica Ummo, de vrais extraterrestres ! (2002), firmado por Jean Pollion con prólogo de Jean-Pierre Petit. No demuestra que ambos sean la misma persona."
+    },
+    "mentions": [
+      {
+        "video": "008",
+        "seconds": 2761
+      }
+    ],
+    "links": [
+      {
+        "label": "BNFA — notice bibliographique et accès adapté",
+        "url": "https://www.bnfa.fr/livre?biblionumber=52659",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Jean-Pierre Petit — pages personnelles Ummo",
+        "url": "https://www.jp-petit.org/ummo/index.html",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "jean-pierre-petit",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Jean-Pierre Petit",
+    "title": "Les écrits sur Ummo — bibliographie à préciser",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Les livres de Jean-Pierre Petit sont évoqués à propos d’Ummo ; le titre précis n’est pas toujours donné. Ses pages personnelles exposent ses propres interprétations, qui ne sont pas des preuves de l’existence d’extraterrestres.",
+      "en": "Jean-Pierre Petit’s books are mentioned in connection with Ummo; precise titles are not always given. His personal pages present his own interpretations, not proof of extraterrestrial existence.",
+      "es": "Se mencionan libros de Jean-Pierre Petit en relación con Ummo; no siempre se especifica el título. Sus páginas personales presentan sus interpretaciones, no pruebas de existencia extraterrestre."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 1842
+      },
+      {
+        "video": "008",
+        "seconds": 2753
+      }
+    ],
+    "links": [
+      {
+        "label": "Jean-Pierre Petit — dossier Ummo",
+        "url": "https://www.jp-petit.org/ummo/index.html",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "tesla",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Nikola Tesla",
+    "title": "Nikola Tesla — archives historiques",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Nikola Tesla apparaît dans plusieurs passages de l’entretien avec Le Philosef. Les archives historiques de la Library of Congress documentent ses travaux et leur réception, sans valider les rapprochements ésotériques.",
+      "en": "Nikola Tesla appears in several passages of the Le Philosef interview. The Library of Congress historical resources document his work and its reception without validating esoteric associations.",
+      "es": "Nikola Tesla aparece en varios pasajes de la entrevista con Le Philosef. Los recursos históricos de la Library of Congress documentan su obra y recepción, sin validar asociaciones esotéricas."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 2538
+      },
+      {
+        "video": "002",
+        "seconds": 5143
+      }
+    ],
+    "links": [
+      {
+        "label": "Library of Congress — Nikola Tesla",
+        "url": "https://guides.loc.gov/chronicling-america-nikola-tesla",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "philippe-lyon",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Nizier Anthelme Philippe",
+    "title": "Philippe de Lyon",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Il est nommé parmi des personnes présentées comme guérisseurs. Les notices historiques documentent la figure ; elles ne valident pas les revendications de guérison.",
+      "en": "He is named among persons described as healers. Historical records document the figure, not claims of healing.",
+      "es": "Se le menciona entre personas presentadas como sanadores. Las fichas históricas documentan al personaje, no las afirmaciones de curación."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 4557
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF — Philippe, Nizier Anthelme",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb11919578j",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "ishtar",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "ORACC / University of Pennsylvania",
+    "title": "Inanna / Ištar (Ishtar)",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Durif rapproche Ishtar de figures féminines issues d’autres traditions. La documentation assyriologique permet de distinguer la déesse mésopotamienne de ces rapprochements personnels.",
+      "en": "Durif connects Ishtar with female figures from other traditions. Assyriological documentation helps distinguish the Mesopotamian goddess from his personal associations.",
+      "es": "Durif vincula a Ishtar con figuras femeninas de otras tradiciones. La documentación asiriológica permite distinguir a la diosa mesopotámica de esas asociaciones personales."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 2195
+      }
+    ],
+    "links": [
+      {
+        "label": "ORACC — notice assyriologique",
+        "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/",
+        "kind": "context",
+        "note": ""
+      },
+      {
+        "label": "Metropolitan Museum — divinités mésopotamiennes",
+        "url": "https://www.metmuseum.org/essays/mesopotamian-deities",
+        "kind": "context",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "twitchell-flute",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Paul Twitchell",
+    "title": "La Flûte de Dieu (The Flute of God)",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Durif cite La Flûte de Dieu et associe sa lecture à des exercices spirituels. Le titre original The Flute of God figure dans le catalogue de l’éditeur Eckankar.",
+      "en": "Durif mentions The Flute of God and associates reading it with spiritual exercises. The title appears in Eckankar’s publisher catalogue.",
+      "es": "Durif menciona La flauta de Dios y relaciona su lectura con ejercicios espirituales. El título original The Flute of God aparece en el catálogo de Eckankar."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 3962
+      },
+      {
+        "video": "002",
+        "seconds": 1550
+      }
+    ],
+    "links": [
+      {
+        "label": "Résumé et sommaire officiels",
+        "url": "https://www.eckbooks.org/items/The_Flute_of_God-1551-11.html",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Google Books — édition 1999",
+        "url": "https://books.google.com/books/about/The_Flute_of_God.html?id=YwMEAAAACAAJ",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Paul Twitchell — notice officielle",
+        "url": "https://www.eckankar.org/eck-master/paul-twitchell/",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "twitchell-tiger",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Paul Twitchell",
+    "title": "La Griffe du tigre (The Tiger’s Fang)",
+    "year": "1967",
+    "isbn": "",
+    "notes": {
+      "fr": "La Griffe du tigre est nommée avec La Flûte de Dieu. L’ouvrage est associé au récit de voyages spirituels ; aucune copie intégrale autorisée n’a été établie dans le dossier.",
+      "en": "The Tiger’s Fang is named alongside The Flute of God. The book is associated with spiritual travel narratives; no authorized full copy was established in the source dossier.",
+      "es": "La garra del tigre se menciona junto con La flauta de Dios. La obra se asocia a relatos de viajes espirituales; no se ha identificado una copia íntegra autorizada."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 3962
+      },
+      {
+        "video": "002",
+        "seconds": 1550
+      }
+    ],
+    "links": [
+      {
+        "label": "Présentation Eckankar",
+        "url": "https://www.eckbooks.org/items/The_Tiger_s_Fang-2375-30.html",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Open Library — édition répertoriée",
+        "url": "https://openlibrary.org/books/OL16587055M/The_tiger%27s_fang",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Paul Twitchell — notice officielle",
+        "url": "https://www.eckankar.org/eck-master/paul-twitchell/",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "eckankar",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Paul Twitchell / Eckankar",
+    "title": "Eckankar — Paul Twitchell et le voyage de l’âme",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Eckankar est le mouvement spirituel que Durif nomme à propos de ses pratiques de voyage de l’âme. Les présentations du mouvement décrivent sa propre doctrine ; elles ne valident pas les phénomènes rapportés.",
+      "en": "Eckankar is the spiritual movement Durif names in connection with soul travel practices. Its own publications describe its doctrine, not independent validation of reported phenomena.",
+      "es": "Eckankar es el movimiento espiritual que Durif menciona en relación con el viaje del alma. Sus publicaciones describen su doctrina, no una validación independiente de los fenómenos relatados."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 3962
+      },
+      {
+        "video": "002",
+        "seconds": 1550
+      }
+    ],
+    "links": [
+      {
+        "label": "Notice officielle Paul Twitchell",
+        "url": "https://www.eckankar.org/eck-master/paul-twitchell/",
+        "kind": "author",
+        "note": ""
+      },
+      {
+        "label": "Eckankar — site institutionnel",
+        "url": "https://www.eckankar.org/",
+        "kind": "context",
+        "note": ""
+      },
+      {
+        "label": "Encyclopedia.com — Eckankar",
+        "url": "https://www.encyclopedia.com/religion/legal-and-political-magazines/eckankar",
+        "kind": "context",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "shambhala-agartha",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Traditions spirituelles et ésotériques",
+    "title": "Shambhala, Agartha et Telos",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Shambhala, Agartha et Telos sont nommés dans les entretiens. Les références littéraires proposées dans la section de contexte sont distinctes des récits d’expériences personnelles.",
+      "en": "Shambhala, Agartha and Telos are named in the interviews. The literary references in the contextual section are distinct from reported personal experiences.",
+      "es": "En las entrevistas se mencionan Shambhala, Agartha y Telos. Las referencias literarias de la sección de contexto son distintas de los relatos de experiencias personales."
+    },
+    "mentions": [
+      {
+        "video": "003",
+        "seconds": 3921
+      },
+      {
+        "video": "008",
+        "seconds": 3147
+      }
+    ],
+    "links": [
+      {
+        "label": "René Guénon — Le Roi du monde (bibliothèque des Classiques)",
+        "url": "https://classiques.uqam.ca/classiques/guenon_rene/roi_du_monde/roi_du_monde.html",
+        "kind": "context",
+        "note": ""
+      },
+      {
+        "label": "Ferdinand Ossendowski — Beasts, Men and Gods",
+        "url": "https://www.gutenberg.org/ebooks/2067",
+        "kind": "context",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "vimana",
+    "group": "cosmologies",
+    "relation": "mentioned",
+    "author": "Vālmīki (attribué à)",
+    "title": "Vimanas — Rāmāyaṇa (texte de contexte)",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le corpus comporte une allusion aux vimanas dans un échange sur les traditions religieuses. Le Rāmāyaṇa est proposé comme lecture de contexte ; le passage ne démontre pas qu’une édition particulière a été lue ni que ses récits décrivent des objets historiques.",
+      "en": "The corpus contains a reference to vimanas in a discussion of religious traditions. The Ramayana is offered for context; the passage does not establish that a specific edition was read or that its accounts describe historical objects.",
+      "es": "El corpus contiene una referencia a los vimanas en un intercambio sobre tradiciones religiosas. El Ramayana se ofrece como contexto; el pasaje no demuestra que se leyera una edición concreta ni que sus relatos describan objetos históricos."
+    },
+    "mentions": [
+      {
+        "video": "007",
+        "seconds": 2340
+      }
+    ],
+    "links": [
+      {
+        "label": "Rāmāyaṇa — traduction anglaise de Ralph T. H. Griffith (PDF)",
+        "url": "https://www.gutenberg.org/files/24869/24869-pdf.pdf",
+        "kind": "pdf",
+        "note": "Traduction historique, Project Gutenberg."
+      },
+      {
+        "label": "Project Gutenberg — lire en ligne",
+        "url": "https://www.gutenberg.org/files/24869/24869-h/24869-h.html",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "dumas",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "Alexandre Dumas · Auguste Maquet",
+    "title": "Le Comte de Monte-Cristo",
+    "year": "1844–1846",
+    "isbn": "",
+    "notes": {
+      "fr": "Le Comte de Monte-Cristo est évoqué comme analogie littéraire. Le roman est accessible sous forme de textes historiques et de numérisations.",
+      "en": "The Count of Monte Cristo is mentioned as a literary analogy. The novel is available in historical text and digitized editions.",
+      "es": "El conde de Montecristo se menciona como analogía literaria. La novela está disponible en textos históricos y ediciones digitalizadas."
+    },
+    "mentions": [
+      {
+        "video": "007",
+        "seconds": 2047
+      }
+    ],
+    "links": [
+      {
+        "label": "Gallica — Le comte de Monte-Cristo, tome 4 (numérisation)",
+        "url": "https://gallica.bnf.fr/ark:/12148/bpt6k56881541.texteImage",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Project Gutenberg — The Count of Monte Cristo",
+        "url": "https://www.gutenberg.org/ebooks/1184",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "debord",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "Guy Debord",
+    "title": "La Société du spectacle",
+    "year": "1967",
+    "isbn": "",
+    "notes": {
+      "fr": "Guy Debord et la société du spectacle sont évoqués dans le débat avec Fabrice Di Vizio. Cette fiche identifie l’auteur et l’ouvrage, sans attribuer automatiquement les références à Durif plutôt qu’à son interlocuteur.",
+      "en": "Guy Debord and the society of the spectacle are mentioned in the Fabrice Di Vizio debate. This entry identifies the author and work without automatically attributing the references to Durif instead of his interlocutor.",
+      "es": "Guy Debord y la sociedad del espectáculo aparecen en el debate con Fabrice Di Vizio. La ficha identifica al autor y la obra sin atribuir automáticamente las referencias a Durif en vez de su interlocutor."
+    },
+    "mentions": [
+      {
+        "video": "004",
+        "seconds": 244
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF — Guy Debord",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb11898959m",
+        "kind": "author",
+        "note": ""
+      },
+      {
+        "label": "BnF — La société du spectacle",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb36630407c",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "arendt",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "Hannah Arendt",
+    "title": "Le monde commun — philosophie politique (repère)",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le débat évoque le monde commun en nommant Hannah Arendt. Condition de l’homme moderne est un repère de lecture pertinent, mais l’ouvrage n’est pas nommé dans le passage relevé.",
+      "en": "The debate invokes the common world and names Hannah Arendt. The Human Condition is a relevant reading guide, but the work is not named in the cited passage.",
+      "es": "El debate alude al mundo común y nombra a Hannah Arendt. La condición humana es una lectura pertinente, pero la obra no se nombra en el pasaje localizado."
+    },
+    "mentions": [
+      {
+        "video": "004",
+        "seconds": 1896
+      }
+    ],
+    "links": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Hannah Arendt",
+        "url": "https://plato.stanford.edu/entries/arendt/",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "peter-pan",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "J. M. Barrie",
+    "title": "Peter Pan / Peter and Wendy",
+    "year": "1911",
+    "isbn": "",
+    "notes": {
+      "fr": "Peter Pan sert de comparaison imagée dans un récit de voyage de l’âme, et non de source doctrinale. Le texte de Barrie est proposé en lecture littéraire.",
+      "en": "Peter Pan serves as a figurative comparison in an account of soul travel, not as a doctrinal source. Barrie’s text is offered as a literary reading.",
+      "es": "Peter Pan sirve de comparación figurada en un relato de viaje del alma, no de fuente doctrinal. El texto de Barrie se ofrece como lectura literaria."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 3792
+      }
+    ],
+    "links": [
+      {
+        "label": "Project Gutenberg — Peter and Wendy",
+        "url": "https://www.gutenberg.org/ebooks/26654",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "tolkien",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "J. R. R. Tolkien",
+    "title": "Le Seigneur des anneaux (référence au film)",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le film Le Seigneur des anneaux est évoqué dans l’entretien HORS-CHAMP. Le roman de Tolkien constitue l’origine littéraire de cette référence ; il n’est pas présenté ici comme une lecture démontrée de Durif.",
+      "en": "The film The Lord of the Rings is mentioned in the HORS-CHAMP interview. Tolkien’s novel is the literary origin of that reference, not an established reading of Durif.",
+      "es": "La película El Señor de los Anillos se menciona en la entrevista HORS-CHAMP. La novela de Tolkien es el origen literario de esa referencia, no una lectura demostrada de Durif."
+    },
+    "mentions": [
+      {
+        "video": "008",
+        "seconds": 3202
+      }
+    ],
+    "links": [
+      {
+        "label": "Penguin Random House — J. R. R. Tolkien, auteur et œuvres",
+        "url": "https://www.penguinrandomhouse.com/authors/104406/j-r-r-tolkien/",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "jovanovic",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "Pierre Jovanovic",
+    "title": "Pierre Jovanovic — auteur",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le nom est évoqué pendant Le Philosef. La fiche d’autorité permet d’identifier le journaliste et son catalogue, sans déterminer le livre auquel il serait fait allusion.",
+      "en": "His name is mentioned during Le Philosef. The authority record identifies the journalist and his catalogue, without determining a particular book.",
+      "es": "Su nombre aparece en Le Philosef. La ficha de autoridad identifica al periodista y su catálogo, sin determinar un libro concreto."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 1792
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF — Pierre Jovanovic",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb12349630j",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "freud-jung",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "Sigmund Freud · Carl Gustav Jung",
+    "title": "Freud et Jung — psychanalyse",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Les interlocuteurs évoquent les interprétations freudiennes et jungiennes. Un titre précis n’est pas identifié dans ce passage.",
+      "en": "The speakers discuss Freudian and Jungian interpretations. No specific book title is established in the passage.",
+      "es": "Los interlocutores mencionan interpretaciones freudianas y junguianas. No se identifica un libro concreto en el pasaje."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 4936
+      }
+    ],
+    "links": [
+      {
+        "label": "Freud Museum — biographie de Sigmund Freud",
+        "url": "https://www.freud.org.uk/schools/resources/who-was-sigmund-freud/",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "victor-hugo",
+    "group": "culture",
+    "relation": "mentioned",
+    "author": "Victor Hugo",
+    "title": "Victor Hugo — l’exil",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "L’interlocuteur compare l’exil de Durif à celui de Victor Hugo. La BnF documente le contexte historique de l’exil de l’écrivain.",
+      "en": "The interviewer compares Durif’s exile to Victor Hugo’s. The BnF documents the writer’s historical exile.",
+      "es": "El interlocutor compara el exilio de Durif con el de Victor Hugo. La BnF documenta el contexto histórico del exilio del escritor."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 192
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF — Victor Hugo à Guernesey",
+        "url": "https://www.bnf.fr/fr/mediatheque/victor-hugo-guernesey-1855-1870-creations-et-combats",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "malachie",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Attribué à saint Malachie / Arnold Wion",
+    "title": "Prophétie des papes (Prophetia de summis pontificibus)",
+    "year": "1595",
+    "isbn": "",
+    "notes": {
+      "fr": "La liste dite des papes est attribuée à Malachie d’Armagh, mais sa première publication connue est celle d’Arnold Wion en 1595. Durif se reconnaît dans Petrus Romanus ; cette lecture ne démontre ni l’authenticité de la prophétie ni sa réalisation.",
+      "en": "The list of popes is attributed to Malachy of Armagh, but its first known publication is Arnold Wion’s in 1595. Durif identifies with Petrus Romanus; this does not establish the prophecy’s authenticity or fulfillment.",
+      "es": "La lista de los papas se atribuye a Malaquías de Armagh, pero su primera publicación conocida es la de Arnold Wion en 1595. Durif se identifica con Petrus Romanus; esto no demuestra la autenticidad ni el cumplimiento de la profecía."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 835
+      },
+      {
+        "video": "002",
+        "seconds": 230
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF — notice d’œuvre",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb13336779c",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Lignum Vitae (1595), p. 307–311 — extrait PDF",
+        "url": "/documents/wion-lignum-vitae-1595-pages-307-311.pdf",
+        "kind": "pdf",
+        "note": "Numérisation Universitätsbibliothek Paderborn, 2017, CC BY 4.0 ; extrait des p. 307–311."
+      },
+      {
+        "label": "Université de Paderborn — fac-similé et licence",
+        "url": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/2057610",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "context",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "lourdes-fatima",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Bernadette Soubirous · tradition catholique",
+    "title": "Lourdes, Fatima et les apparitions mariales",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Les apparitions mariales de Lourdes et Fatima font partie des comparaisons utilisées dans les discussions. Les documents institutionnels décrivent l’histoire et le discernement de l’Église ; ils ne corroborent pas les expériences personnelles de Durif.",
+      "en": "Marian apparitions at Lourdes and Fatima appear in the discussions. Institutional documents describe the Church’s history and assessment; they do not corroborate Durif’s personal experiences.",
+      "es": "Las apariciones marianas de Lourdes y Fátima aparecen en las conversaciones. Los documentos institucionales describen la historia y el discernimiento eclesial; no corroboran las experiencias personales de Durif."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 1149
+      },
+      {
+        "video": "001",
+        "seconds": 2158
+      }
+    ],
+    "links": [
+      {
+        "label": "Sanctuaire de Lourdes — reconnaissance des apparitions",
+        "url": "https://www.lourdes-france.com/reconnaissance-apparitions-lourdes/",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Vatican — Le message de Fatima, 26 juin 2000",
+        "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_fr.html",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "calvin",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Jean Calvin",
+    "title": "Jean Calvin — protestantisme",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le nom de Jean Calvin apparaît dans une question de l’entretien avec Alimuddin Usmani. Aucun ouvrage précis n’y est identifié.",
+      "en": "John Calvin’s name appears in a question during the Alimuddin Usmani interview. No specific work is identified.",
+      "es": "El nombre de Juan Calvino aparece en una pregunta de la entrevista con Alimuddin Usmani. No se identifica una obra concreta."
+    },
+    "mentions": [
+      {
+        "video": "007",
+        "seconds": 861
+      }
+    ],
+    "links": [
+      {
+        "label": "Musée protestant — Jean Calvin",
+        "url": "https://museeprotestant.org/notice/jean-calvin-1509-1564/",
+        "kind": "context",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "jahenny",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Marie-Julie Jahenny / Pierre Roberdel",
+    "title": "Les Prophéties de la Fraudais",
+    "year": "1974 (recueil)",
+    "isbn": "",
+    "notes": {
+      "fr": "Mystique bretonne (1850–1941), Marie-Julie Jahenny est nommée dans les entretiens. Le recueil publié par Pierre Roberdel constitue un repère bibliographique ; rien n’établit l’édition précise qu’aurait consultée Durif.",
+      "en": "The Breton mystic Marie-Julie Jahenny (1850–1941) is named in the interviews. Pierre Roberdel’s collection is a bibliographic reference; Durif’s exact edition is not established.",
+      "es": "La mística bretona Marie-Julie Jahenny (1850–1941) aparece mencionada en las entrevistas. La recopilación de Pierre Roberdel es una referencia bibliográfica; no se conoce la edición exacta consultada por Durif."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 294
+      },
+      {
+        "video": "004",
+        "seconds": 5305
+      }
+    ],
+    "links": [
+      {
+        "label": "Présentation et extraits — Résiac",
+        "url": "https://www.resiac.fr/Apparitions---Mystique---Propheties/707-propheties-de-la-fraudais.html",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Présentation par l’association",
+        "url": "https://www.marie-julie-jahenny.com/les-propheties-de-la-fraudais/",
+        "kind": "author",
+        "note": ""
+      },
+      {
+        "label": "Étude critique des prophéties",
+        "url": "https://sosdiscernement.org/les-propheties-de-marie-julie-jahenny/",
+        "kind": "context",
+        "note": ""
+      },
+      {
+        "label": "Notice Museum Bollandianum",
+        "url": "https://museumbollandianum.be/records/29782",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "BnF — édition de 1974",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb345575675",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "nostradamus",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Michel de Nostredame (Nostradamus)",
+    "title": "Les Prophéties",
+    "year": "1555",
+    "isbn": "",
+    "notes": {
+      "fr": "Michel de Nostredame (1503–1566) publie ses quatrains prophétiques à partir de 1555. Durif invoque les Centuries au sujet du Grand Monarque ; l’entretien contradictoire ne permet pas d’identifier un quatrain précis soutenant son interprétation.",
+      "en": "Michel de Nostredame (1503–1566) began publishing prophetic quatrains in 1555. Durif invokes the Centuries in connection with the Grand Monarch; the debate does not identify a specific quatrain supporting his interpretation.",
+      "es": "Michel de Nostredame (1503–1566) empezó a publicar sus cuartetas proféticas en 1555. Durif invoca las Centurias en relación con el Gran Monarca; el debate no identifica una cuarteta concreta que respalde su interpretación."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 288
+      },
+      {
+        "video": "004",
+        "seconds": 5305
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF — fac-similé de l’édition 1555",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb347589070",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Wikisource — édition de 1867",
+        "url": "https://fr.wikisource.org/wiki/Les_oracles_de_Michel_de_Nostredame",
+        "kind": "read",
+        "note": "Édition historique, index et chapitres du tome 2. Attribution Wikisource à conserver."
+      },
+      {
+        "label": "Les Prophéties — Bibliothèque Mazarine, éd. vers 1628–1630 (PDF intégral)",
+        "url": "https://bibnum.institutdefrance.fr/medias/38/6f/84/82/386f8482-6e7e-433d-9383-e3bf43cb1d86/attachedfiles/Bib_Mazarine_8_53880.pdf",
+        "kind": "pdf",
+        "note": "Domaine public, Bibliothèque Mazarine, exemplaire 8° 53880, intégral, Troyes vers 1628-1630."
+      },
+      {
+        "label": "Bibliothèque Mazarine — exemplaire 8° 53880",
+        "url": "https://bibnum.institutdefrance.fr/ark:/61562/mz27769",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "bible",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Textes bibliques",
+    "title": "Bible — Jean, Isaïe, Apocalypse",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "La Bible est discutée dans le débat avec Di Vizio. Jean, Isaïe et l’Apocalypse constituent des textes de contexte pour le vocabulaire christique et prophétique ; cela ne signifie pas que Durif a cité chaque chapitre proposé.",
+      "en": "The Bible is discussed in the debate with Di Vizio. John, Isaiah and Revelation provide context for Christ-related and prophetic language; this does not establish that Durif cited every suggested chapter.",
+      "es": "La Biblia se discute en el debate con Di Vizio. Juan, Isaías y Apocalipsis contextualizan el vocabulario crístico y profético; ello no demuestra que Durif citara cada capítulo propuesto."
+    },
+    "mentions": [
+      {
+        "video": "004",
+        "seconds": 5057
+      },
+      {
+        "video": "009",
+        "seconds": 5938
+      }
+    ],
+    "links": [
+      {
+        "label": "Bible Louis Segond 1910 — PDF complet A4",
+        "url": "https://ebible.org/pdf/fraLSG/fraLSG_a4.pdf",
+        "kind": "pdf",
+        "note": "Traduction historique, eBible.org, domaine public."
+      },
+      {
+        "label": "Bible Louis Segond — formats PDF par livre",
+        "url": "https://ebible.org/pdf/fraLSG/",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Bible liturgique — Évangile selon Jean",
+        "url": "https://www.aelf.org/bible/Jn/1",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Bible liturgique — Apocalypse 12",
+        "url": "https://www.aelf.org/bible/Ap/12",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Bible liturgique — Isaïe 11",
+        "url": "https://www.aelf.org/bible/Is/11",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "torah",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Tradition juive",
+    "title": "Torah et Machia’h",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "La Torah est explicitement évoquée par les interlocuteurs ; le passage permet de vérifier le contexte de la discussion sur le Messie. La bibliothèque Sefaria donne accès aux cinq livres dans différentes versions.",
+      "en": "The speakers explicitly discuss the Torah; the passage gives context for discussion of the Messiah. Sefaria provides access to the five books in different versions.",
+      "es": "Los interlocutores mencionan explícitamente la Torá; el pasaje contextualiza el debate sobre el Mesías. Sefaria ofrece acceso a los cinco libros en diversas versiones."
+    },
+    "mentions": [
+      {
+        "video": "002",
+        "seconds": 5781
+      },
+      {
+        "video": "004",
+        "seconds": 5057
+      }
+    ],
+    "links": [
+      {
+        "label": "Sefaria — Torah",
+        "url": "https://www.sefaria.org/texts/Tanakh/Torah",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "van-buren-grand-monarque",
+    "group": "propheties",
+    "relation": "mentioned",
+    "author": "Élisabeth Van Buren",
+    "title": "Le Grand Monarque ou l’Homme vert",
+    "year": "1987",
+    "isbn": "9782902296736",
+    "notes": {
+      "fr": "Durif explique à deux reprises qu’une connaissance lui a remis ce livre. La notice BnF identifie l’édition Bélisane de 1987, traduite par David Inayat et Gabrielle Diaz. Aucun PDF autorisé du livre complet n’a été établi.",
+      "en": "Durif twice recounts receiving this book from an acquaintance. The BnF records the 1987 Bélisane edition translated by David Inayat and Gabrielle Diaz. No authorized full-book PDF has been established.",
+      "es": "Durif cuenta en dos ocasiones que una conocida le entregó este libro. La BnF identifica la edición Bélisane de 1987, traducida por David Inayat y Gabrielle Diaz. No se ha localizado un PDF autorizado del libro completo."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 2598
+      },
+      {
+        "video": "008",
+        "seconds": 2658
+      }
+    ],
+    "links": [
+      {
+        "label": "BnF, notice exacte : édition Bélisane 1987, ISBN 2902296738",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb36148495r",
+        "kind": "notice",
+        "note": "Correspondance auteur, titre, ISBN, année ; métadonnées SRU récupérées."
+      },
+      {
+        "label": "Elizabeth Van Buren — notice d’auteure / Simon & Schuster",
+        "url": "https://www.simonandschuster.net/authors/Elizabeth-Van-Buren/273030353",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "merlin-propheties",
+    "group": "arthurien",
+    "relation": "context",
+    "author": "Geoffroy de Monmouth",
+    "title": "Prophetiae Merlini",
+    "year": "vers 1135",
+    "isbn": "",
+    "notes": {
+      "fr": "Les prophéties littéraires de Merlin forment un autre texte médiéval associé à Geoffroy de Monmouth. Leur étude aide à replacer le personnage dans sa tradition écrite.",
+      "en": "Merlin’s literary prophecies form another medieval text associated with Geoffrey of Monmouth. Studying them situates the figure within its textual tradition.",
+      "es": "Las profecías literarias de Merlín forman otro texto medieval asociado a Geoffrey de Monmouth. Su estudio permite situar al personaje en su tradición escrita."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "ARLIMA — Les prophéties de Merlin",
+        "url": "https://arlima.net/eh/geoffrey_of_monmouth/prophetia_merlini/fr_les_prophecies_de_merlin.html",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "merlin-monmouth",
+    "group": "arthurien",
+    "relation": "context",
+    "author": "Geoffroy de Monmouth",
+    "title": "Vita Merlini (La Vie de Merlin)",
+    "year": "vers 1150",
+    "isbn": "",
+    "notes": {
+      "fr": "Poème latin médiéval sur Merlin, avec forêt, folie et prophétie. Un témoin important de la tradition arthurienne, à distinguer des interprétations modernes de Durif.",
+      "en": "Medieval Latin poem concerning Merlin, the forest, madness and prophecy. An important witness to Arthurian tradition, separate from Durif’s modern interpretations.",
+      "es": "Poema latino medieval sobre Merlín, el bosque, la locura y la profecía. Un testimonio importante de la tradición artúrica, distinto de las interpretaciones modernas de Durif."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "UGA Éditions — traduction française intégrale",
+        "url": "https://books.openedition.org/ugaeditions/38124",
+        "kind": "read",
+        "note": "Texte intégral en ligne, droits de la traduction moderne à respecter."
+      },
+      {
+        "label": "Université de Bologne — corpus",
+        "url": "https://site.unibo.it/epm/en/corpus/texts/",
+        "kind": "context",
+        "note": ""
+      },
+      {
+        "label": "Vita Merlini — éd. Michel et Wright, 1837 (PDF intégral)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Galfridi_de_Monemuta_Vita_Merlini._Vie_de_Merlin_attribu%C3%A9e_%C3%A0_Geoffroy_de_Monmouth%2C_suivie_des_proph%C3%A9ties_de_ce_barde%2C_tir%C3%A9es_du_IVe_livre_de_l%27Histoire_des_Bretons_%28IA_GalfridiDeMonemutaVitaMerliniVie%29.pdf",
+        "kind": "pdf",
+        "note": "Domaine public, Wikimedia Commons ; texte original latin avec introduction française."
+      }
+    ]
+  },
+  {
+    "id": "baigent",
+    "group": "arthurien",
+    "relation": "context",
+    "author": "Michael Baigent; Richard Leigh; Henry Lincoln",
+    "title": "L’Énigme sacrée",
+    "year": "1982",
+    "isbn": "",
+    "notes": {
+      "fr": "Livre de spéculations sur Rennes-le-Château et le Graal. Il permet d’identifier une famille de récits modernes sans les traiter comme des résultats de la recherche historique. Lecture par Durif non établie.",
+      "en": "Speculative work on Rennes-le-Château and the Grail. It identifies a family of modern narratives without treating them as historical research findings. No reading by Durif is established.",
+      "es": "Libro de especulaciones sobre Rennes-le-Château y el Grial. Permite identificar una familia de relatos modernos sin tratarlos como resultados de investigación histórica. No consta que Durif lo leyera."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "BnF — L’Énigme sacrée",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb45151673g",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "merlin-boron",
+    "group": "arthurien",
+    "relation": "context",
+    "author": "Robert de Boron",
+    "title": "Merlin",
+    "year": "vers 1200",
+    "isbn": "",
+    "notes": {
+      "fr": "Le cycle du Graal attribué à Robert de Boron offre un contexte médiéval pour Merlin et le pouvoir royal. Aucune édition lue par Durif n’est identifiée.",
+      "en": "The Grail cycle attributed to Robert de Boron provides medieval context for Merlin and royal power. No edition read by Durif has been identified.",
+      "es": "El ciclo del Grial atribuido a Robert de Boron aporta contexto medieval para Merlín y el poder real. No se ha identificado ninguna edición leída por Durif."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "Robert de Boron — bibliographie scientifique",
+        "url": "https://arlima.net/qt/robert_de_boron.html",
+        "kind": "author",
+        "note": ""
+      },
+      {
+        "label": "Le roman de Merlin — notices d’éditions",
+        "url": "https://arlima.net/qt/robert_de_boron/le_roman_de_merlin.html",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "elvita-brevet",
+    "group": "cooperation",
+    "relation": "context",
+    "author": "Sylvain Pierre Durif — dossier de brevet",
+    "title": "Elvita — documents techniques",
+    "year": "2004–2006",
+    "isbn": "",
+    "notes": {
+      "fr": "Document technique public du traitement automatique de textes courts. Il permet d’examiner les caractéristiques de la demande indépendamment des ambitions exprimées lors des entretiens.",
+      "en": "Public technical document on automated short-text processing. It allows the application’s characteristics to be examined independently of ambitions stated in interviews.",
+      "es": "Documento técnico público sobre el procesamiento automático de textos breves. Permite examinar las características de la solicitud independientemente de las aspiraciones expresadas en las entrevistas."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "FR2864856B1 — brevet et téléchargement PDF",
+        "url": "https://patents.google.com/patent/FR2864856B1/fr",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "WO2005069166A1 — demande internationale",
+        "url": "https://patents.google.com/patent/WO2005069166A1/fr",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "saint-yves",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "Alexandre Saint-Yves d’Alveydre",
+    "title": "Mission de l’Inde en Europe, mission de l’Europe en Asie",
+    "year": "1910",
+    "isbn": "",
+    "notes": {
+      "fr": "L’ouvrage de Saint-Yves d’Alveydre contribue à la réception occidentale de la notion d’Agarttha. La consultation du scan de 1910 éclaire ce courant sans établir une lecture de Durif.",
+      "en": "Saint-Yves d’Alveydre’s work contributed to Western reception of Agarttha. The 1910 scan illuminates the current without establishing that Durif read it.",
+      "es": "La obra de Saint-Yves d’Alveydre contribuyó a la recepción occidental de Agarttha. El escaneo de 1910 permite conocer esta corriente sin demostrar una lectura de Durif."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "Mission de l’Inde en Europe — éd. 1910 (PDF intégral)",
+        "url": "https://iapsop.com/ssoc/1910__dalveydre___mission_de_linde_en_europe.pdf",
+        "kind": "pdf",
+        "note": "Édition historique 1910 ; conserver attribution et scan d'origine."
+      }
+    ]
+  },
+  {
+    "id": "bailey",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "Alice A. Bailey",
+    "title": "Le Retour du Christ",
+    "year": "1948",
+    "isbn": "",
+    "notes": {
+      "fr": "Texte ésotérique moderne sur le retour du Christ. Le texte de l’éditeur est consultable en ligne ; la proximité thématique n’établit pas un emprunt de Durif à Bailey.",
+      "en": "Modern esoteric text on the return of Christ. The publisher makes the text available online; thematic proximity does not establish that Durif borrowed from Bailey.",
+      "es": "Texto esotérico moderno sobre el retorno de Cristo. La editorial permite leerlo en línea; la proximidad temática no demuestra que Durif tomara ideas de Bailey."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "Lucis Trust — texte intégral français autorisé",
+        "url": "https://www.lucistrust.org/fr/online_books/the_reappearance_the_christ",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Lucis Trust — original anglais",
+        "url": "https://www.lucistrust.org/online_books/the_reappearance_the_christ",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "saurat",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "Denis Saurat",
+    "title": "L’Atlantide et le règne des géants",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Ouvrage spéculatif sur l’Atlantide et les géants. Bibliographie de comparaison uniquement.",
+      "en": "Speculative work concerning Atlantis and giants. Comparative bibliography only.",
+      "es": "Obra especulativa sobre la Atlántida y los gigantes. Bibliografía comparativa únicamente."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "BnF — L’Atlantide et le règne des géants",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb34876738t",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "daniken",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "Erich von Däniken",
+    "title": "Présence des extraterrestres",
+    "year": "1968",
+    "isbn": "",
+    "notes": {
+      "fr": "Un jalon de la littérature des anciens astronautes. Cette référence est comparative ; elle n’établit ni une citation de Durif ni la réalité des hypothèses pseudo-archéologiques de l’ouvrage.",
+      "en": "A notable work in ancient-astronaut literature. This is a comparative reference, not proof of a Durif citation or of the book’s pseudo-archaeological hypotheses.",
+      "es": "Un hito de la literatura de los antiguos astronautas. Es una referencia comparativa, no prueba de una cita de Durif ni de las hipótesis pseudoarqueológicas de la obra."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "BnF — Présence des extraterrestres",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb35434334g",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "ossendowski",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "Ferdinand Ossendowski",
+    "title": "Bêtes, hommes et dieux",
+    "year": "1922",
+    "isbn": "",
+    "notes": {
+      "fr": "Récit de voyage de 1922, souvent associé à la circulation occidentale du récit de l’Agartha. La version anglaise historique est disponible auprès de Project Gutenberg.",
+      "en": "A 1922 travel narrative often associated with the Western reception of Agartha. The historical English version is available from Project Gutenberg.",
+      "es": "Relato de viaje de 1922 que suele asociarse a la difusión occidental del relato de Agartha. La versión histórica inglesa está disponible en Project Gutenberg."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "Project Gutenberg — Beasts, Men and Gods",
+        "url": "https://www.gutenberg.org/ebooks/2067",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Texte intégral anglais",
+        "url": "https://www.gutenberg.org/cache/epub/2067/pg2067.txt",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "guenon-roi",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "René Guénon",
+    "title": "Le Roi du monde",
+    "year": "1927",
+    "isbn": "",
+    "notes": {
+      "fr": "Guénon propose une lecture métaphysique du centre spirituel et du Roi du monde. Ce livre est une comparaison utile pour Agartha, non une lecture attribuée avec certitude à Durif.",
+      "en": "Guénon offers a metaphysical reading of the spiritual center and the King of the World. It is a useful comparison for Agartha, not a book securely attributed to Durif’s reading.",
+      "es": "Guénon propone una lectura metafísica del centro espiritual y el Rey del Mundo. Es una comparación útil para Agartha, no una lectura atribuida con certeza a Durif."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "UQAC — téléchargement personnel et sommaire",
+        "url": "https://classiques.uqam.ca/classiques/guenon_rene/roi_du_monde/roi_du_monde.html",
+        "kind": "read",
+        "note": ""
+      },
+      {
+        "label": "Les Classiques des sciences sociales (UQAC) — PDF de l’édition 1958",
+        "url": "https://classiques.uqam.ca/classiques/guenon_rene/roi_du_monde/roi_du_monde.pdf",
+        "kind": "pdf",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "charroux-histoire",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "Robert Charroux",
+    "title": "Histoire inconnue des hommes depuis cent mille ans",
+    "year": "1963",
+    "isbn": "",
+    "notes": {
+      "fr": "Autre ouvrage de Robert Charroux, à situer dans la littérature spéculative sur les civilisations anciennes. Il n’est pas présenté comme source historique établie ni comme lecture avérée de Durif.",
+      "en": "Another Robert Charroux work, situated within speculative literature on ancient civilizations. It is not presented as established history or a confirmed reading by Durif.",
+      "es": "Otra obra de Robert Charroux, situada en la literatura especulativa sobre civilizaciones antiguas. No se presenta como historia comprobada ni como lectura confirmada de Durif."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "BnF — édition de 1963",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb32948210t",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "BnF — édition de 1979",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb346357221",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "charroux-andes",
+    "group": "cosmologies",
+    "relation": "context",
+    "author": "Robert Charroux",
+    "title": "L’Énigme des Andes",
+    "year": "1974",
+    "isbn": "",
+    "notes": {
+      "fr": "Ouvrage de la littérature moderne des anciens astronautes ; certaines thématiques rapprochent le récit d’Orejona de ce courant. Une correspondance de thèmes n’établit pas une citation directe.",
+      "en": "A work of modern ancient-astronaut literature; parts of the Orejona narrative resemble this current. Thematic correspondence does not establish a direct citation.",
+      "es": "Obra de la literatura moderna de los antiguos astronautas; algunos temas acercan el relato de Orejona a esta corriente. La semejanza temática no demuestra una cita directa."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "BnF — édition Robert Laffont, 1974",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb345612700",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "franquerie",
+    "group": "propheties",
+    "relation": "context",
+    "author": "André de La Franquerie",
+    "title": "Le saint pape et le grand monarque : d’après les prophéties",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Recueil lié à la tradition catholique du Grand Monarque et du saint pape. Repère de comparaison, sans citation explicite établie dans les passages du corpus.",
+      "en": "A compilation associated with Catholic traditions of the Grand Monarch and holy pope. A comparative reference, not an established explicit citation in the corpus passages.",
+      "es": "Recopilación asociada a la tradición católica del Gran Monarca y el santo papa. Referencia comparativa, sin cita explícita establecida en los pasajes del corpus."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "BnF — notice bibliographique",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb457850189",
+        "kind": "notice",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "roi-des-lys-1871",
+    "group": "propheties",
+    "relation": "context",
+    "author": "Auteur à vérifier",
+    "title": "Le Roi des lys, étude prophétique sur le grand monarque",
+    "year": "1871",
+    "isbn": "",
+    "notes": {
+      "fr": "Ouvrage ancien sur la figure du Grand Monarque. Il est proposé à titre de contexte historique, et l’attribution de l’auteur demande encore une vérification.",
+      "en": "A historical work concerning the Grand Monarch. It is offered for historical context; author attribution still requires verification.",
+      "es": "Obra antigua sobre la figura del Gran Monarca. Se propone como contexto histórico; la atribución del autor requiere aún verificación."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "Le Roi des lys — Gallica, éd. 1871 (PDF)",
+        "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54395573.pdf",
+        "kind": "pdf",
+        "note": "Ouvrage historique distinct de celui de Franquerie ; BnF/Gallica, reproduction historique, conditions de réutilisation Gallica."
+      }
+    ]
+  },
+  {
+    "id": "teilhard",
+    "group": "propheties",
+    "relation": "context",
+    "author": "Pierre Teilhard de Chardin",
+    "title": "Hymne de l’Univers",
+    "year": "1961",
+    "isbn": "",
+    "notes": {
+      "fr": "Le vocabulaire du Christ universel offre un rapprochement philosophique. Il ne faut pas assimiler la théologie de Teilhard au récit de Durif ni supposer une lecture directe.",
+      "en": "The language of the universal Christ offers a philosophical comparison. Teilhard’s theology should not be equated with Durif’s account or treated as proof of direct reading.",
+      "es": "El vocabulario del Cristo universal permite una comparación filosófica. No debe equipararse la teología de Teilhard al relato de Durif ni suponerse una lectura directa."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "Teilhard Project — Christ universel",
+        "url": "https://www.teilhardproject.com/christ/",
+        "kind": "context",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "van-buren-refuge",
+    "group": "propheties",
+    "relation": "context",
+    "author": "Élisabeth Van Buren",
+    "title": "Rennes-le-Château, refuge de l’Apocalypse",
+    "year": "1986?",
+    "isbn": "",
+    "notes": {
+      "fr": "Autre œuvre de Van Buren autour de Rennes-le-Château. La proximité des sujets ne suffit pas à établir que Durif a consulté ce livre. La réédition anglaise est distincte de l’édition française historique.",
+      "en": "Another Van Buren work concerning Rennes-le-Château. The thematic overlap does not establish that Durif consulted it. The English reissue differs from the historical French edition.",
+      "es": "Otra obra de Van Buren sobre Rennes-le-Château. La proximidad temática no demuestra que Durif la consultara. La reedición inglesa es distinta de la edición francesa histórica."
+    },
+    "mentions": [],
+    "links": [
+      {
+        "label": "Refuge of the Apocalypse — présentation de la réédition",
+        "url": "https://www.simonandschuster.ca/books/Refuge-of-the-Apocalypse/Elizabeth-Van-Buren/9798888505953",
+        "kind": "notice",
+        "note": ""
+      },
+      {
+        "label": "Biographie et bibliographie de l’auteure",
+        "url": "https://www.simonandschuster.net/authors/Elizabeth-Van-Buren/273030353",
+        "kind": "author",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "voir-dieu",
+    "group": "cosmologies",
+    "relation": "unresolved",
+    "author": "Auteur à confirmer",
+    "title": "Voir Dieu",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Un ouvrage intitulé Voir Dieu est mentionné, ainsi qu’un prénom ou nom imparfaitement transcrit. L’auteur et l’édition n’ont pas été identifiés de manière fiable.",
+      "en": "A work called Voir Dieu is mentioned along with an imperfectly transcribed name. The author and edition have not been reliably identified.",
+      "es": "Se menciona una obra titulada Voir Dieu junto a un nombre transcrito de forma imperfecta. No se han identificado de manera fiable el autor ni la edición."
+    },
+    "mentions": [
+      {
+        "video": "008",
+        "seconds": 2705
+      }
+    ],
+    "links": []
+  },
+  {
+    "id": "sri-aurobindo",
+    "group": "cosmologies",
+    "relation": "unresolved",
+    "author": "Sri Aurobindo (identification à confirmer)",
+    "title": "Écrits de Sri Aurobindo — piste",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "La reconnaissance automatique contient un nom ressemblant à Sri Aurobindo et un titre mal transcrit. La bibliothèque officielle est une piste de vérification, pas une attribution certaine.",
+      "en": "The automatic transcript contains a name resembling Sri Aurobindo and an unclear title. The official library is a verification lead, not a definite attribution.",
+      "es": "La transcripción automática contiene un nombre parecido a Sri Aurobindo y un título poco claro. La biblioteca oficial es una pista de verificación, no una atribución segura."
+    },
+    "mentions": [
+      {
+        "video": "001",
+        "seconds": 1048
+      }
+    ],
+    "links": [
+      {
+        "label": "Sri Aurobindo Ashram — œuvres complètes et PDF",
+        "url": "https://www.sriaurobindoashram.org/sriaurobindo/writings.php",
+        "kind": "read",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "entretien-posthume",
+    "group": "culture",
+    "relation": "unresolved",
+    "author": "Auteur et titre à confirmer",
+    "title": "Entretien posthume",
+    "year": "",
+    "isbn": "",
+    "notes": {
+      "fr": "Le titre est prononcé durant l’entretien avec Alimuddin Usmani. Il semble renvoyer à un livre d’entretiens ; l’auteur, l’édition et l’attribution restent à confirmer.",
+      "en": "The title is spoken during the Alimuddin Usmani interview. It appears to refer to a book of interviews; author, edition and attribution remain unconfirmed.",
+      "es": "El título se pronuncia en la entrevista con Alimuddin Usmani. Parece referirse a un libro de entrevistas; autor, edición y atribución siguen sin confirmar."
+    },
+    "mentions": [
+      {
+        "video": "007",
+        "seconds": 334
+      }
+    ],
+    "links": []
+  }
+]

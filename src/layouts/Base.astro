@@ -2,12 +2,14 @@
 import '@fontsource-variable/inter';
 import '@fontsource-variable/playfair-display';
 import '../styles/global.css';
-import {locales,localeNames,url,isIndexable,type Locale,type PageType} from '../lib/site';
+import {locales,localeNames,url,date,isIndexable,type Locale,type PageType} from '../lib/site';
 import {copy} from '../lib/copy';
-interface Props {lang:Locale; type:PageType; id?:string; title:string; description:string;excludeSearch?:boolean}
-const {lang,type,id,title,description,excludeSearch=false}=Astro.props;
+import {schema,ogLocales} from '../lib/seo';
+import {updatedAt,updateLabel} from '../lib/release';
+interface Props {lang:Locale; type:PageType; id?:string; title:string; description:string;heading?:string;excludeSearch?:boolean}
+const {lang,type,id,title,description,heading=title,excludeSearch=false}=Astro.props;
 const c=copy[lang];
-const canonical=Astro.site?new URL(url(lang,type,id),Astro.site):null;
+const canonical=Astro.site&&!excludeSearch?new URL(url(lang,type,id),Astro.site):null;
 const links=['library','topics','elvita','references','timeline','about','search'] as const;
 const is404=excludeSearch;
 const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
@@ -19,22 +21,36 @@ const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>{title}</title>
   <meta name="description" content={description}/>
-  <meta name="robots" content={indexable?'index,follow':'noindex,follow'}/>
+  <meta name="robots" content={indexable?'index,follow,max-image-preview:large':'noindex,follow'}/>
   <meta name="theme-color" content="#173e36"/>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
   {canonical&&<link rel="canonical" href={canonical.href}/>}
-  {Astro.site&&locales.map(l=><link rel="alternate" hreflang={l} href={new URL(url(l,type,id),Astro.site).href}/>)}
-  {Astro.site&&<link rel="alternate" hreflang="x-default" href={new URL(url('fr',type,id),Astro.site).href}/>}
+  {canonical&&Astro.site&&locales.map(l=><link rel="alternate" hreflang={l} href={new URL(url(l,type,id),Astro.site).href}/>)}
+  {canonical&&Astro.site&&<link rel="alternate" hreflang="x-default" href={new URL(url('fr',type,id),Astro.site).href}/>}
   <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content={"Sylvain Durif — "+c.brand}/>
+  <meta property="og:locale" content={ogLocales[lang]}/>
+  {locales.filter(l=>l!==lang).map(l=><meta property="og:locale:alternate" content={ogLocales[l]}/>)}
   <meta property="og:title" content={title}/>
   <meta property="og:description" content={description}/>
   {canonical&&<meta property="og:url" content={canonical.href}/>}
-  {Astro.site&&<meta property="og:image" content={new URL('/assets/bugarach-1000.webp',Astro.site).href}/>}
+  {Astro.site&&<meta property="og:image" content={new URL('/assets/bugarach.jpg',Astro.site).href}/>}
+  {Astro.site&&<>
+    <meta property="og:image:width" content="1000"/>
+    <meta property="og:image:height" content="663"/>
+    <meta property="og:image:alt" content={c.photoAlt}/>
+    <meta name="twitter:image" content={new URL('/assets/bugarach.jpg',Astro.site).href}/>
+    <meta name="twitter:image:alt" content={c.photoAlt}/>
+  </>}
   <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content={title}/>
+  <meta name="twitter:description" content={description}/>
+  {['home','library','interview'].includes(type)&&<link rel="preconnect" href="https://i.ytimg.com" crossorigin="anonymous"/>}
+  {canonical&&Astro.site&&type!=='search'&&<script type="application/ld+json" is:inline set:html={schema(Astro.site,lang,type,id,heading,title,description)}></script>}
 </head>
 <body>
 <a class="skip" href="#main">{c.skip}</a>
-<div class="notice"><div class="shell notice-inner"><span><span class="notice-dot"></span>{c.notice}</span><nav aria-label={c.choose} class="languages">{locales.map(l=><a href={url(l,type,id)} lang={l} hreflang={l} aria-label={localeNames[l]} aria-current={lang===l?'page':undefined}>{l.toUpperCase()}</a>)}</nav></div></div>
+<div class="notice"><div class="shell notice-inner"><span><span class="notice-dot"></span>{c.notice}</span><div class="notice-update"><span>{updateLabel[lang]} :</span> <time datetime={updatedAt}>{date(updatedAt,lang)}</time></div><nav aria-label={c.choose} class="languages">{locales.map(l=><a href={url(l,type,id)} lang={l} hreflang={l} aria-label={localeNames[l]} aria-current={lang===l?'page':undefined}>{l.toUpperCase()}</a>)}</nav></div></div>
 <header class="header">
   <div class="shell header-inner">
     <a class="masthead" href={url(lang)}><span class="monogram" aria-hidden="true">SD</span><span><strong>Sylvain Durif</strong><small>{c.brand}</small></span></a>
@@ -42,7 +58,7 @@ const indexable=isIndexable&&!!canonical&&type!=='search'&&!is404;
     <details class="mobile-nav"><summary>{c.menu}<span aria-hidden="true">＋</span></summary><nav aria-label={c.sectionIndex}>{links.map(l=><a href={url(lang,l)}>{c.nav[l]}</a>)}</nav></details>
   </div>
 </header>
-<main id="main" data-pagefind-body={type!=='search'&&!is404?true:undefined} data-pagefind-meta={"title:"+title}><slot/></main>
+<main id="main" data-pagefind-body={type!=='search'&&!is404?true:undefined} data-pagefind-meta={"title:"+heading} data-pagefind-filter={"type:"+type}><slot/></main>
 <footer class="footer">
   <div class="shell footer-grid">
     <div><a class="footer-brand" href={url(lang)}>Sylvain Durif <span>· {c.brand}</span></a><p>{c.notice}</p><p>{c.disclaimer}</p></div>

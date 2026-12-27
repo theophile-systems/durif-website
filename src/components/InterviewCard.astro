@@ -14,6 +14,7 @@ const c=copy[lang], v=video.locales[lang];
     <p class="card-meta">{video.channel} <span>·</span> <time datetime={video.date}>{date(video.date,lang)}</time></p>
     <h3><a href={url(lang,'interview',video.id)}>{v.title}</a></h3>
     <p>{v.summary}</p>
+    {video.clips.length>0&&<p class="passage-count">{video.clips.length} {c.indexed}</p>}
     <div class="chips">{video.tags.map(t=><span>{tags[t]?.[lang]??t}</span>)}</div>
     <div class="card-links"><a href={url(lang,'interview',video.id)}>{c.details} <span aria-hidden="true">→</span></a><a href={video.url} rel="noopener noreferrer" target="_blank">{c.watch} ↗</a></div>
   </div>

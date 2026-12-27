@@ -59,6 +59,121 @@
     },
     "clips": [
       {
+        "start": "00:04:36",
+        "end": "00:05:12",
+        "seconds": 276,
+        "dossier": "propheties",
+        "recordId": "durif-interview-004-t276",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Les figures qu’il associe à son identité",
+            "description": "Il associe Jean-Baptiste, Merlin, le Grand Monarque et le dernier pape à sa propre identité. Ces correspondances relèvent de son interprétation."
+          },
+          "en": {
+            "title": "Figures associated with his identity",
+            "description": "He associates John the Baptist, Merlin, the Grand Monarch and the last pope with his own identity. These associations are his interpretation."
+          },
+          "es": {
+            "title": "Figuras que asocia con su identidad",
+            "description": "Asocia a Juan el Bautista, Merlín, el Gran Monarca y el último papa con su propia identidad. Son correspondencias de su interpretación."
+          }
+        }
+      },
+      {
+        "start": "00:08:46",
+        "end": "00:09:38",
+        "seconds": 526,
+        "dossier": "institutions",
+        "recordId": "durif-interview-004-t526",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Le mécanisme de transition proposé",
+            "description": "Durif expose une transition institutionnelle qu’il envisage dans l’hypothèse d’une élection. L’échange ne constitue pas une confirmation de candidature officielle."
+          },
+          "en": {
+            "title": "The proposed transition mechanism",
+            "description": "Durif outlines an institutional transition in the event of an election. The exchange does not confirm an official candidacy."
+          },
+          "es": {
+            "title": "El mecanismo de transición propuesto",
+            "description": "Durif describe una transición institucional que contempla en caso de una elección. El intercambio no confirma una candidatura oficial."
+          }
+        }
+      },
+      {
+        "start": "00:12:06",
+        "end": "00:12:30",
+        "seconds": 726,
+        "dossier": "propheties",
+        "recordId": "durif-interview-004-t726",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Retour sur son annonce en 2012",
+            "description": "Il raconte s’être lui-même annoncé à Bugarach fin 2012. Ce passage permet de comparer ses différentes façons de présenter son rôle."
+          },
+          "en": {
+            "title": "Looking back on his 2012 announcement",
+            "description": "He says he announced himself at Bugarach in late 2012. This passage helps compare the different ways he describes his role."
+          },
+          "es": {
+            "title": "Su anuncio de 2012",
+            "description": "Afirma haberse anunciado a sí mismo en Bugarach a finales de 2012. El pasaje permite comparar sus distintas formas de presentar su papel."
+          }
+        }
+      },
+      {
+        "start": "01:24:17",
+        "end": "01:24:50",
+        "seconds": 5057,
+        "dossier": "propheties",
+        "recordId": "durif-interview-004-t5057",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "La lecture de la Bible et de la Torah",
+            "description": "Le débat porte sur sa familiarité avec ces textes et sur la précision des références qu’il mobilise."
+          },
+          "en": {
+            "title": "Reading the Bible and Torah",
+            "description": "The debate addresses his familiarity with these texts and the precision of the references he invokes."
+          },
+          "es": {
+            "title": "Lectura de la Biblia y la Torá",
+            "description": "El debate aborda su familiaridad con estos textos y la precisión de las referencias que utiliza."
+          }
+        }
+      },
+      {
+        "start": "01:26:42",
+        "end": "01:27:24",
+        "seconds": 5202,
+        "dossier": "propheties",
+        "recordId": "durif-interview-004-t5202",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "La figure du Machia’h",
+            "description": "Durif s’identifie à la figure messianique de la tradition juive. Son interlocuteur conteste son argumentation."
+          },
+          "en": {
+            "title": "The figure of the Mashiach",
+            "description": "Durif identifies himself with the messianic figure of Jewish tradition. His interlocutor challenges his reasoning."
+          },
+          "es": {
+            "title": "La figura del Mashíaj",
+            "description": "Durif se identifica con la figura mesiánica de la tradición judía. Su interlocutor cuestiona su argumentación."
+          }
+        }
+      },
+      {
         "start": "01:28:25",
         "end": "01:29:41",
         "seconds": 5305,
@@ -181,6 +296,29 @@
             "description": "Aborda esta referencia en un relato religioso y ufológico."
           }
         }
+      },
+      {
+        "start": "00:39:29",
+        "end": "00:39:56",
+        "seconds": 2369,
+        "dossier": "institutions",
+        "recordId": "durif-interview-007-t2369",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Repentance et réparation",
+            "description": "Il exprime une préférence pour la possibilité de repentance et de réparation plutôt que pour la peine de mort."
+          },
+          "en": {
+            "title": "Repentance and reparation",
+            "description": "He expresses a preference for the possibility of repentance and reparation rather than the death penalty."
+          },
+          "es": {
+            "title": "Arrepentimiento y reparación",
+            "description": "Expresa una preferencia por la posibilidad de arrepentimiento y reparación frente a la pena de muerte."
+          }
+        }
       }
     ]
   },
@@ -256,6 +394,29 @@
           "es": {
             "title": "Acceso a la información",
             "description": "Vincula Elvita con su concepción de la democracia."
+          }
+        }
+      },
+      {
+        "start": "01:31:42",
+        "end": "01:32:20",
+        "seconds": 5502,
+        "dossier": "institutions",
+        "recordId": "durif-interview-003-t5502",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Souveraineté et démocratie directe",
+            "description": "Il présente le monarque comme guide d’un système où le peuple serait souverain. C’est sa conception déclarée, non un mécanisme institutionnel en vigueur."
+          },
+          "en": {
+            "title": "Sovereignty and direct democracy",
+            "description": "He describes a monarch as guide in a system where the people would be sovereign. This is his stated conception, not an existing institutional mechanism."
+          },
+          "es": {
+            "title": "Soberanía y democracia directa",
+            "description": "Presenta al monarca como guía de un sistema en el que el pueblo sería soberano. Es su concepción declarada, no un mecanismo institucional vigente."
           }
         }
       }
@@ -358,6 +519,29 @@
           "es": {
             "title": "Un motor de intermediación",
             "description": "Presenta Elvita y habla de reducir los desplazamientos innecesarios."
+          }
+        }
+      },
+      {
+        "start": "01:25:43",
+        "end": "01:27:28",
+        "seconds": 5143,
+        "dossier": "cosmologies",
+        "recordId": "durif-interview-002-t5143",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Vril, prana et Tesla",
+            "description": "Il rapproche des idées ésotériques d’énergie vitale de références à la science et à la technique, sans démonstration scientifique dans ce passage."
+          },
+          "en": {
+            "title": "Vril, prana and Tesla",
+            "description": "He connects esoteric notions of vital energy with scientific and technical references, without scientific demonstration in this passage."
+          },
+          "es": {
+            "title": "Vril, prana y Tesla",
+            "description": "Relaciona nociones esotéricas de energía vital con referencias científicas y técnicas, sin demostración científica en este pasaje."
           }
         }
       }
@@ -491,6 +675,29 @@
           "es": {
             "title": "Merlín y el Hombre Verde",
             "description": "Asocia figuras artúricas y su nombre de pila con los títulos que reivindica."
+          }
+        }
+      },
+      {
+        "start": "00:06:00",
+        "end": "00:06:23",
+        "seconds": 360,
+        "dossier": "propheties",
+        "recordId": "durif-interview-001-t360",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "2012 et Bugarach",
+            "description": "Il revient sur 2012 et interprète cette date comme un changement de cycle plutôt qu’une fin physique du monde."
+          },
+          "en": {
+            "title": "2012 and Bugarach",
+            "description": "He revisits 2012 and interprets the date as a change of cycle rather than a physical end of the world."
+          },
+          "es": {
+            "title": "2012 y Bugarach",
+            "description": "Vuelve sobre 2012 e interpreta esa fecha como un cambio de ciclo, no como el fin físico del mundo."
           }
         }
       },
@@ -656,6 +863,29 @@
         }
       },
       {
+        "start": "01:37:53",
+        "end": "01:38:40",
+        "seconds": 5873,
+        "dossier": "institutions",
+        "recordId": "durif-interview-001-t5873",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Transition institutionnelle envisagée",
+            "description": "Il décrit une transition vers une monarchie de droit divin et présente la paix comme objectif. Il s’agit de ses intentions déclarées."
+          },
+          "en": {
+            "title": "Proposed institutional transition",
+            "description": "He describes a transition toward a divine-right monarchy and presents peace as its goal. These are his stated intentions."
+          },
+          "es": {
+            "title": "Transición institucional propuesta",
+            "description": "Describe una transición hacia una monarquía de derecho divino y presenta la paz como objetivo. Son sus intenciones declaradas."
+          }
+        }
+      },
+      {
         "start": "01:40:26",
         "end": "01:40:31",
         "seconds": 6026,
@@ -675,6 +905,29 @@
           "es": {
             "title": "Simplificación administrativa",
             "description": "Un pasaje sobre los trámites de la vida cotidiana."
+          }
+        }
+      },
+      {
+        "start": "01:42:16",
+        "end": "01:43:17",
+        "seconds": 6136,
+        "dossier": "institutions",
+        "recordId": "durif-interview-001-t6136",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Les parrainages électoraux",
+            "description": "Il évoque les parrainages nécessaires et des soutiens qu’il présente comme promis. L’entretien n’établit pas que des parrainages aient été validés."
+          },
+          "en": {
+            "title": "Electoral endorsements",
+            "description": "He discusses required endorsements and support he says has been promised. The interview does not establish that endorsements were validated."
+          },
+          "es": {
+            "title": "Avales electorales",
+            "description": "Habla de los avales requeridos y apoyos que afirma que le han prometido. La entrevista no demuestra que se hayan validado."
           }
         }
       }
@@ -710,6 +963,29 @@
     },
     "clips": [
       {
+        "start": "00:37:34",
+        "end": "00:39:37",
+        "seconds": 2254,
+        "dossier": "cosmologies",
+        "recordId": "durif-interview-008-t2254",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Récits d’enfance",
+            "description": "Il relie des souvenirs de son enfance aux expériences et récits spirituels qu’il rapporte. Ils ne sont pas vérifiés indépendamment."
+          },
+          "en": {
+            "title": "Childhood accounts",
+            "description": "He connects childhood memories with the experiences and spiritual accounts he reports. They have not been independently verified."
+          },
+          "es": {
+            "title": "Relatos de infancia",
+            "description": "Relaciona recuerdos de su infancia con las experiencias y relatos espirituales que cuenta. No están verificados de manera independiente."
+          }
+        }
+      },
+      {
         "start": "00:44:18",
         "end": "00:44:36",
         "seconds": 2658,
@@ -729,6 +1005,29 @@
           "es": {
             "title": "El Gran Monarca",
             "description": "Nueva mención del libro de Élisabeth Van Buren."
+          }
+        }
+      },
+      {
+        "start": "00:45:53",
+        "end": "00:46:26",
+        "seconds": 2753,
+        "dossier": "cosmologies",
+        "recordId": "durif-interview-008-t2753",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Ummo et références littéraires",
+            "description": "Il évoque des ouvrages associés à Ummo et propose sa propre attribution d’un auteur. Cette attribution bibliographique reste à vérifier."
+          },
+          "en": {
+            "title": "Ummo and literary references",
+            "description": "He discusses works associated with Ummo and proposes his own attribution of an author. The bibliographical attribution remains to be verified."
+          },
+          "es": {
+            "title": "Ummo y referencias literarias",
+            "description": "Menciona obras vinculadas a Ummo y propone su propia atribución de un autor. Esa atribución bibliográfica queda por verificar."
           }
         }
       },
@@ -807,6 +1106,52 @@
           "es": {
             "title": "El objetivo de Elvita",
             "description": "Explica su ambición de relacionar las necesidades y las respuestas mediante la información."
+          }
+        }
+      },
+      {
+        "start": "01:38:58",
+        "end": "01:39:25",
+        "seconds": 5938,
+        "dossier": "propheties",
+        "recordId": "durif-interview-009-t5938",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "La fin du monde comme révélation",
+            "description": "Il emploie le langage de la fin du monde et de la révélation dans son récit. À rapprocher de son interprétation de 2012."
+          },
+          "en": {
+            "title": "The end of the world as revelation",
+            "description": "He uses language of the end of the world and revelation in his account, which can be compared with his interpretation of 2012."
+          },
+          "es": {
+            "title": "El fin del mundo como revelación",
+            "description": "Emplea el lenguaje del fin del mundo y de la revelación; puede compararse con su interpretación de 2012."
+          }
+        }
+      },
+      {
+        "start": "01:48:50",
+        "end": "01:49:25",
+        "seconds": 6530,
+        "dossier": "propheties",
+        "recordId": "durif-interview-009-t6530",
+        "assertionType": "attributed-paraphrase",
+        "verificationStatus": "corrected-automatic-transcript-not-rechecked-against-audio",
+        "locales": {
+          "fr": {
+            "title": "Jean-Baptiste et Jésus",
+            "description": "Il rattache son identité à l’énergie de Jean-Baptiste et expose la relation qu’il établit avec Jésus. Il s’agit de son interprétation spirituelle."
+          },
+          "en": {
+            "title": "John the Baptist and Jesus",
+            "description": "He connects his identity to the energy of John the Baptist and explains the relationship he draws with Jesus. This is his spiritual interpretation."
+          },
+          "es": {
+            "title": "Juan el Bautista y Jesús",
+            "description": "Vincula su identidad con la energía de Juan el Bautista y expone la relación que establece con Jesús. Es su interpretación espiritual."
           }
         }
       }

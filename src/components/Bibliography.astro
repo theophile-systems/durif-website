@@ -1,0 +1,43 @@
+---
+import {bibliography,libraryCopy,relationOrder,categories,linkLabel} from '../lib/bibliography';
+import {interviews,type Locale} from '../lib/site';
+interface Props {lang:Locale}
+const {lang}=Astro.props,l=libraryCopy[lang],numPdf=bibliography.flatMap(e=>e.links).filter(a=>a.kind==='pdf').length;
+const time=(s:number)=>[Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(n=>String(n).padStart(2,'0')).join(':');
+---
+<div class="biblio-toolbar">
+  <p class="biblio-lead"><strong>{bibliography.length}</strong> {l.count} · <strong>{numPdf}</strong> PDF</p>
+  <p>{l.rights}</p>
+  <div class="biblio-filters" data-pagefind-ignore>
+    <div><label for="biblio-q">{l.search}</label><input type="search" id="biblio-q" placeholder={lang==='fr'?'Nostradamus, Merlin, Twitchell…':lang==='en'?'Nostradamus, Merlin, Twitchell…':'Nostradamus, Merlín, Twitchell…'} autocomplete="off"/></div>
+    <div><label for="biblio-relation">{l.filter}</label><select id="biblio-relation"><option value="">{l.all}</option>{relationOrder.map(r=><option value={r}>{l[r]}</option>)}</select></div>
+    <div><label for="biblio-theme">{l.theme}</label><select id="biblio-theme"><option value="">{l.all}</option>{categories.map(g=><option value={g}>{l[g]}</option>)}</select></div>
+  </div>
+  <p id="biblio-count" role="status" data-count-label={l.count} data-empty={l.noResults}>{bibliography.length} {l.count}</p>
+</div>
+{relationOrder.map(r=><section data-biblio-section class="bibliography-group">
+ <div class="section-head"><div><h2>{l[r]}</h2><p>{l[r+'Note']}</p></div></div>
+ <div class="biblio-grid">{bibliography.filter(e=>e.relation===r).map(e=><article class="biblio-card" id={e.id} data-biblio-item data-relation={e.relation} data-theme={e.group} data-search={[e.title,e.author,e.notes[lang],l[e.group],e.isbn].join(' ')}>
+   <div class="biblio-card-top"><span class="eyebrow">{l[e.group]||e.group}</span><a class="entry-anchor" href={'#'+e.id} aria-label={l.permalink} title={l.permalink}>#</a></div>
+   <span class="biblio-author">{e.author}{e.year?' · '+e.year:''}</span>
+   <h3>{e.title}</h3>
+   {e.isbn&&<p class="biblio-isbn">ISBN {e.isbn}</p>}
+   <p class="biblio-note">{e.notes[lang]}</p>
+   {e.mentions.length>0&&<div class="biblio-mentions"><h4>{l.mentions}</h4><div>{e.mentions.map(m=>{const v=interviews.find(v=>v.id===m.video)!;return <a href={v.url+'&t='+m.seconds+'s'} target="_blank" rel="noopener noreferrer">{v.channel} · {time(m.seconds)} ↗</a>})}</div></div>}
+   {e.links.length>0?<div class="biblio-links"><h4>{l.sources}</h4>{e.links.map(a=><div class="biblio-resource"><a href={a.url} target="_blank" rel="noopener noreferrer"><span class={'resource-kind '+(a.kind==='pdf'?'pdf-resource':'')}>{linkLabel(lang,a.kind)}</span><span>{a.label} ↗</span></a>{a.note&&a.url.startsWith('/documents/')&&<p>{a.note}</p>}</div>)}</div>:<p class="biblio-unresolved">{l.noDocument}</p>}
+ </article>)}</div>
+</section>)}
+<script>
+ const input=document.querySelector<HTMLInputElement>('#biblio-q'),relation=document.querySelector<HTMLSelectElement>('#biblio-relation'),theme=document.querySelector<HTMLSelectElement>('#biblio-theme'),count=document.querySelector<HTMLElement>('#biblio-count');
+ const normalize=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();
+ if(input&&relation&&theme&&count){
+  function filter(){if(!input||!relation||!theme||!count)return;
+   const q=normalize(input.value.trim());let n=0;
+   document.querySelectorAll<HTMLElement>('[data-biblio-item]').forEach(card=>{const ok=(!relation.value||card.dataset.relation===relation.value)&&(!theme.value||card.dataset.theme===theme.value)&&(!q||normalize(card.dataset.search||'').includes(q));card.hidden=!ok;if(ok)n++});
+   document.querySelectorAll<HTMLElement>('[data-biblio-section]').forEach(section=>{section.hidden=!section.querySelector('[data-biblio-item]:not([hidden])')});
+   count.textContent=n?n+' '+count.dataset.countLabel:count.dataset.empty||'';
+  }
+  const initial=new URLSearchParams(location.search).get('theme');if(initial&&[...theme.options].some(o=>o.value===initial)){theme.value=initial;filter()}
+  input.addEventListener('input',filter);relation.addEventListener('change',filter);theme.addEventListener('change',filter);
+ }
+</script>
