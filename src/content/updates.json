@@ -1,5 +1,43 @@
 [
   {
+    "id": "europe-1-2027-01-01",
+    "date": "2027-01-01",
+    "source": "Europe 1",
+    "format": "press",
+    "url": "https://www.youtube.com/watch?v=M2fvvUegLhk",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Europe 1 revient sur le débat entre Sylvain Durif et Francis Lalanne",
+      "en": "Europe 1 revisits the debate between Sylvain Durif and Francis Lalanne",
+      "es": "Europe 1 repasa el debate entre Sylvain Durif y Francis Lalanne"
+    },
+    "note": {
+      "fr": "Dans sa chronique du 1er janvier, Laurent Tessier revient sur le débat entre Sylvain Durif et Francis Lalanne. La vidéo publiée par Europe 1 dure 3 min 18 s.",
+      "en": "In his 1 January column, Laurent Tessier looks back at the debate between Sylvain Durif and Francis Lalanne. Europe 1’s video runs for 3 minutes and 18 seconds.",
+      "es": "En su columna del 1 de enero, Laurent Tessier repasa el debate entre Sylvain Durif y Francis Lalanne. El vídeo de Europe 1 dura 3 minutos y 18 segundos."
+    }
+  },
+  {
+    "id": "gptv-2026-12-28",
+    "date": "2026-12-28",
+    "source": "Géopolitique Profonde",
+    "format": "press",
+    "url": "https://www.youtube.com/watch?v=TjcXi_Y761E",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et le débat sur la présidentielle de 2027",
+      "en": "Sylvain Durif and the debate over France’s 2027 presidential election",
+      "es": "Sylvain Durif y el debate sobre las elecciones presidenciales francesas de 2027"
+    },
+    "note": {
+      "fr": "Géopolitique Profonde a publié cette émission de GPTV le 28 décembre. La présentation de la vidéo évoque les échanges de Sylvain Durif avec Francis Lalanne et Fabrice Di Vizio.",
+      "en": "Géopolitique Profonde published this GPTV programme on 28 December. The video description mentions Sylvain Durif’s exchanges with Francis Lalanne and Fabrice Di Vizio.",
+      "es": "Géopolitique Profonde publicó este programa de GPTV el 28 de diciembre. La descripción del vídeo menciona los intercambios de Sylvain Durif con Francis Lalanne y Fabrice Di Vizio."
+    }
+  },
+  {
     "id": "legend-2026-12-25",
     "date": "2026-12-25",
     "source": "LEGEND",
@@ -54,6 +92,25 @@
       "fr": "Article de presse du 23 décembre ; source de contexte critique distincte des déclarations de Durif. L’article est à consulter chez son éditeur.",
       "en": "Press article dated 23 December, a critical contextual source distinct from Durif’s own statements. Read the article on its publisher’s site.",
       "es": "Artículo del 23 de diciembre, fuente de contexto crítico distinta de las declaraciones de Durif. Consúltese en el sitio del editor."
+    }
+  },
+  {
+    "id": "le-parisien-video-2026-12-23",
+    "date": "2026-12-23",
+    "source": "Le Parisien",
+    "format": "press",
+    "url": "https://www.youtube.com/watch?v=rNCA4dvjg-s",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Le Parisien consacre un reportage vidéo à Sylvain Durif",
+      "en": "Le Parisien’s video report on Sylvain Durif",
+      "es": "Reportaje en vídeo de Le Parisien sobre Sylvain Durif"
+    },
+    "note": {
+      "fr": "Le Parisien a publié cette vidéo de 30 min 21 s le 23 décembre, le même jour que son article sur Sylvain Durif, déjà référencé dans cette rubrique.",
+      "en": "Le Parisien published this 30-minute, 21-second video on 23 December, the same day as its article on Sylvain Durif listed here.",
+      "es": "Le Parisien publicó este vídeo de 30 minutos y 21 segundos el 23 de diciembre, el mismo día que su artículo sobre Sylvain Durif, ya incluido en esta sección."
     }
   },
   {
