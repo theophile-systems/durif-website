@@ -19,6 +19,121 @@
     }
   },
   {
+    "id": "odyssee-rugissement-du-lion",
+    "date": "2027-01-01",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=38WQ-gcCkLY",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et le rugissement du Lion",
+      "en": "Sylvain Durif and the lion’s roar",
+      "es": "Sylvain Durif y el rugido del león"
+    },
+    "note": {
+      "fr": "Le récit situe Sylvain Durif à Glen Sutton, au Québec, lors d’une retraite silencieuse de dix jours.",
+      "en": "The story follows Sylvain Durif on a ten-day silent retreat in Glen Sutton, Quebec.",
+      "es": "El relato sitúa a Sylvain Durif en un retiro de diez días de silencio en Glen Sutton, Quebec."
+    },
+    "duration": 397,
+    "citations": [
+      {
+        "interview": "001",
+        "seconds": 607
+      },
+      {
+        "interview": "001",
+        "seconds": 1043
+      }
+    ]
+  },
+  {
+    "id": "odyssee-creature-du-village",
+    "date": "2026-12-31",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=gBhYkOmZsCk",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et la créature du village sénégalais",
+      "en": "Sylvain Durif and the creature in a Senegalese village",
+      "es": "Sylvain Durif y la criatura del pueblo senegalés"
+    },
+    "note": {
+      "fr": "Après un voyage en voiture jusqu’au Sénégal, le personnage entend un bruit sur le toit de sa maison.",
+      "en": "After driving to Senegal, the character hears a noise on the roof of his house.",
+      "es": "Tras viajar en coche hasta Senegal, el protagonista oye un ruido en el tejado de su casa."
+    },
+    "duration": 413,
+    "citations": []
+  },
+  {
+    "id": "odyssee-poisson-chat",
+    "date": "2026-12-30",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=2cPjXNe-yJU",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et le poisson-chat sacré de Chine",
+      "en": "Sylvain Durif and the sacred catfish of China",
+      "es": "Sylvain Durif y el pez gato sagrado de China"
+    },
+    "note": {
+      "fr": "Dans une forêt du Québec, Sylvain Durif part à la pêche. Le dessin animé met en scène la rencontre qu’il raconte au bord de l’eau.",
+      "en": "Sylvain Durif goes fishing in a Quebec forest. The animation depicts the encounter he describes by the water.",
+      "es": "Sylvain Durif sale a pescar en un bosque de Quebec. La animación recrea el encuentro que relata a orillas del agua."
+    },
+    "duration": 359,
+    "citations": [
+      {
+        "interview": "012",
+        "seconds": 186
+      },
+      {
+        "interview": "011",
+        "seconds": 1480
+      },
+      {
+        "interview": "008",
+        "seconds": 5215
+      },
+      {
+        "interview": "009",
+        "seconds": 2515
+      }
+    ]
+  },
+  {
+    "id": "odyssee-loups-garous-et-vampires",
+    "date": "2026-12-29",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=yOkhaEOqdzI",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et la Guerre des Loups-Garous contre les Vampires",
+      "en": "Sylvain Durif and the war between werewolves and vampires",
+      "es": "Sylvain Durif y la guerra entre hombres lobo y vampiros"
+    },
+    "note": {
+      "fr": "De l’Aude à Brocéliande, le héros cherche la porte de l’Agartha et tente de réconcilier deux clans.",
+      "en": "From the Aude to Brocéliande, the hero searches for the gate to Agartha and tries to reconcile two clans.",
+      "es": "Desde el Aude hasta Brocéliande, el héroe busca la puerta de Agartha e intenta reconciliar a dos clanes."
+    },
+    "duration": 454,
+    "citations": [
+      {
+        "interview": "002",
+        "seconds": 1922
+      }
+    ]
+  },
+  {
     "id": "gptv-2026-12-28",
     "date": "2026-12-28",
     "source": "Géopolitique Profonde",
@@ -36,6 +151,74 @@
       "en": "Géopolitique Profonde published this GPTV programme on 28 December. The video description mentions Sylvain Durif’s exchanges with Francis Lalanne and Fabrice Di Vizio.",
       "es": "Géopolitique Profonde publicó este programa de GPTV el 28 de diciembre. La descripción del vídeo menciona los intercambios de Sylvain Durif con Francis Lalanne y Fabrice Di Vizio."
     }
+  },
+  {
+    "id": "odyssee-reptilien-de-montreal",
+    "date": "2026-12-28",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=90JANtM6TC0",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif agressé par un reptilien non-pacifique",
+      "en": "Sylvain Durif attacked by a hostile reptilian",
+      "es": "Sylvain Durif, atacado por un reptiliano hostil"
+    },
+    "note": {
+      "fr": "À Montréal, le récit relie une rencontre dans un refuge à une agression près de l’hôtel de ville.",
+      "en": "In Montreal, the story connects a meeting in a shelter with an attack near city hall.",
+      "es": "En Montreal, el relato vincula un encuentro en un albergue con una agresión cerca del ayuntamiento."
+    },
+    "duration": 450,
+    "citations": [
+      {
+        "interview": "001",
+        "seconds": 3582
+      }
+    ]
+  },
+  {
+    "id": "odyssee-chat-blanc",
+    "date": "2026-12-27",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=h0yngFSlLnA",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et la résurrection du Chat Blanc",
+      "en": "Sylvain Durif and the resurrection of the white cat",
+      "es": "Sylvain Durif y la resurrección del gato blanco"
+    },
+    "note": {
+      "fr": "L’épisode suit Sylvain Durif et son mécène en Provence, jusqu’à une maison de village où ils trouvent un chat blanc immobile.",
+      "en": "The episode follows Sylvain Durif and his patron to a village house in Provence where they find a motionless white cat.",
+      "es": "El episodio sigue a Sylvain Durif y a su mecenas hasta una casa de pueblo en Provenza donde encuentran un gato blanco inmóvil."
+    },
+    "duration": 407,
+    "citations": []
+  },
+  {
+    "id": "odyssee-davos",
+    "date": "2026-12-26",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=Vm0steFfSaw",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif face aux reptiliens de Davos",
+      "en": "Sylvain Durif faces the reptilians of Davos",
+      "es": "Sylvain Durif frente a los reptilianos de Davos"
+    },
+    "note": {
+      "fr": "Dans cette aventure, Sylvain Durif accompagne un mystérieux mécène à Davos puis à Rome pour mettre sa fortune à l’épreuve.",
+      "en": "In this adventure, Sylvain Durif joins a mysterious patron on a trip to Davos and Rome to test his claims of wealth.",
+      "es": "En esta aventura, Sylvain Durif acompaña a un misterioso mecenas a Davos y Roma para comprobar si su fortuna es real."
+    },
+    "duration": 412,
+    "citations": []
   },
   {
     "id": "legend-2026-12-25",
@@ -57,6 +240,36 @@
     }
   },
   {
+    "id": "odyssee-abeille-du-cimetiere",
+    "date": "2026-12-25",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=TPZqkxoRX_0",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et l’abeille du cimetière mérovingien",
+      "en": "Sylvain Durif and the bee in the Merovingian cemetery",
+      "es": "Sylvain Durif y la abeja del cementerio merovingio"
+    },
+    "note": {
+      "fr": "Dans un cimetière près de Rennes-les-Bains, une médium met Sylvain Durif au défi de trouver une abeille cachée dans une coquille d’escargot.",
+      "en": "In a cemetery near Rennes-les-Bains, a medium challenges Sylvain Durif to find a bee hidden in a snail shell.",
+      "es": "En un cementerio cerca de Rennes-les-Bains, una médium reta a Sylvain Durif a encontrar una abeja escondida en una concha de caracol."
+    },
+    "duration": 361,
+    "citations": [
+      {
+        "interview": "009",
+        "seconds": 6360
+      },
+      {
+        "interview": "008",
+        "seconds": 2370
+      }
+    ]
+  },
+  {
     "id": "legend-2026-12-24",
     "date": "2026-12-24",
     "source": "LEGEND",
@@ -74,6 +287,36 @@
       "en": "A 24 December post listed by a public-post index. It is distinct from a full interview; the original link still needs verification.",
       "es": "Publicación del 24 de diciembre señalada por un índice de publicaciones públicas. No es una entrevista completa; falta confirmar el enlace original."
     }
+  },
+  {
+    "id": "odyssee-vaisseau-de-la-vierge",
+    "date": "2026-12-24",
+    "source": "L’Odyssée du Monarque",
+    "format": "animation",
+    "url": "https://www.youtube.com/watch?v=HF1I5GcK3Rw",
+    "catalogue": "",
+    "verification": "primary",
+    "title": {
+      "fr": "Sylvain Durif et le vaisseau de la Vierge Marie",
+      "en": "Sylvain Durif and the Virgin Mary’s spacecraft",
+      "es": "Sylvain Durif y la nave de la Virgen María"
+    },
+    "note": {
+      "fr": "Le dessin animé reprend le récit d’un trajet en voiture près de Chambord, où Sylvain Durif dit avoir vu un vaisseau.",
+      "en": "The animation retells a story about a car journey near Chambord, where Sylvain Durif says he saw a spacecraft.",
+      "es": "El dibujo animado recrea un viaje en coche cerca de Chambord, donde Sylvain Durif dice haber visto una nave."
+    },
+    "duration": 349,
+    "citations": [
+      {
+        "interview": "008",
+        "seconds": 2265
+      },
+      {
+        "interview": "009",
+        "seconds": 7185
+      }
+    ]
   },
   {
     "id": "le-parisien-2026-12-23",
